@@ -194,7 +194,7 @@ function ServicesPage() {
               rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-[#262626] bg-[#0F0F0F] px-7 py-3.5 text-sm font-semibold text-white transition-all hover:border-[#06B6D4] hover:text-[#06B6D4]"
             >
-              WhatsApp Us
+              WhatsApp Me
             </a>
           </div>
         </PageHero>

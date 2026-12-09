@@ -982,7 +982,7 @@ function Contact() {
               <Activity className="h-6 w-6 text-[color:var(--cyan-glow)] mb-3" />
               <p className="font-semibold">Typical response time</p>
               <p className="mt-1.5 text-sm text-neutral-300">
-                We respond within{" "}
+                I respond within{" "}
                 <span className="font-semibold text-white">
                   24 hours on business days.
                 </span>{" "}
