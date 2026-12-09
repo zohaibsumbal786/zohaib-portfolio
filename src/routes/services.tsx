@@ -107,7 +107,7 @@ const SERVICES = [
     bg: "from-[#3FD3E8]/[0.06] to-[#6C5CE7]/[0.06]",
     title: "Data Science & Analytics",
     tagline: "From raw data to decisions that actually stick.",
-    body: "I turn scattered business data into Power BI and Tableau dashboards, predictive models, and automated reports — wired into the tools your team already uses, with drill-downs built for how decisions actually get made.",
+    body: "I turn scattered business data into Power BI and Tableau dashboards, predictive models, and automated reports — wired into the tools you already use, with drill-downs built for how decisions actually get made.",
     bullets: [
       "Power BI & Tableau dashboard design",
       "Data warehousing & ETL pipelines",

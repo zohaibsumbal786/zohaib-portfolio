@@ -780,7 +780,7 @@ function Contact() {
             Let's talk about your project.
           </h2>
           <p className="mt-5 text-lg text-neutral-300">
-            Describe what you're building. We'll respond with a focused plan
+            Describe what you're building. I'll respond with a focused plan
             within one business day.
           </p>
         </div>
@@ -864,7 +864,7 @@ function Contact() {
                   required
                   rows={6}
                   className={inputCls}
-                  placeholder="Describe your project or challenge -- the more detail, the better our first response."
+                  placeholder="Describe your project or challenge -- the more detail, the better my first response."
                 />
               </CField>
             </div>
@@ -876,7 +876,7 @@ function Contact() {
                 Send Message <ArrowRight className="h-4 w-4" />
               </button>
               <p className="text-xs text-neutral-400">
-                We reply within 1 business day. No spam.
+                I reply within 1 business day. No spam.
               </p>
             </div>
           </form>

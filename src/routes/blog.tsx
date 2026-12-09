@@ -486,7 +486,7 @@ function BlogPage() {
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
               Bring me the messy version. I'll help turn the data, models,
-              and integrations into a system your team can actually run.
+              and integrations into a system you can actually run.
             </p>
             <Link
               to="/contact"
