@@ -165,15 +165,9 @@ function IndexPage() {
       <main>
         <Hero />
         <TrustBar />
-        <IndustrySolutions />
-        <RoiCalculator />
         <Services />
         <About />
-        <Team />
-        <Process />
         <Portfolio />
-        <Testimonials />
-        <Cta />
         <Contact />
       </main>
       <SiteFooter />

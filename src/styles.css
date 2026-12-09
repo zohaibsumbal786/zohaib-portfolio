@@ -70,46 +70,45 @@
   --radius: 0.5rem;
   
   /* ========================================
-     DYNAMIC THEME SYSTEM
-     Variables set by ThemeSwitcher component
-     Default: Midnight Blue Dark Theme
+     LIGHT MODE (Default)
+     Clean, minimal, professional
      ======================================== */
   
-  /* Main Background - Set by theme */
-  --background: #000000;
-  --foreground: #FFFFFF;
+  /* Main Background */
+  --background: #FFFFFF;
+  --foreground: #0F172A;
   
-  /* Cards - Set by theme */
-  --card: #0F0F0F;
-  --card-foreground: #FFFFFF;
+  /* Cards */
+  --card: #FFFFFF;
+  --card-foreground: #0F172A;
   
   /* Popover */
-  --popover: #0F0F0F;
-  --popover-foreground: #FFFFFF;
+  --popover: #FFFFFF;
+  --popover-foreground: #0F172A;
   
-  /* Primary - Set by theme */
+  /* Primary */
   --primary: #3B82F6;
   --primary-foreground: #FFFFFF;
   
-  /* Secondary - Set by theme */
-  --secondary: #1A1A1A;
-  --secondary-foreground: #FFFFFF;
+  /* Secondary */
+  --secondary: #F1F5F9;
+  --secondary-foreground: #0F172A;
   
-  /* Muted Colors - Set by theme */
-  --muted: #1A1A1A;
-  --muted-foreground: #D4D4D4;
+  /* Muted Colors */
+  --muted: #F1F5F9;
+  --muted-foreground: #64748B;
   
-  /* Accent - Bright Cyan */
+  /* Accent */
   --accent: #06B6D4;
-  --accent-foreground: #000000;
+  --accent-foreground: #FFFFFF;
   
   /* Destructive */
   --destructive: #EF4444;
   --destructive-foreground: #FFFFFF;
   
-  /* Borders & Inputs - Solid Colors */
-  --border: #262626;
-  --input: #1A1A1A;
+  /* Borders & Inputs */
+  --border: #E2E8F0;
+  --input: #F8FAFC;
   --ring: #3B82F6;
 
   /* Glow Colors */
@@ -123,7 +122,78 @@
   --gradient-blue-cyan: linear-gradient(135deg, #3B82F6 0%, #06B6D4 100%);
   --gradient-indigo-blue: linear-gradient(135deg, #6366F1 0%, #3B82F6 100%);
   
-  /* Glass Effects - SOLID instead of transparent */
+  /* Glass Effects */
+  --glass-bg: rgba(255, 255, 255, 0.8);
+  --glass-border: #E2E8F0;
+  --glass-shine: #F8FAFC;
+
+  /* Sidebar */
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #0F172A;
+  --sidebar-primary: #3B82F6;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #F1F5F9;
+  --sidebar-accent-foreground: #0F172A;
+  --sidebar-border: #E2E8F0;
+  --sidebar-ring: #3B82F6;
+
+  /* Charts */
+  --chart-1: #3B82F6;
+  --chart-2: #06B6D4;
+  --chart-3: #6366F1;
+  --chart-4: #8B5CF6;
+  --chart-5: #10B981;
+}
+
+/* ========================================
+   DARK MODE
+   Triggered by .dark class on html element
+   ======================================== */
+.dark {
+  /* Main Background */
+  --background: #000000;
+  --foreground: #FFFFFF;
+  
+  /* Cards */
+  --card: #0F0F0F;
+  --card-foreground: #FFFFFF;
+  
+  /* Popover */
+  --popover: #0F0F0F;
+  --popover-foreground: #FFFFFF;
+  
+  /* Primary */
+  --primary: #3B82F6;
+  --primary-foreground: #FFFFFF;
+  
+  /* Secondary */
+  --secondary: #1A1A1A;
+  --secondary-foreground: #FFFFFF;
+  
+  /* Muted Colors */
+  --muted: #1A1A1A;
+  --muted-foreground: #D4D4D4;
+  
+  /* Accent */
+  --accent: #06B6D4;
+  --accent-foreground: #000000;
+  
+  /* Destructive */
+  --destructive: #EF4444;
+  --destructive-foreground: #FFFFFF;
+  
+  /* Borders & Inputs */
+  --border: #262626;
+  --input: #1A1A1A;
+  --ring: #3B82F6;
+
+  /* Glow Colors */
+  --cyan-glow: #06B6D4;
+  --blue-glow: #3B82F6;
+  --indigo-glow: #6366F1;
+  --violet-glow: #8B5CF6;
+
+  /* Glass Effects */
   --glass-bg: #0F0F0F;
   --glass-border: #262626;
   --glass-shine: #1A1A1A;
@@ -137,19 +207,12 @@
   --sidebar-accent-foreground: #FFFFFF;
   --sidebar-border: #262626;
   --sidebar-ring: #3B82F6;
-
-  /* Charts */
-  --chart-1: #3B82F6;
-  --chart-2: #06B6D4;
-  --chart-3: #6366F1;
-  --chart-4: #8B5CF6;
-  --chart-5: #10B981;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    color-scheme: dark;
+    color-scheme: light dark;
   }
   
   * {
@@ -157,22 +220,21 @@
   }
 
   body {
-    background-color: #000000;
-    color: #FFFFFF;
+    background-color: var(--background);
+    color: var(--foreground);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    /* Pure black - no gradients */
+    transition: background-color 0.3s ease, color 0.3s ease;
   }
   
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
     letter-spacing: -0.02em;
-    color: #FFFFFF;
+    color: var(--foreground);
     font-weight: 700;
   }
   
-  /* Perfect white text everywhere */
   p, span, div, a {
     color: inherit;
   }
@@ -192,11 +254,6 @@
       font-size: 16px;
     }
   }
-}
-
-/* Remove light sections */
-.light-section {
-  background: transparent !important;
 }
 
 /* Responsive utilities */

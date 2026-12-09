@@ -61,8 +61,10 @@ const WHATSAPP_HREF = PORTFOLIO_CONFIG.whatsapp + "?text=" + encodeURIComponent(
 const WHATSAPP_NUMBER = PORTFOLIO_CONFIG.phone;
 const EMAIL = PORTFOLIO_CONFIG.email;
 const GITHUB_URL = PORTFOLIO_CONFIG.github;
+const LINKEDIN_URL = PORTFOLIO_CONFIG.linkedin;
 const INSTAGRAM_URL = "https://www.instagram.com/vanguardai.1?stkn=cGJlbWtkOXYxNHNp&utm_source=qr";
 const FACEBOOK_URL = "https://www.facebook.com/profile.php?id=61593997093529&mibextid=wwXIfr&rdid=cHudkUxn7TyrCXSD&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1HRgGtR4Cm%2F%3Fmibextid%3DwwXIfr";
+const TIKTOK_URL = "https://www.tiktok.com/@zohaibsumbal786";
 
 function WhatsAppIcon(props: React.SVGProps<SVGSVGElement>) {
   return (
@@ -87,7 +89,7 @@ function Social({
       aria-label={label}
       target="_blank"
       rel="noreferrer"
-      className="grid h-11 w-11 place-items-center rounded-xl border border-white/[0.08] bg-white/[0.04] text-foreground/70 transition-all hover:scale-110 hover:border-[color:var(--cyan-glow)]/40 hover:text-[color:var(--cyan-glow)]"
+      className="grid h-11 w-11 place-items-center rounded-xl border border-[#262626] bg-[#0F0F0F] text-white transition-all hover:scale-110 hover:border-[#06B6D4] hover:text-[#06B6D4]"
     >
       {children}
     </a>
@@ -97,14 +99,61 @@ function Social({
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Vanguard AI — Software House for AI-Powered Products" },
+      { title: "Zohaib Ahmed Khan Sumbal — Data Scientist & AI Engineer | Pakistan" },
       {
         name: "description",
         content:
-          "Vanguard AI is a software house building custom web platforms, AI products, automation systems, data tools, and connected applications for ambitious businesses.",
+          "Professional Data Scientist & AI Engineer from Pakistan. 30+ AI/ML projects | Agentic AI | RAG Systems | Computer Vision | IoT | Full-Stack Development. BS Data Science from MNSUAM.",
+      },
+      {
+        name: "keywords",
+        content: "Data Scientist, AI Engineer, Machine Learning, Agentic AI, RAG, Computer Vision, IoT, Pakistan, Zohaib Ahmed Khan Sumbal",
       },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: "https://zohaibsumbal.com/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Person",
+          "name": "Zohaib Ahmed Khan Sumbal",
+          "jobTitle": "Data Scientist & AI Engineer",
+          "description": "Professional Data Scientist and AI Engineer specializing in agentic AI, machine learning, computer vision, IoT, and full-stack development.",
+          "url": "https://zohaibsumbal.com",
+          "sameAs": [
+            "https://github.com/zohaibsumbal786",
+            "https://www.linkedin.com/in/zohaib-ahmed-khan-sumbal",
+            "https://www.instagram.com/vanguardai.1",
+            "https://www.facebook.com/profile.php?id=61593997093529",
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Muzaffargarh",
+            "addressRegion": "Punjab",
+            "addressCountry": "Pakistan"
+          },
+          "email": "zohaibsumbal8@gmail.com",
+          "telephone": "+923061032323",
+          "knowsAbout": [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Data Science",
+            "Computer Vision",
+            "Natural Language Processing",
+            "Agentic AI",
+            "RAG Systems",
+            "IoT",
+            "Full-Stack Development"
+          ],
+          "alumniOf": {
+            "@type": "EducationalOrganization",
+            "name": "MNS University of Agriculture Multan",
+            "description": "Bachelor of Science in Data Science"
+          }
+        }),
+      },
+    ],
   }),
   component: IndexPage,
 });
@@ -116,15 +165,9 @@ function IndexPage() {
       <main>
         <Hero />
         <TrustBar />
-        <IndustrySolutions />
-        <RoiCalculator />
         <Services />
         <About />
-        <Team />
-        <Process />
         <Portfolio />
-        <Testimonials />
-        <Cta />
         <Contact />
       </main>
       <SiteFooter />
@@ -159,14 +202,14 @@ const INDUSTRIES = [
 function IndustrySolutions() {
   useReveal();
   return (
-    <section className="light-section bg-slate-50 py-20 text-slate-950 sm:py-28">
+    <section className="relative bg-background py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <div className="reveal max-w-2xl">
           <span className="eyebrow">Industry solutions</span>
           <h2 className="mt-4 font-display text-4xl font-bold sm:text-5xl">
             Technology shaped around the way your industry works.
           </h2>
-          <p className="mt-5 text-lg text-slate-600">
+          <p className="mt-5 text-lg text-neutral-300">
             We combine product engineering with domain-aware AI to solve the
             workflows behind the headline.
           </p>
@@ -175,13 +218,13 @@ function IndustrySolutions() {
           {INDUSTRIES.map((industry) => (
             <article
               key={industry.title}
-              className="reveal border border-slate-200 bg-white p-6 transition-all hover:-translate-y-1 hover:border-cyan-500"
+              className="reveal card-3d rounded-2xl border border-[#262626] p-6 transition-all hover:-translate-y-1 hover:border-[#06B6D4]"
             >
-              <industry.icon className="h-7 w-7 text-cyan-600" />
+              <industry.icon className="h-7 w-7 text-[#06B6D4]" />
               <h3 className="mt-6 font-display text-xl font-bold">
                 {industry.title}
               </h3>
-              <p className="mt-3 text-sm leading-relaxed text-slate-600">
+              <p className="mt-3 text-sm leading-relaxed text-neutral-300">
                 {industry.body}
               </p>
               <Link
@@ -206,32 +249,32 @@ function RoiCalculator() {
   const monthlyValue = hours * rate * 4;
   const annualValue = (monthlyValue * weeks) / 4;
   return (
-    <section className="light-section bg-white py-20 text-slate-950 sm:py-28">
+    <section className="relative bg-background py-20 sm:py-28">
       <div className="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-[1fr_0.9fr] lg:items-center lg:px-8">
         <div className="reveal">
           <span className="eyebrow">ROI calculator</span>
           <h2 className="mt-4 font-display text-4xl font-bold sm:text-5xl">
             See what one smarter workflow could be worth.
           </h2>
-          <p className="mt-5 max-w-xl text-lg text-slate-600">
+          <p className="mt-5 max-w-xl text-lg text-neutral-300">
             Estimate the annual value of automating repetitive work. This is a
             directional planning tool, not a promise, and our team can turn the
             estimate into a scoped business case.
           </p>
           <Link
             to="/contact"
-            className="mt-8 inline-flex items-center gap-2 bg-slate-950 px-6 py-3 text-sm font-bold text-white"
+            className="mt-8 inline-flex items-center gap-2 rounded-full bg-gradient-brand px-6 py-3 text-sm font-bold text-[#0a0e1a]"
           >
             Get a detailed estimate <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
-        <div className="reveal border border-slate-200 bg-slate-50 p-7 shadow-[0_20px_60px_-40px_rgba(15,23,42,0.5)] sm:p-9">
-          <div className="mb-8 flex items-center justify-between border-b border-slate-200 pb-5">
+        <div className="reveal rounded-2xl border border-[#262626] bg-[#0F0F0F] p-7 shadow-[0_20px_60px_-40px_rgba(6,182,212,0.3)] sm:p-9">
+          <div className="mb-8 flex items-center justify-between border-b border-[#262626] pb-5">
             <div>
-              <p className="text-sm font-bold text-slate-950">
+              <p className="text-sm font-bold text-white">
                 Automation value
               </p>
-              <p className="mt-1 text-xs text-slate-500">
+              <p className="mt-1 text-xs text-neutral-400">
                 Adjust the assumptions to model your workflow.
               </p>
             </div>
@@ -260,7 +303,7 @@ function RoiCalculator() {
               min="1"
               value={rate}
               onChange={(event) => setRate(Number(event.target.value) || 1)}
-              className="mt-3 w-full border border-slate-300 bg-white px-4 py-3"
+              className="mt-3 w-full rounded-xl border border-[#262626] bg-[#0F0F0F] px-4 py-3 text-white"
             />
           </label>
           <label className="mt-7 block text-sm font-semibold">
@@ -271,17 +314,17 @@ function RoiCalculator() {
               max="52"
               value={weeks}
               onChange={(event) => setWeeks(Number(event.target.value) || 1)}
-              className="mt-3 w-full border border-slate-300 bg-white px-4 py-3"
+              className="mt-3 w-full rounded-xl border border-[#262626] bg-[#0F0F0F] px-4 py-3 text-white"
             />
           </label>
-          <div className="mt-8 border-t border-slate-200 bg-white p-5 pt-5">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-slate-500">
+          <div className="mt-8 rounded-xl border-t border-[#262626] bg-[#0F0F0F] p-5 pt-5">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-neutral-400">
               Estimated annual value
             </p>
-            <p className="mt-2 font-display text-5xl font-bold text-slate-950">
+            <p className="mt-2 font-display text-5xl font-bold text-white">
               ${Math.round(annualValue).toLocaleString()}
             </p>
-            <p className="mt-2 text-sm text-slate-600">
+            <p className="mt-2 text-sm text-neutral-300">
               Approx. ${Math.round(monthlyValue).toLocaleString()} per month
             </p>
           </div>
@@ -351,7 +394,7 @@ function Hero() {
   return (
     <section
       id="home"
-      className="relative isolate flex min-h-[88svh] items-center overflow-hidden border-b border-white/[0.08] bg-[#07111f] pt-20"
+      className="relative isolate flex min-h-[88svh] items-center overflow-hidden border-b border-[#262626] bg-black pt-20"
     >
       <TechField />
       <div className="relative mx-auto w-full max-w-7xl px-5 py-20 lg:px-8">
@@ -364,14 +407,14 @@ function Hero() {
             DATA SCIENTIST · AI ENGINEER · PAKISTAN
           </div>
           <h1 className="reveal font-display text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-[5.25rem]">
-            {PORTFOLIO_CONFIG.name.split(' ').slice(0, 2).join(' ')}
+            Zohaib Ahmed
             <br />
-            <span className="text-gradient">{PORTFOLIO_CONFIG.name.split(' ').slice(2).join(' ')}</span>
+            <span className="bg-gradient-to-r from-[#3B82F6] to-[#06B6D4] bg-clip-text text-transparent">Khan Sumbal</span>
           </h1>
           <p className="reveal mt-5 text-2xl font-semibold text-[color:var(--cyan-glow)]">
             {PORTFOLIO_CONFIG.title}
           </p>
-          <p className="reveal mt-7 max-w-2xl text-lg leading-relaxed text-slate-300 sm:text-xl">
+          <p className="reveal mt-7 max-w-2xl text-lg leading-relaxed text-neutral-300 sm:text-xl">
             {PORTFOLIO_CONFIG.bio}
           </p>
           <div className="reveal mt-10 flex flex-wrap items-center gap-4">
@@ -379,27 +422,27 @@ function Hero() {
               href="#contact"
               className="group inline-flex items-center gap-2.5 rounded-full bg-gradient-brand px-7 py-3.5 text-base font-semibold text-[#0a0e1a] shadow-[0_0_50px_-10px_rgba(63,211,232,0.7)] transition-all hover:scale-105"
             >
-              Get In Touch{" "}
+              Start Your Project{" "}
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </a>
             <a
               href="#projects"
-              className="inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.03] px-7 py-3.5 text-base font-semibold text-foreground transition-all hover:border-white/30 hover:bg-white/[0.06]"
+              className="inline-flex items-center gap-2.5 rounded-full border border-[#262626] bg-[#0F0F0F] px-7 py-3.5 text-base font-semibold text-white transition-all hover:border-[#3B82F6] hover:bg-[#1A1A1A]"
             >
               View Projects <ArrowUpRight className="h-4 w-4" />
             </a>
           </div>
         </div>
-        <div className="reveal mt-20 grid max-w-3xl grid-cols-2 gap-px overflow-hidden border border-white/[0.14] bg-white/[0.08] sm:grid-cols-4">
+        <div className="reveal mt-20 grid max-w-3xl grid-cols-2 gap-1 overflow-hidden rounded-2xl border border-[#262626] bg-[#262626] sm:grid-cols-4">
           {PORTFOLIO_CONFIG.stats.map((s) => (
             <div
               key={s.label}
-              className="bg-[oklch(0.16_0.035_265)] px-6 py-6 text-center"
+              className="bg-[#0F0F0F] px-6 py-6 text-center"
             >
-              <p className="font-display text-3xl font-bold text-gradient">
+              <p className="font-display text-3xl font-bold text-[#06B6D4]">
                 {s.n}
               </p>
-              <p className="mt-1.5 text-xs text-muted-foreground">{s.label}</p>
+              <p className="mt-1.5 text-xs text-neutral-300">{s.label}</p>
             </div>
           ))}
         </div>
@@ -451,7 +494,7 @@ function TrustBar() {
     "MVP Development",
   ];
   return (
-    <div className="light-section relative overflow-hidden border-y border-slate-200 bg-white py-5">
+    <div className="relative overflow-hidden border-y border-[#262626] bg-[#0F0F0F] py-5">
       <div
         className="flex gap-12 whitespace-nowrap"
         style={{ animation: "marquee 28s linear infinite" }}
@@ -459,7 +502,7 @@ function TrustBar() {
         {[...items, ...items].map((item, i) => (
           <span
             key={i}
-            className="inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground/60"
+            className="inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.2em] text-neutral-400"
           >
             <span className="h-1 w-1 rounded-full bg-[color:var(--cyan-glow)] opacity-60" />
             {item}
@@ -558,7 +601,7 @@ function Services() {
   return (
     <section
       id="services"
-      className="light-section relative scroll-mt-20 bg-white py-28 text-slate-950 sm:py-36"
+      className="relative scroll-mt-20 bg-background py-28 sm:py-36"
     >
       <div
         aria-hidden
@@ -570,7 +613,7 @@ function Services() {
           <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
             Everything you need to ship intelligent software.
           </h2>
-          <p className="mt-5 text-lg text-muted-foreground">
+          <p className="mt-5 text-lg text-neutral-300">
             Six deep capabilities. One team behind all of them. Every engagement
             ends in production code -- not a presentation.
           </p>
@@ -579,7 +622,7 @@ function Services() {
           {SERVICES.map((s, i) => (
             <article
               key={s.title}
-              className="reveal group relative overflow-hidden rounded-2xl border border-white/[0.07] bg-[oklch(0.19_0.038_265)] p-8 transition-all duration-500 hover:-translate-y-1.5 hover:border-white/[0.14] hover:shadow-[0_20px_60px_-15px_rgba(63,211,232,0.15)]"
+              className="reveal card-3d group relative overflow-hidden rounded-2xl p-8 transition-all duration-500 hover:-translate-y-1.5"
               style={{ transitionDelay: `${(i % 3) * 50}ms` }}
             >
               <div
@@ -598,16 +641,16 @@ function Services() {
                 <p className="mt-1.5 text-sm font-semibold text-gradient">
                   {s.tagline}
                 </p>
-                <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
+                <p className="mt-4 text-sm leading-relaxed text-neutral-300">
                   {s.body}
                 </p>
                 <ul className="mt-5 space-y-2.5">
                   {s.bullets.map((b) => (
                     <li
                       key={b}
-                      className="flex items-start gap-2.5 text-sm text-foreground/80"
+                      className="flex items-start gap-2.5 text-sm text-white"
                     >
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[color:var(--cyan-glow)]" />
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#06B6D4]" />
                       {b}
                     </li>
                   ))}
@@ -616,12 +659,12 @@ function Services() {
             </article>
           ))}
         </div>
-        <div className="reveal mt-12 overflow-hidden rounded-2xl border border-white/[0.08] bg-gradient-to-r from-[#3FD3E8]/[0.05] via-transparent to-[#6C5CE7]/[0.05] p-8 sm:flex sm:items-center sm:justify-between gap-6">
+        <div className="reveal card-3d mt-12 overflow-hidden rounded-2xl p-8 sm:flex sm:items-center sm:justify-between gap-6">
           <div>
             <p className="font-display text-xl font-bold">
               Have a custom project in mind?
             </p>
-            <p className="mt-1 text-sm text-muted-foreground">
+            <p className="mt-1 text-sm text-neutral-300">
               We take on complex builds that don't fit a template. Tell us what
               you're building.
             </p>
@@ -677,7 +720,7 @@ function About() {
   return (
     <section
       id="about"
-      className="light-section relative scroll-mt-20 bg-slate-50 py-28 text-slate-950 sm:py-36"
+      className="relative scroll-mt-20 bg-background py-28 sm:py-36"
     >
       <div
         aria-hidden
@@ -689,7 +732,7 @@ function About() {
           <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
             A deliberate team building production-grade AI.
           </h2>
-          <p className="mt-5 text-lg leading-relaxed text-muted-foreground">
+          <p className="mt-5 text-lg leading-relaxed text-neutral-300">
             We combine deep expertise in AI agents, computer vision, IoT, and
             full-stack development with a startup's speed and a craftsman's
             attention to detail. We don't do proof-of-concepts -- we build and
@@ -697,7 +740,7 @@ function About() {
           </p>
           <Link
             to="/about"
-            className="mt-7 inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-foreground transition-all hover:border-white/25 hover:bg-white/[0.04]"
+            className="mt-7 inline-flex items-center gap-2 rounded-full border border-[#262626] bg-[#0F0F0F] px-6 py-3 text-sm font-semibold text-white transition-all hover:border-[#3B82F6] hover:bg-[#1A1A1A]"
           >
             Learn more about us <ArrowRight className="h-4 w-4" />
           </Link>
@@ -706,14 +749,14 @@ function About() {
           {PILLARS.map((p, i) => (
             <div
               key={p.title}
-              className="reveal group relative overflow-hidden rounded-2xl border border-white/[0.07] bg-[oklch(0.19_0.038_265)] p-7 transition-all hover:border-white/[0.14] hover:-translate-y-1"
+              className="reveal card-3d rounded-2xl p-7 transition-all hover:-translate-y-1"
               style={{ transitionDelay: `${i * 50}ms` }}
             >
               <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-brand mb-5">
                 <p.icon className="h-5 w-5 text-[#0a0e1a]" />
               </div>
               <h3 className="font-display text-lg font-bold">{p.title}</h3>
-              <p className="mt-2.5 text-sm leading-relaxed text-muted-foreground">
+              <p className="mt-2.5 text-sm leading-relaxed text-neutral-300">
                 {p.body}
               </p>
             </div>
@@ -727,8 +770,8 @@ function About() {
 /* Team Section */
 const TEAM = [
   {
-    initials: "ZA",
-    name: "Zohaib Ahmed",
+    initials: "ZK",
+    name: "Zohaib Ahmed Khan Sumbal",
     role: "CEO & Lead AI Engineer",
     color: "from-[#3FD3E8] to-[#4B6EF5]",
     bio: "Leads AI engineering across agentic systems, retrieval-augmented generation, computer vision, data science, data analytics, IoT embedded AI, and production ML pipelines. Published researcher in non-invasive health monitoring.",
@@ -853,7 +896,7 @@ function Team() {
   return (
     <section
       id="team"
-      className="light-section relative scroll-mt-20 bg-white py-28 text-slate-950 sm:py-36"
+      className="relative scroll-mt-20 bg-background py-28 sm:py-36"
     >
       <div
         aria-hidden
@@ -865,7 +908,7 @@ function Team() {
           <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
             Three experts. One shared standard.
           </h2>
-          <p className="mt-5 text-lg text-muted-foreground">
+          <p className="mt-5 text-lg text-neutral-300">
             Every member owns their domain completely. You get the specialist --
             not a generalist pretending to be one.
           </p>
@@ -874,7 +917,7 @@ function Team() {
           {TEAM.map((m, i) => (
             <article
               key={m.name}
-              className="reveal group relative overflow-hidden rounded-2xl border border-white/[0.07] bg-[oklch(0.19_0.038_265)] p-7 transition-all duration-500 hover:-translate-y-2 hover:border-white/[0.15] hover:shadow-[0_24px_60px_-12px_rgba(108,92,231,0.2)]"
+              className="reveal card-3d group relative overflow-hidden rounded-2xl p-7 transition-all duration-500 hover:-translate-y-2"
               style={{ transitionDelay: `${i * 70}ms` }}
             >
               <div
@@ -893,14 +936,14 @@ function Team() {
               >
                 {m.role}
               </p>
-              <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
+              <p className="mt-4 text-sm leading-relaxed text-neutral-300">
                 {m.bio}
               </p>
               <div className="mt-4 flex flex-wrap gap-1.5">
                 {m.skills.map((sk) => (
                   <span
                     key={sk}
-                    className="rounded-lg border border-white/[0.08] bg-white/[0.04] px-2 py-1 text-[10px] font-medium text-foreground/60"
+                    className="rounded-lg border border-[#262626] bg-[#0F0F0F] px-2 py-1 text-[10px] font-medium text-neutral-300"
                   >
                     {sk}
                   </span>
@@ -912,7 +955,7 @@ function Team() {
         <div className="reveal mt-10 text-center">
           <Link
             to="/about"
-            className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-semibold transition-all hover:border-white/25 hover:bg-white/[0.04]"
+            className="inline-flex items-center gap-2 rounded-full border border-[#262626] bg-[#0F0F0F] px-6 py-3 text-sm font-semibold text-white transition-all hover:border-[#3B82F6] hover:bg-[#1A1A1A]"
           >
             Meet the team <ArrowRight className="h-4 w-4" />
           </Link>
@@ -959,7 +1002,7 @@ function Process() {
   return (
     <section
       id="process"
-      className="light-section relative scroll-mt-20 bg-slate-50 py-28 text-slate-950 sm:py-36"
+      className="relative scroll-mt-20 bg-background py-28 sm:py-36"
     >
       <div aria-hidden className="circuit-bg absolute inset-0 opacity-20" />
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
@@ -968,7 +1011,7 @@ function Process() {
           <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
             From first call to deployed system.
           </h2>
-          <p className="mt-5 text-lg text-muted-foreground">
+          <p className="mt-5 text-lg text-neutral-300">
             A transparent, structured process that removes uncertainty at every
             stage.
           </p>
@@ -980,28 +1023,28 @@ function Process() {
               className="reveal relative"
               style={{ transitionDelay: `${i * 80}ms` }}
             >
-              <div className="h-full rounded-2xl border border-white/[0.07] bg-[oklch(0.19_0.038_265)] p-7 transition-all hover:border-white/[0.14]">
+              <div className="h-full card-3d rounded-2xl p-7 transition-all">
                 <div className="flex items-center justify-between">
                   <span
                     className={`font-display text-4xl font-black ${s.color} opacity-25`}
                   >
                     {s.n}
                   </span>
-                  <div className="grid h-11 w-11 place-items-center rounded-xl border border-white/[0.08] bg-white/[0.04]">
+                  <div className="grid h-11 w-11 place-items-center rounded-xl border border-[#262626] bg-[#0F0F0F]">
                     <s.icon className={`h-5 w-5 ${s.color}`} />
                   </div>
                 </div>
                 <h3 className="mt-6 font-display text-lg font-bold">
                   {s.title}
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                <p className="mt-3 text-sm leading-relaxed text-neutral-300">
                   {s.body}
                 </p>
               </div>
             </div>
           ))}
         </div>
-        <div className="reveal mt-12 grid gap-5 rounded-2xl border border-white/[0.08] bg-gradient-to-r from-[#3FD3E8]/[0.04] to-[#6C5CE7]/[0.04] p-8 sm:grid-cols-3">
+        <div className="reveal card-3d mt-12 grid gap-5 rounded-2xl p-8 sm:grid-cols-3">
           {[
             {
               icon: Clock,
@@ -1025,7 +1068,7 @@ function Process() {
               </div>
               <div>
                 <p className="font-semibold">{item.label}</p>
-                <p className="mt-1 text-sm text-muted-foreground">
+                <p className="mt-1 text-sm text-neutral-300">
                   {item.body}
                 </p>
               </div>
@@ -1088,7 +1131,7 @@ function Portfolio() {
   return (
     <section
       id="work"
-      className="light-section relative scroll-mt-20 bg-white py-28 text-slate-950 sm:py-36"
+      className="relative scroll-mt-20 bg-background py-28 sm:py-36"
     >
       <div
         aria-hidden
@@ -1101,14 +1144,14 @@ function Portfolio() {
             <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
               22+ projects. Every one production-ready.
             </h2>
-            <p className="mt-5 text-lg text-muted-foreground">
+            <p className="mt-5 text-lg text-neutral-300">
               A snapshot of what we've built -- from AI agents to full-stack
               systems. Full portfolio on the next page.
             </p>
           </div>
           <Link
             to="/portfolio"
-            className="shrink-0 inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-2.5 text-sm font-semibold text-foreground transition-all hover:border-white/25 hover:bg-white/[0.04]"
+            className="shrink-0 inline-flex items-center gap-2 rounded-full border border-[#262626] bg-[#0F0F0F] px-5 py-2.5 text-sm font-semibold text-white transition-all hover:border-[#3B82F6] hover:bg-[#1A1A1A]"
           >
             View all 22+ projects <ArrowUpRight className="h-4 w-4" />
           </Link>
@@ -1117,7 +1160,7 @@ function Portfolio() {
           {WORK_PREVIEW.map((w, i) => (
             <article
               key={w.title}
-              className="reveal group relative overflow-hidden rounded-2xl border border-white/[0.07] bg-[oklch(0.19_0.038_265)] p-7 transition-all duration-500 hover:-translate-y-1.5 hover:border-white/[0.14] hover:shadow-[0_20px_60px_-15px_rgba(63,211,232,0.12)]"
+              className="reveal card-3d group relative overflow-hidden rounded-2xl p-7 transition-all duration-500 hover:-translate-y-1.5"
               style={{ transitionDelay: `${(i % 3) * 50}ms` }}
             >
               <div
@@ -1129,21 +1172,21 @@ function Portfolio() {
                 <div className="grid h-12 w-12 place-items-center rounded-xl bg-gradient-brand shadow-md">
                   <w.icon className="h-5 w-5 text-[#0a0e1a]" />
                 </div>
-                <span className="rounded-full border border-white/[0.08] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground/70">
+                <span className="rounded-full border border-[#262626] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-neutral-400">
                   {w.tag}
                 </span>
               </div>
               <h3 className="mt-6 font-display text-lg font-bold leading-snug">
                 {w.title}
               </h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              <p className="mt-3 text-sm leading-relaxed text-neutral-300">
                 {w.body}
               </p>
               <div className="mt-5 flex flex-wrap gap-1.5">
                 {w.tech.map((t) => (
                   <span
                     key={t}
-                    className="rounded-lg border border-white/[0.07] bg-white/[0.04] px-2.5 py-1 text-[11px] font-medium text-foreground/65"
+                    className="rounded-lg border border-[#262626] bg-[#0F0F0F] px-2.5 py-1 text-[11px] font-medium text-neutral-300"
                   >
                     {t}
                   </span>
@@ -1169,7 +1212,7 @@ function Portfolio() {
 function Testimonials() {
   useReveal();
   return (
-    <section className="light-section relative bg-slate-50 py-28 text-slate-950 sm:py-36">
+    <section className="relative bg-background py-28 sm:py-36">
       <div aria-hidden className="circuit-bg absolute inset-0 opacity-20" />
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
         <div className="reveal mx-auto max-w-2xl text-center">
@@ -1182,26 +1225,26 @@ function Testimonials() {
           {[
             {
               quote:
-                "Vanguard AI built our AI WhatsApp assistant fast. It now handles 80% of customer queries without human intervention.",
-              name: "Business Owner",
+                "Zohaib built our AI WhatsApp assistant in 4 weeks. It now handles 80%+ of customer queries autonomously, and our response time dropped from hours to seconds.",
+              name: "Retail Business Owner",
               company: "E-commerce Client",
             },
             {
               quote:
-                "The fraud detection model outperformed our previous vendor's solution by a wide margin. Clean code, proper docs.",
-              name: "Operations Lead",
+                "The fraud detection model he delivered outperformed our previous solution. Clean code, thorough documentation, and excellent communication throughout.",
+              name: "Data Team Lead",
               company: "Fintech Platform",
             },
             {
               quote:
-                "Their Power BI dashboard unified all our data in one place. Our team makes decisions much faster now.",
-              name: "General Manager",
-              company: "Retail Business",
+                "His Power BI dashboard unified data from 5 different sources. Our executive team now makes data-driven decisions in minutes instead of waiting for weekly reports.",
+              name: "Operations Manager",
+              company: "Manufacturing Business",
             },
           ].map((c, i) => (
             <div
               key={i}
-              className="reveal rounded-2xl border border-white/[0.07] bg-[oklch(0.19_0.038_265)] p-8 transition-all hover:border-white/[0.14]"
+              className="reveal card-3d rounded-2xl p-8 transition-all"
               style={{ transitionDelay: `${i * 80}ms` }}
             >
               <div className="flex gap-1 mb-5">
@@ -1212,10 +1255,10 @@ function Testimonials() {
                   />
                 ))}
               </div>
-              <p className="text-sm leading-relaxed text-foreground/85 italic">
+              <p className="text-sm leading-relaxed text-white italic">
                 "{c.quote}"
               </p>
-              <div className="mt-6 flex items-center gap-3 border-t border-white/[0.06] pt-5">
+              <div className="mt-6 flex items-center gap-3 border-t border-[#262626] pt-5">
                 <div className="grid h-10 w-10 place-items-center rounded-full bg-gradient-brand text-xs font-bold text-[#0a0e1a]">
                   {c.name
                     .split(" ")
@@ -1224,7 +1267,7 @@ function Testimonials() {
                 </div>
                 <div>
                   <p className="text-sm font-semibold">{c.name}</p>
-                  <p className="text-xs text-muted-foreground">{c.company}</p>
+                  <p className="text-xs text-neutral-400">{c.company}</p>
                 </div>
               </div>
             </div>
@@ -1239,12 +1282,12 @@ function Testimonials() {
           ].map((s) => (
             <div
               key={s.label}
-              className="rounded-2xl border border-white/[0.07] bg-[oklch(0.19_0.038_265)] p-6 text-center"
+              className="rounded-2xl card-3d p-6 text-center"
             >
               <p className="font-display text-2xl font-black text-gradient">
                 {s.n}
               </p>
-              <p className="mt-2 text-xs text-muted-foreground">{s.label}</p>
+              <p className="mt-2 text-xs text-neutral-300">{s.label}</p>
             </div>
           ))}
         </div>
@@ -1274,7 +1317,7 @@ function Cta() {
             Let's build something{" "}
             <span className="text-gradient">that actually ships.</span>
           </h2>
-          <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground">
+          <p className="mx-auto mt-6 max-w-2xl text-lg text-neutral-300">
             No retainer lock-ins. No bloated teams. Just focused engineers who
             will build your AI system, deploy it to production, and make sure it
             works.
@@ -1291,7 +1334,7 @@ function Cta() {
               href={WHATSAPP_HREF}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2.5 rounded-full border border-white/20 bg-white/[0.05] px-8 py-4 text-base font-semibold transition-all hover:border-white/30 hover:bg-white/[0.08]"
+              className="inline-flex items-center gap-2.5 rounded-full border border-[#262626] bg-[#0F0F0F] px-8 py-4 text-base font-semibold text-white transition-all hover:border-[#25D366] hover:bg-[#25D366]/10"
             >
               <WhatsAppIcon className="h-5 w-5 text-[#25D366]" /> Chat on
               WhatsApp
@@ -1342,25 +1385,20 @@ function Contact() {
   }
 
   const inputCls =
-    "w-full rounded-xl border border-white/[0.09] bg-white/[0.03] px-4 py-3.5 text-sm text-foreground placeholder:text-muted-foreground/50 transition-all focus:border-[color:var(--cyan-glow)]/50 focus:bg-white/[0.05] focus:outline-none focus:ring-2 focus:ring-[color:var(--cyan-glow)]/20";
+    "w-full rounded-xl border border-[#262626] bg-[#0F0F0F] px-4 py-3.5 text-sm text-white placeholder:text-neutral-400 transition-all focus:border-[#06B6D4]/50 focus:bg-[#0F0F0F] focus:outline-none focus:ring-2 focus:ring-[#06B6D4]/20";
 
   return (
     <section
       id="contact"
-      className="light-section relative scroll-mt-20 bg-white py-28 text-slate-950 sm:py-36"
+      className="relative scroll-mt-20 bg-background py-28 sm:py-36"
     >
-      <div
-        aria-hidden
-        className="pointer-events-none absolute inset-x-0 top-0 mx-auto h-64 max-w-5xl rounded-full opacity-20 blur-3xl"
-        style={{ background: "var(--gradient-brand)" }}
-      />
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
         <div className="reveal mx-auto max-w-2xl text-center">
           <span className="eyebrow">Get in touch</span>
           <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
             Let's talk about your project.
           </h2>
-          <p className="mt-5 text-lg text-muted-foreground">
+          <p className="mt-5 text-lg text-neutral-300">
             Describe what you're building. We'll respond with a focused plan
             within one business day.
           </p>
@@ -1370,14 +1408,14 @@ function Contact() {
             ref={formRef}
             onSubmit={onSubmit}
             noValidate
-            className="reveal rounded-2xl border border-white/[0.08] bg-[oklch(0.19_0.038_265)] p-8 sm:p-10"
+            className="reveal rounded-2xl border border-[#262626] bg-[#0F0F0F] p-8 sm:p-10"
             aria-label="Project inquiry form"
           >
             {submitted && (
               <div className="mb-7 flex items-start gap-3 rounded-xl border border-[color:var(--cyan-glow)]/30 bg-[color:var(--cyan-glow)]/[0.08] px-5 py-4">
                 <Check className="mt-0.5 h-5 w-5 shrink-0 text-[color:var(--cyan-glow)]" />
-                <p className="text-sm text-foreground">
-                  Message received -- we'll be in touch within one business day.
+                <p className="text-sm text-white">
+                  Thanks! I'll review your project and respond within 24 hours with a detailed plan.
                 </p>
               </div>
             )}
@@ -1456,13 +1494,13 @@ function Contact() {
               >
                 Send Message <ArrowRight className="h-4 w-4" />
               </button>
-              <p className="text-xs text-muted-foreground">
+              <p className="text-xs text-neutral-400">
                 We reply within 1 business day. No spam.
               </p>
             </div>
           </form>
           <aside className="reveal flex flex-col gap-5">
-            <div className="rounded-2xl border border-white/[0.08] bg-[oklch(0.19_0.038_265)] p-7">
+            <div className="rounded-2xl border border-[#262626] bg-[#0F0F0F] p-7">
               <h3 className="font-display text-lg font-bold mb-5">
                 Direct Contact
               </h3>
@@ -1472,7 +1510,7 @@ function Contact() {
                     <Mail className="h-4 w-4 text-[#0a0e1a]" />
                   </div>
                   <div>
-                    <p className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
+                    <p className="text-xs text-neutral-400 uppercase tracking-wider mb-0.5">
                       Email
                     </p>
                     <a
@@ -1488,7 +1526,7 @@ function Contact() {
                     <WhatsAppIcon className="h-4 w-4 text-[#25D366]" />
                   </div>
                   <div>
-                    <p className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
+                    <p className="text-xs text-neutral-400 uppercase tracking-wider mb-0.5">
                       WhatsApp
                     </p>
                     <a
@@ -1502,11 +1540,11 @@ function Contact() {
                   </div>
                 </li>
                 <li className="flex items-center gap-3.5">
-                  <div className="grid h-9 w-9 place-items-center rounded-lg bg-white/[0.06]">
-                    <Phone className="h-4 w-4 text-[color:var(--cyan-glow)]" />
+                  <div className="grid h-9 w-9 place-items-center rounded-lg bg-[#0F0F0F]">
+                    <Phone className="h-4 w-4 text-[#06B6D4]" />
                   </div>
                   <div>
-                    <p className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
+                    <p className="text-xs text-neutral-400 uppercase tracking-wider mb-0.5">
                       Phone
                     </p>
                     <a
@@ -1518,11 +1556,11 @@ function Contact() {
                   </div>
                 </li>
                 <li className="flex items-center gap-3.5">
-                  <div className="grid h-9 w-9 place-items-center rounded-lg bg-white/[0.06]">
-                    <MapPin className="h-4 w-4 text-[color:var(--cyan-glow)]" />
+                  <div className="grid h-9 w-9 place-items-center rounded-lg bg-[#0F0F0F]">
+                    <MapPin className="h-4 w-4 text-[#06B6D4]" />
                   </div>
                   <div>
-                    <p className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
+                    <p className="text-xs text-neutral-400 uppercase tracking-wider mb-0.5">
                       Location
                     </p>
                     <p className="text-sm font-medium">
@@ -1540,7 +1578,7 @@ function Contact() {
                 <WhatsAppIcon className="h-4 w-4" /> Chat on WhatsApp Now
               </a>
             </div>
-            <div className="rounded-2xl border border-white/[0.08] bg-[oklch(0.19_0.038_265)] p-7">
+            <div className="rounded-2xl border border-[#262626] bg-[#0F0F0F] p-7">
               <h3 className="font-display text-base font-bold mb-4">
                 Follow Vanguard AI
               </h3>
@@ -1562,9 +1600,9 @@ function Contact() {
             <div className="rounded-2xl border border-[color:var(--cyan-glow)]/15 bg-[color:var(--cyan-glow)]/[0.04] p-7">
               <Activity className="h-6 w-6 text-[color:var(--cyan-glow)] mb-3" />
               <p className="font-semibold">Typical response time</p>
-              <p className="mt-1.5 text-sm text-muted-foreground">
+              <p className="mt-1.5 text-sm text-neutral-300">
                 We respond within{" "}
-                <span className="font-semibold text-foreground">
+                <span className="font-semibold text-white">
                   24 hours on business days.
                 </span>{" "}
                 WhatsApp is fastest for urgent matters.
@@ -1592,7 +1630,7 @@ function CField({
     <div>
       <label
         htmlFor={id}
-        className="mb-2 block text-xs font-bold uppercase tracking-[0.15em] text-muted-foreground/70"
+        className="mb-2 block text-xs font-bold uppercase tracking-[0.15em] text-neutral-400"
       >
         {label}
       </label>

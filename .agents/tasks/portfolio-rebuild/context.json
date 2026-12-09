@@ -1,0 +1,26 @@
+{
+  "project_type": "TanStack Start (React-based SSR framework) + Vite + TypeScript personal portfolio",
+  "language": "TypeScript + React",
+  "build_system": "Vite 8.0.16 with TanStack Router plugin, Tailwind CSS 4.2.1 (new CSS-first config), no traditional tailwind.config file",
+  "test_framework": "None detected in package.json — verification is build success + visual inspection",
+  "build_command": "npm run build",
+  "test_command": "npm run build (no separate test suite)",
+  "verification_instructions": "Run 'npm run build' in c:\\Users\\zohai\\OneDrive\\Desktop\\ai prtoject promt\\zohaib Sumbal. Build must complete with exit code 0. Then run 'npm run preview' and manually verify: (1) light/dark toggle works, (2) all copy is first-person, (3) design matches jawadahmad.me style (clean, minimal, typography-focused), (4) all 12 certifications visible, (5) all projects retained.",
+  "snapshot_or_generated_files": "Build outputs to dist/ folder for Cloudflare Pages deployment. These files are gitignored and regenerated on every build.",
+  "environment_constraints": "Windows environment. GitHub push requires PATH and GH_TOKEN setup (user has steering file for this). Current site is live at https://c4fcb0dc.zohaib-portfolio-7gi.pages.dev/ — do NOT push until local verification complete.",
+  "contribution_requirements": "No AGENTS.md or CONTRIBUTING.md found. User wants: clean personal portfolio like jawadahmad.me (not agency site), light/dark theme only (remove 8-theme system), first-person tone everywhere, all existing data retained (12 certs, 30+ projects, security features).",
+  "key_patterns": "Uses TanStack Router file-based routing. Theme system in src/lib/themes.ts defines 8 dark themes via CSS custom properties applied to :root. ThemeSwitcher component in src/components/theme-switcher.tsx. Global styles in src/styles.css using @theme inline and CSS variables. Portfolio data centralized in src/lib/portfolio-config.ts. Layout components in src/components/site-layout.tsx. Main routes: index.tsx (homepage), about.tsx, portfolio.tsx, services.tsx.",
+  "relevant_files": [
+    "src/lib/themes.ts",
+    "src/components/theme-switcher.tsx",
+    "src/styles.css",
+    "src/lib/portfolio-config.ts",
+    "src/routes/index.tsx",
+    "src/routes/about.tsx",
+    "src/routes/portfolio.tsx",
+    "src/routes/services.tsx",
+    "src/components/site-layout.tsx",
+    "package.json"
+  ],
+  "directory_structure": "Root: build scripts, package.json, vite.config.ts, components.json (shadcn config). src/: main source. src/routes/: TanStack Router pages (index.tsx, about.tsx, portfolio.tsx, services.tsx, contact.tsx, blog.tsx, etc.). src/components/: reusable components (site-layout.tsx, theme-switcher.tsx, ui/ shadcn components). src/lib/: utilities and config (portfolio-config.ts, themes.ts). src/styles.css: global styles and Tailwind config."
+}
