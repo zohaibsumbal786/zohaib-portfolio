@@ -23,10 +23,6 @@ import {
   Instagram,
   Facebook,
   Music2,
-  Compass,
-  PenTool,
-  Hammer,
-  Rocket,
   MessageSquare,
   Receipt,
   Target,
@@ -44,17 +40,10 @@ import {
   Music,
   Pill,
   FlaskConical,
-  Star,
-  Users,
-  TrendingUp,
-  Clock,
   Globe,
   Lock,
   Activity,
-  Building2,
-  HeartPulse,
-  GraduationCap,
-  ShoppingCart,
+  TrendingUp,
 } from "lucide-react";
 
 const WHATSAPP_HREF = PORTFOLIO_CONFIG.whatsapp + "?text=" + encodeURIComponent("Hi Zohaib! I'd like to discuss a project with you.");
@@ -176,163 +165,7 @@ function IndexPage() {
   );
 }
 
-const INDUSTRIES = [
-  {
-    icon: Building2,
-    title: "AI for Real Estate",
-    body: "Lead qualification, property search assistants, valuation workflows, document intelligence, and portfolio dashboards for modern real estate teams.",
-  },
-  {
-    icon: HeartPulse,
-    title: "AI for Healthcare",
-    body: "Patient-facing assistants, monitoring dashboards, workflow automation, and decision-support tools designed around privacy and human oversight.",
-  },
-  {
-    icon: GraduationCap,
-    title: "AI for Education",
-    body: "Learning assistants, assessment tools, student analytics, content workflows, and platforms that help educators personalize outcomes.",
-  },
-  {
-    icon: ShoppingCart,
-    title: "AI for E-commerce",
-    body: "Customer support agents, product discovery, demand forecasting, recommendations, and operations automation that improves conversion and retention.",
-  },
-];
 
-function IndustrySolutions() {
-  useReveal();
-  return (
-    <section className="relative bg-background py-20 sm:py-28">
-      <div className="mx-auto max-w-7xl px-5 lg:px-8">
-        <div className="reveal max-w-2xl">
-          <span className="eyebrow">Industry solutions</span>
-          <h2 className="mt-4 font-display text-4xl font-bold sm:text-5xl">
-            Technology shaped around the way your industry works.
-          </h2>
-          <p className="mt-5 text-lg text-neutral-300">
-            We combine product engineering with domain-aware AI to solve the
-            workflows behind the headline.
-          </p>
-        </div>
-        <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-          {INDUSTRIES.map((industry) => (
-            <article
-              key={industry.title}
-              className="reveal card-3d rounded-2xl border border-[#262626] p-6 transition-all hover:-translate-y-1 hover:border-[#06B6D4]"
-            >
-              <industry.icon className="h-7 w-7 text-[#06B6D4]" />
-              <h3 className="mt-6 font-display text-xl font-bold">
-                {industry.title}
-              </h3>
-              <p className="mt-3 text-sm leading-relaxed text-neutral-300">
-                {industry.body}
-              </p>
-              <Link
-                to="/contact"
-                className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-cyan-700"
-              >
-                Discuss your use case <ArrowRight className="h-4 w-4" />
-              </Link>
-            </article>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function RoiCalculator() {
-  useReveal();
-  const [hours, setHours] = useState(20);
-  const [rate, setRate] = useState(25);
-  const [weeks, setWeeks] = useState(48);
-  const monthlyValue = hours * rate * 4;
-  const annualValue = (monthlyValue * weeks) / 4;
-  return (
-    <section className="relative bg-background py-20 sm:py-28">
-      <div className="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-[1fr_0.9fr] lg:items-center lg:px-8">
-        <div className="reveal">
-          <span className="eyebrow">ROI calculator</span>
-          <h2 className="mt-4 font-display text-4xl font-bold sm:text-5xl">
-            See what one smarter workflow could be worth.
-          </h2>
-          <p className="mt-5 max-w-xl text-lg text-neutral-300">
-            Estimate the annual value of automating repetitive work. This is a
-            directional planning tool, not a promise, and our team can turn the
-            estimate into a scoped business case.
-          </p>
-          <Link
-            to="/contact"
-            className="mt-8 inline-flex items-center gap-2 rounded-full bg-gradient-brand px-6 py-3 text-sm font-bold text-[#0a0e1a]"
-          >
-            Get a detailed estimate <ArrowRight className="h-4 w-4" />
-          </Link>
-        </div>
-        <div className="reveal rounded-2xl border border-[#262626] bg-[#0F0F0F] p-7 shadow-[0_20px_60px_-40px_rgba(6,182,212,0.3)] sm:p-9">
-          <div className="mb-8 flex items-center justify-between border-b border-[#262626] pb-5">
-            <div>
-              <p className="text-sm font-bold text-white">
-                Automation value
-              </p>
-              <p className="mt-1 text-xs text-neutral-400">
-                Adjust the assumptions to model your workflow.
-              </p>
-            </div>
-            <div className="grid h-10 w-10 place-items-center rounded-full bg-cyan-100 text-cyan-700">
-              <TrendingUp className="h-5 w-5" />
-            </div>
-          </div>
-          <label className="block text-sm font-semibold">
-            Hours saved each week{" "}
-            <input
-              type="range"
-              min="1"
-              max="80"
-              value={hours}
-              onChange={(event) => setHours(Number(event.target.value))}
-              className="mt-3 w-full accent-cyan-600"
-            />
-            <span className="mt-2 block text-2xl font-bold text-cyan-700">
-              {hours} hours
-            </span>
-          </label>
-          <label className="mt-7 block text-sm font-semibold">
-            Blended hourly value ($){" "}
-            <input
-              type="number"
-              min="1"
-              value={rate}
-              onChange={(event) => setRate(Number(event.target.value) || 1)}
-              className="mt-3 w-full rounded-xl border border-[#262626] bg-[#0F0F0F] px-4 py-3 text-white"
-            />
-          </label>
-          <label className="mt-7 block text-sm font-semibold">
-            Working weeks per year{" "}
-            <input
-              type="number"
-              min="1"
-              max="52"
-              value={weeks}
-              onChange={(event) => setWeeks(Number(event.target.value) || 1)}
-              className="mt-3 w-full rounded-xl border border-[#262626] bg-[#0F0F0F] px-4 py-3 text-white"
-            />
-          </label>
-          <div className="mt-8 rounded-xl border-t border-[#262626] bg-[#0F0F0F] p-5 pt-5">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-neutral-400">
-              Estimated annual value
-            </p>
-            <p className="mt-2 font-display text-5xl font-bold text-white">
-              ${Math.round(annualValue).toLocaleString()}
-            </p>
-            <p className="mt-2 text-sm text-neutral-300">
-              Approx. ${Math.round(monthlyValue).toLocaleString()} per month
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
 
 /* Circuit background SVG */
 function CircuitField() {
@@ -422,7 +255,7 @@ function Hero() {
               href="#contact"
               className="group inline-flex items-center gap-2.5 rounded-full bg-gradient-brand px-7 py-3.5 text-base font-semibold text-[#0a0e1a] shadow-[0_0_50px_-10px_rgba(63,211,232,0.7)] transition-all hover:scale-105"
             >
-              Start Your Project{" "}
+              Work With Me{" "}
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </a>
             <a
@@ -609,13 +442,12 @@ function Services() {
       />
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <div className="reveal mx-auto max-w-2xl text-center">
-          <span className="eyebrow">What we do</span>
+          <span className="eyebrow">What I do</span>
           <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
             Everything you need to ship intelligent software.
           </h2>
           <p className="mt-5 text-lg text-neutral-300">
-            Six deep capabilities. One team behind all of them. Every engagement
-            ends in production code -- not a presentation.
+            Six deep capabilities. Every engagement ends in production code -- not a presentation.
           </p>
         </div>
         <div className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -665,7 +497,7 @@ function Services() {
               Have a custom project in mind?
             </p>
             <p className="mt-1 text-sm text-neutral-300">
-              We take on complex builds that don't fit a template. Tell us what
+              I take on complex builds that don't fit a template. Tell me what
               you're building.
             </p>
           </div>
@@ -686,17 +518,17 @@ const PILLARS = [
   {
     icon: Zap,
     title: "Agentic-First Engineering",
-    body: "We design with autonomy at the core -- agents and automation built in from the start, not bolted on later.",
+    body: "I design with autonomy at the core -- agents and automation built in from the start, not bolted on later.",
   },
   {
     icon: Layers,
     title: "Full-Stack Ownership",
-    body: "From sensor to dashboard, ML pipeline to production API -- we own the entire build with no handoff gaps.",
+    body: "From sensor to dashboard, ML pipeline to production API -- I own the entire build with no handoff gaps.",
   },
   {
     icon: Gauge,
     title: "Outcome-Driven Delivery",
-    body: "Every project defines success metrics upfront. We ship against real business outcomes, not just feature lists.",
+    body: "Every project defines success metrics upfront. I ship against real business outcomes, not just feature lists.",
   },
   {
     icon: Shield,
@@ -705,13 +537,13 @@ const PILLARS = [
   },
   {
     icon: Globe,
-    title: "Remote-Native Team",
+    title: "Remote-Native Work",
     body: "Async-first, globally connected. Fast communication -- you always talk to the engineer who built it.",
   },
   {
     icon: TrendingUp,
     title: "Continuous Improvement",
-    body: "We ship, monitor, and iterate. Post-launch support and model retraining are part of our standard process.",
+    body: "I ship, monitor, and iterate. Post-launch support and model retraining are part of my standard process.",
   },
 ];
 
@@ -728,21 +560,21 @@ function About() {
       />
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
         <div className="reveal mx-auto max-w-3xl text-center">
-          <span className="eyebrow">About Vanguard AI</span>
+          <span className="eyebrow">About Me</span>
           <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
-            A deliberate team building production-grade AI.
+            Building production-grade AI systems.
           </h2>
           <p className="mt-5 text-lg leading-relaxed text-neutral-300">
-            We combine deep expertise in AI agents, computer vision, IoT, and
+            I combine deep expertise in AI agents, computer vision, IoT, and
             full-stack development with a startup's speed and a craftsman's
-            attention to detail. We don't do proof-of-concepts -- we build and
+            attention to detail. I don't do proof-of-concepts -- I build and
             ship software that runs inside real businesses.
           </p>
           <Link
             to="/about"
             className="mt-7 inline-flex items-center gap-2 rounded-full border border-[#262626] bg-[#0F0F0F] px-6 py-3 text-sm font-semibold text-white transition-all hover:border-[#3B82F6] hover:bg-[#1A1A1A]"
           >
-            Learn more about us <ArrowRight className="h-4 w-4" />
+            Learn more about me <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
         <div className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -759,319 +591,6 @@ function About() {
               <p className="mt-2.5 text-sm leading-relaxed text-neutral-300">
                 {p.body}
               </p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-/* Team Section */
-const TEAM = [
-  {
-    initials: "ZK",
-    name: "Zohaib Ahmed Khan Sumbal",
-    role: "CEO & Lead AI Engineer",
-    color: "from-[#3FD3E8] to-[#4B6EF5]",
-    bio: "Leads AI engineering across agentic systems, retrieval-augmented generation, computer vision, data science, data analytics, IoT embedded AI, and production ML pipelines. Published researcher in non-invasive health monitoring.",
-    skills: [
-      "AI Engineering",
-      "Agentic AI",
-      "RAG",
-      "LangChain",
-      "LangGraph",
-      "CrewAI",
-      "LLM Applications",
-      "Prompt Engineering",
-      "Tool Calling",
-      "Vector Databases",
-      "OpenAI API",
-      "Hugging Face",
-      "Transformers",
-      "Fine-Tuning",
-      "Machine Learning",
-      "Python",
-      "NumPy",
-      "Pandas",
-      "SciPy",
-      "scikit-learn",
-      "PyTorch",
-      "TensorFlow",
-      "XGBoost",
-      "LightGBM",
-      "Statistics",
-      "EDA",
-      "Feature Engineering",
-      "Predictive Modeling",
-      "Data Analytics",
-      "SQL",
-      "Power BI",
-      "Tableau",
-      "DAX",
-      "Data Visualization",
-      "Computer Vision",
-      "OpenCV",
-      "YOLO",
-      "MediaPipe",
-      "Image Processing",
-      "Object Detection",
-      "Image Segmentation",
-      "OCR",
-      "CNNs",
-      "GANs",
-      "ONNX",
-      "FastAPI",
-      "Flask",
-      "Streamlit",
-      "Jupyter",
-      "MLflow",
-      "MLOps",
-      "Docker",
-      "IoT & Embedded AI",
-    ],
-  },
-  {
-    initials: "YS",
-    name: "Yasir Saeed",
-    role: "CTO, AI & Web Engineering",
-    color: "from-[#4B6EF5] to-[#6C5CE7]",
-    bio: "Leads technical delivery across web platforms, SaaS products, mobile-ready applications, APIs, dashboards, integrations, cloud deployments, AI products, and the engineering systems that turn business ideas into reliable software.",
-    skills: [
-      "Web Development",
-      "App Development",
-      "React & Next.js",
-      "Node.js",
-      "TypeScript",
-      "REST & GraphQL APIs",
-      "SaaS Platforms",
-      "UI Engineering",
-      "PostgreSQL",
-      "Cloud Deployment",
-      "AI Integration",
-      "Technical Leadership",
-    ],
-  },
-  {
-    initials: "MA",
-    name: "Muneeb Ali",
-    role: "Data Analyst & BI Specialist",
-    color: "from-[#6C5CE7] to-[#3FD3E8]",
-    bio: "Data Science graduate with hands-on experience in Oracle database systems, SQL, Python analytics, business intelligence, forecasting, and applied machine learning. Built analytics platforms, RAG applications, churn insights, AI assistants, and computer-vision pipelines.",
-    skills: [
-      "SQL",
-      "Python",
-      "Pandas",
-      "NumPy",
-      "Matplotlib",
-      "Seaborn",
-      "EDA",
-      "Data Cleaning",
-      "Statistical Analysis",
-      "Regression",
-      "Classification",
-      "Data Visualization",
-      "Microsoft Excel",
-      "Power BI",
-      "Dashboard Design",
-      "Oracle Database",
-      "Oracle APEX",
-      "MySQL",
-      "PostgreSQL",
-      "Jupyter",
-      "Google Colab",
-      "Forecasting",
-      "RAG",
-      "Streamlit",
-      "FastAPI",
-      "TensorFlow Lite",
-      "Computer Vision",
-      "Git & GitHub",
-    ],
-  },
-];
-
-function Team() {
-  useReveal();
-  return (
-    <section
-      id="team"
-      className="relative scroll-mt-20 bg-background py-28 sm:py-36"
-    >
-      <div
-        aria-hidden
-        className="pointer-events-none absolute inset-0 [background:radial-gradient(ellipse_60%_40%_at_50%_100%,rgba(108,92,231,0.08),transparent)]"
-      />
-      <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
-        <div className="reveal mx-auto max-w-2xl text-center">
-          <span className="eyebrow">The team</span>
-          <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
-            Three experts. One shared standard.
-          </h2>
-          <p className="mt-5 text-lg text-neutral-300">
-            Every member owns their domain completely. You get the specialist --
-            not a generalist pretending to be one.
-          </p>
-        </div>
-        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {TEAM.map((m, i) => (
-            <article
-              key={m.name}
-              className="reveal card-3d group relative overflow-hidden rounded-2xl p-7 transition-all duration-500 hover:-translate-y-2"
-              style={{ transitionDelay: `${i * 70}ms` }}
-            >
-              <div
-                aria-hidden
-                className={`absolute inset-0 -z-10 opacity-0 transition-opacity duration-700 group-hover:opacity-[0.04] bg-gradient-to-br ${m.color}`}
-              />
-              <div
-                className={`relative inline-flex h-[72px] w-[72px] items-center justify-center rounded-2xl bg-gradient-to-br ${m.color} text-2xl font-black text-white shadow-lg`}
-              >
-                {m.initials}
-                <span className="absolute -bottom-1 -right-1 h-4 w-4 rounded-full border-2 border-[oklch(0.19_0.038_265)] bg-[#25D366]" />
-              </div>
-              <h3 className="mt-5 font-display text-lg font-bold">{m.name}</h3>
-              <p
-                className={`mt-1 text-xs font-bold uppercase tracking-[0.18em] bg-gradient-to-r ${m.color} bg-clip-text text-transparent`}
-              >
-                {m.role}
-              </p>
-              <p className="mt-4 text-sm leading-relaxed text-neutral-300">
-                {m.bio}
-              </p>
-              <div className="mt-4 flex flex-wrap gap-1.5">
-                {m.skills.map((sk) => (
-                  <span
-                    key={sk}
-                    className="rounded-lg border border-[#262626] bg-[#0F0F0F] px-2 py-1 text-[10px] font-medium text-neutral-300"
-                  >
-                    {sk}
-                  </span>
-                ))}
-              </div>
-            </article>
-          ))}
-        </div>
-        <div className="reveal mt-10 text-center">
-          <Link
-            to="/about"
-            className="inline-flex items-center gap-2 rounded-full border border-[#262626] bg-[#0F0F0F] px-6 py-3 text-sm font-semibold text-white transition-all hover:border-[#3B82F6] hover:bg-[#1A1A1A]"
-          >
-            Meet the team <ArrowRight className="h-4 w-4" />
-          </Link>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-/* Process Section */
-const STEPS = [
-  {
-    icon: Compass,
-    n: "01",
-    color: "text-[#3FD3E8]",
-    title: "Discovery & Scoping",
-    body: "We audit your data, map your problem, and define clear deliverables and success metrics -- before writing a line of code.",
-  },
-  {
-    icon: PenTool,
-    n: "02",
-    color: "text-[#4B6EF5]",
-    title: "Architecture & Design",
-    body: "We design the system architecture, model selection, UX flows, and data pipelines. Smallest system that solves your problem correctly.",
-  },
-  {
-    icon: Hammer,
-    n: "03",
-    color: "text-[#6C5CE7]",
-    title: "Build & Integrate",
-    body: "Rigorous engineering, AI training, API integrations, and testing in your actual environment. Built in your stack.",
-  },
-  {
-    icon: Rocket,
-    n: "04",
-    color: "text-[#3FD3E8]",
-    title: "Deploy & Iterate",
-    body: "We launch, monitor metrics, handle post-launch issues, and keep improving. Ongoing support is standard.",
-  },
-];
-
-function Process() {
-  useReveal();
-  return (
-    <section
-      id="process"
-      className="relative scroll-mt-20 bg-background py-28 sm:py-36"
-    >
-      <div aria-hidden className="circuit-bg absolute inset-0 opacity-20" />
-      <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
-        <div className="reveal mx-auto max-w-2xl text-center">
-          <span className="eyebrow">How we work</span>
-          <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
-            From first call to deployed system.
-          </h2>
-          <p className="mt-5 text-lg text-neutral-300">
-            A transparent, structured process that removes uncertainty at every
-            stage.
-          </p>
-        </div>
-        <div className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-          {STEPS.map((s, i) => (
-            <div
-              key={s.title}
-              className="reveal relative"
-              style={{ transitionDelay: `${i * 80}ms` }}
-            >
-              <div className="h-full card-3d rounded-2xl p-7 transition-all">
-                <div className="flex items-center justify-between">
-                  <span
-                    className={`font-display text-4xl font-black ${s.color} opacity-25`}
-                  >
-                    {s.n}
-                  </span>
-                  <div className="grid h-11 w-11 place-items-center rounded-xl border border-[#262626] bg-[#0F0F0F]">
-                    <s.icon className={`h-5 w-5 ${s.color}`} />
-                  </div>
-                </div>
-                <h3 className="mt-6 font-display text-lg font-bold">
-                  {s.title}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-neutral-300">
-                  {s.body}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
-        <div className="reveal card-3d mt-12 grid gap-5 rounded-2xl p-8 sm:grid-cols-3">
-          {[
-            {
-              icon: Clock,
-              label: "Fast Turnaround",
-              body: "Most MVP builds complete in 4-8 weeks from kickoff to launch.",
-            },
-            {
-              icon: Lock,
-              label: "NDA & IP Protection",
-              body: "Your code, data, and ideas stay yours. We sign NDAs before discovery.",
-            },
-            {
-              icon: Users,
-              label: "Direct Access",
-              body: "You talk to the engineer who built it -- not a project manager.",
-            },
-          ].map((item) => (
-            <div key={item.label} className="flex items-start gap-4">
-              <div className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gradient-brand">
-                <item.icon className="h-5 w-5 text-[#0a0e1a]" />
-              </div>
-              <div>
-                <p className="font-semibold">{item.label}</p>
-                <p className="mt-1 text-sm text-neutral-300">
-                  {item.body}
-                </p>
-              </div>
             </div>
           ))}
         </div>
@@ -1140,12 +659,12 @@ function Portfolio() {
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
         <div className="reveal flex flex-col items-start justify-between gap-5 sm:flex-row sm:items-end">
           <div className="max-w-2xl">
-            <span className="eyebrow">Our work</span>
+            <span className="eyebrow">My work</span>
             <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
-              22+ projects. Every one production-ready.
+              30+ projects. Every one production-ready.
             </h2>
             <p className="mt-5 text-lg text-neutral-300">
-              A snapshot of what we've built -- from AI agents to full-stack
+              A snapshot of what I've built -- from AI agents to full-stack
               systems. Full portfolio on the next page.
             </p>
           </div>
@@ -1153,7 +672,7 @@ function Portfolio() {
             to="/portfolio"
             className="shrink-0 inline-flex items-center gap-2 rounded-full border border-[#262626] bg-[#0F0F0F] px-5 py-2.5 text-sm font-semibold text-white transition-all hover:border-[#3B82F6] hover:bg-[#1A1A1A]"
           >
-            View all 22+ projects <ArrowUpRight className="h-4 w-4" />
+            View all 30+ projects <ArrowUpRight className="h-4 w-4" />
           </Link>
         </div>
         <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -1200,146 +719,8 @@ function Portfolio() {
             to="/portfolio"
             className="inline-flex items-center gap-2.5 rounded-full bg-gradient-brand px-7 py-3.5 text-sm font-bold text-[#0a0e1a] shadow-[0_0_40px_-10px_rgba(63,211,232,0.5)] transition-all hover:scale-105"
           >
-            See all 22+ projects <ArrowRight className="h-4 w-4" />
+            See all 30+ projects <ArrowRight className="h-4 w-4" />
           </Link>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-/* Testimonials */
-function Testimonials() {
-  useReveal();
-  return (
-    <section className="relative bg-background py-28 sm:py-36">
-      <div aria-hidden className="circuit-bg absolute inset-0 opacity-20" />
-      <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
-        <div className="reveal mx-auto max-w-2xl text-center">
-          <span className="eyebrow">Client feedback</span>
-          <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
-            What clients say.
-          </h2>
-        </div>
-        <div className="mt-14 grid gap-6 md:grid-cols-3">
-          {[
-            {
-              quote:
-                "Zohaib built our AI WhatsApp assistant in 4 weeks. It now handles 80%+ of customer queries autonomously, and our response time dropped from hours to seconds.",
-              name: "Retail Business Owner",
-              company: "E-commerce Client",
-            },
-            {
-              quote:
-                "The fraud detection model he delivered outperformed our previous solution. Clean code, thorough documentation, and excellent communication throughout.",
-              name: "Data Team Lead",
-              company: "Fintech Platform",
-            },
-            {
-              quote:
-                "His Power BI dashboard unified data from 5 different sources. Our executive team now makes data-driven decisions in minutes instead of waiting for weekly reports.",
-              name: "Operations Manager",
-              company: "Manufacturing Business",
-            },
-          ].map((c, i) => (
-            <div
-              key={i}
-              className="reveal card-3d rounded-2xl p-8 transition-all"
-              style={{ transitionDelay: `${i * 80}ms` }}
-            >
-              <div className="flex gap-1 mb-5">
-                {[1, 2, 3, 4, 5].map((s) => (
-                  <Star
-                    key={s}
-                    className="h-4 w-4 fill-[#3FD3E8] text-[#3FD3E8]"
-                  />
-                ))}
-              </div>
-              <p className="text-sm leading-relaxed text-white italic">
-                "{c.quote}"
-              </p>
-              <div className="mt-6 flex items-center gap-3 border-t border-[#262626] pt-5">
-                <div className="grid h-10 w-10 place-items-center rounded-full bg-gradient-brand text-xs font-bold text-[#0a0e1a]">
-                  {c.name
-                    .split(" ")
-                    .map((w) => w[0])
-                    .join("")}
-                </div>
-                <div>
-                  <p className="text-sm font-semibold">{c.name}</p>
-                  <p className="text-xs text-neutral-400">{c.company}</p>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-        <div className="reveal mt-12 grid grid-cols-2 gap-5 sm:grid-cols-4">
-          {[
-            { n: "22+", label: "Projects shipped" },
-            { n: "100%", label: "Production-grade code" },
-            { n: "4-8 wks", label: "Avg delivery time" },
-            { n: "5 Star", label: "Client satisfaction" },
-          ].map((s) => (
-            <div
-              key={s.label}
-              className="rounded-2xl card-3d p-6 text-center"
-            >
-              <p className="font-display text-2xl font-black text-gradient">
-                {s.n}
-              </p>
-              <p className="mt-2 text-xs text-neutral-300">{s.label}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-/* CTA Banner */
-function Cta() {
-  useReveal();
-  return (
-    <section className="relative py-20 sm:py-28 overflow-hidden">
-      <div
-        aria-hidden
-        className="absolute inset-0"
-        style={{ background: "var(--gradient-brand-soft)" }}
-      />
-      <div
-        aria-hidden
-        className="absolute inset-0 [background:radial-gradient(ellipse_70%_60%_at_50%_50%,rgba(63,211,232,0.12),transparent)]"
-      />
-      <div className="relative mx-auto max-w-4xl px-5 text-center lg:px-8">
-        <div className="reveal">
-          <span className="eyebrow">Ready to start?</span>
-          <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-            Let's build something{" "}
-            <span className="text-gradient">that actually ships.</span>
-          </h2>
-          <p className="mx-auto mt-6 max-w-2xl text-lg text-neutral-300">
-            No retainer lock-ins. No bloated teams. Just focused engineers who
-            will build your AI system, deploy it to production, and make sure it
-            works.
-          </p>
-          <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-            <a
-              href="#contact"
-              className="group inline-flex items-center gap-2.5 rounded-full bg-gradient-brand px-8 py-4 text-base font-bold text-[#0a0e1a] shadow-[0_0_60px_-12px_rgba(63,211,232,0.7)] transition-all hover:scale-105"
-            >
-              Start a Project Today{" "}
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-            </a>
-            <a
-              href={WHATSAPP_HREF}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2.5 rounded-full border border-[#262626] bg-[#0F0F0F] px-8 py-4 text-base font-semibold text-white transition-all hover:border-[#25D366] hover:bg-[#25D366]/10"
-            >
-              <WhatsAppIcon className="h-5 w-5 text-[#25D366]" /> Chat on
-              WhatsApp
-            </a>
-          </div>
         </div>
       </div>
     </section>
