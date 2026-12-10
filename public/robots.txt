@@ -3,6 +3,7 @@
 
 User-agent: *
 Allow: /
+# Updated
 
 # Sitemap location
 Sitemap: https://zohaib-portfolio-7gi.pages.dev/sitemap.xml
