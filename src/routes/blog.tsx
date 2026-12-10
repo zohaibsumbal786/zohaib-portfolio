@@ -376,7 +376,7 @@ function BlogPage() {
           </div>
         </PageHero>
 
-        <section className="border-y border-[#262626] bg-[#0F0F0F] py-10">
+        <section className="border-y border-border bg-card py-10">
           <div className="mx-auto max-w-7xl px-5 lg:px-8">
             <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
               <div>
@@ -392,7 +392,7 @@ function BlogPage() {
                   value={query}
                   onChange={(event) => setQuery(event.target.value)}
                   placeholder="Search insights"
-                  className="w-full border border-[#262626] bg-[#0F0F0F] py-3 pl-10 pr-4 text-sm text-white outline-none transition-colors placeholder:text-neutral-400 focus:border-[#06B6D4]"
+                  className="w-full border border-border bg-card py-3 pl-10 pr-4 text-sm text-foreground outline-none transition-colors placeholder:text-muted-foreground focus:border-[#06B6D4]"
                 />
               </label>
             </div>
@@ -402,7 +402,7 @@ function BlogPage() {
                   key={category}
                   type="button"
                   onClick={() => setActiveCategory(category)}
-                  className={`border px-4 py-2 text-xs font-semibold transition-colors ${activeCategory === category ? "border-[#06B6D4] bg-[#06B6D4]/10 text-[#06B6D4]" : "border-[#262626] text-neutral-300 hover:border-[#3B82F6]/50 hover:text-white"}`}
+                  className={`border px-4 py-2 text-xs font-semibold transition-colors ${activeCategory === category ? "border-[#06B6D4] bg-[#06B6D4]/10 text-[#06B6D4]" : "border-border text-neutral-300 hover:border-[#3B82F6]/50 hover:text-foreground"}`}
                 >
                   {category}
                 </button>
@@ -457,7 +457,7 @@ function BlogPage() {
                     <p className="mt-4 flex-1 text-sm leading-relaxed text-muted-foreground">
                       {article.excerpt}
                     </p>
-                    <div className="mt-6 flex items-center justify-between border-t border-[#262626] pt-4 text-xs text-neutral-400">
+                    <div className="mt-6 flex items-center justify-between border-t border-border pt-4 text-xs text-muted-foreground">
                       <span>{article.date}</span>
                       <a
                         href={`/blog/${article.slug}`}
@@ -478,7 +478,7 @@ function BlogPage() {
           </div>
         </section>
 
-        <section className="border-t border-[#262626] bg-[#0F0F0F] py-20">
+        <section className="border-t border-border bg-card py-20">
           <div className="mx-auto max-w-4xl px-5 text-center lg:px-8">
             <p className="eyebrow">Keep building</p>
             <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">
@@ -502,3 +502,4 @@ function BlogPage() {
     </div>
   );
 }
+

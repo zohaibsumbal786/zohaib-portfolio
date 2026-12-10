@@ -108,7 +108,7 @@ function ContactPage() {
   }
 
   const inputCls =
-    "w-full rounded-xl border border-[#262626] bg-[#0F0F0F] px-4 py-3.5 text-sm text-white placeholder:text-neutral-400 transition-all focus:border-[#06B6D4]/50 focus:bg-[#0F0F0F] focus:outline-none focus:ring-2 focus:ring-[#06B6D4]/20";
+    "w-full rounded-xl border border-border bg-card px-4 py-3.5 text-sm text-foreground placeholder:text-muted-foreground transition-all focus:border-[#06B6D4]/50 focus:bg-card focus:outline-none focus:ring-2 focus:ring-[#06B6D4]/20";
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -281,7 +281,7 @@ function ContactPage() {
                       },
                       {
                         icon: Phone,
-                        color: "bg-[#0F0F0F]",
+                        color: "bg-card",
                         label: "Phone",
                         value: WHATSAPP_NUMBER,
                         href: "tel:+923061032323",
@@ -312,7 +312,7 @@ function ContactPage() {
                       </li>
                     ))}
                     <li className="flex items-center gap-4">
-                      <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[#0F0F0F]">
+                      <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-card">
                         <MapPin className="h-4 w-4 text-[#06B6D4]" />
                       </div>
                       <div>
@@ -472,7 +472,7 @@ function FaqItem({
     >
       <button
         onClick={() => setOpen((v) => !v)}
-        className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left transition-colors hover:bg-[#0F0F0F]"
+        className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left transition-colors hover:bg-card"
       >
         <span className="font-semibold text-foreground">{faq.q}</span>
         <span
@@ -482,7 +482,7 @@ function FaqItem({
         </span>
       </button>
       {open && (
-        <div className="border-t border-[#262626] px-6 pb-5 pt-4">
+        <div className="border-t border-border px-6 pb-5 pt-4">
           <p className="text-sm leading-relaxed text-muted-foreground">
             {faq.a}
           </p>
@@ -523,3 +523,4 @@ function Field({
     </div>
   );
 }
+

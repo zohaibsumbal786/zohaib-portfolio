@@ -192,7 +192,7 @@ function ServicesPage() {
               href={WHATSAPP_HREF}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-[#262626] bg-[#0F0F0F] px-7 py-3.5 text-sm font-semibold text-white transition-all hover:border-[#06B6D4] hover:text-[#06B6D4]"
+              className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-7 py-3.5 text-sm font-semibold text-foreground transition-all hover:border-[#06B6D4] hover:text-[#06B6D4]"
             >
               WhatsApp Me
             </a>
@@ -205,7 +205,7 @@ function ServicesPage() {
             {SERVICES.map((s, i) => (
               <article
                 key={s.title}
-                className={`reveal group relative overflow-hidden rounded-3xl border border-[#262626] bg-gradient-to-br ${s.bg} p-8 transition-all hover:border-[#3B82F6]/50 lg:p-10`}
+                className={`reveal group relative overflow-hidden rounded-3xl border border-border bg-gradient-to-br ${s.bg} p-8 transition-all hover:border-[#3B82F6]/50 lg:p-10`}
                 style={{ transitionDelay: `${(i % 2) * 60}ms` }}
               >
                 <div
@@ -248,10 +248,10 @@ function ServicesPage() {
                       {s.useCases.map((uc) => (
                         <div
                           key={uc}
-                          className="flex items-start gap-3 rounded-xl border border-[#262626] bg-[#0F0F0F] px-4 py-3.5"
+                          className="flex items-start gap-3 rounded-xl border border-border bg-card px-4 py-3.5"
                         >
                           <Zap className="mt-0.5 h-4 w-4 shrink-0 text-[#06B6D4]" />
-                          <p className="text-sm text-neutral-300">{uc}</p>
+                          <p className="text-sm text-muted-foreground">{uc}</p>
                         </div>
                       ))}
                     </div>
@@ -345,7 +345,7 @@ function ServicesPage() {
         {/* CTA */}
         <section className="py-20 sm:py-24">
           <div className="mx-auto max-w-4xl px-5 text-center lg:px-8">
-            <div className="reveal rounded-3xl border border-[#262626] bg-gradient-to-br from-[#3FD3E8]/[0.06] to-[#6C5CE7]/[0.06] p-12">
+            <div className="reveal rounded-3xl border border-border bg-gradient-to-br from-[#3FD3E8]/[0.06] to-[#6C5CE7]/[0.06] p-12">
               <h2 className="font-display text-3xl font-bold sm:text-4xl">
                 Ready to get started?
               </h2>
@@ -364,7 +364,7 @@ function ServicesPage() {
                   href={WHATSAPP_HREF}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-2.5 rounded-full border border-[#262626] bg-[#0F0F0F] px-8 py-4 text-base font-semibold transition-all hover:border-[#06B6D4] hover:text-[#06B6D4]"
+                  className="inline-flex items-center gap-2.5 rounded-full border border-border bg-card px-8 py-4 text-base font-semibold transition-all hover:border-[#06B6D4] hover:text-[#06B6D4]"
                 >
                   Chat on WhatsApp
                 </a>
@@ -378,3 +378,4 @@ function ServicesPage() {
     </div>
   );
 }
+

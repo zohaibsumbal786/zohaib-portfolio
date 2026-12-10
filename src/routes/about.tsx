@@ -374,7 +374,7 @@ function AboutPage() {
                 ].map((skill) => (
                   <span
                     key={skill}
-                    className="rounded-lg border border-[#262626] bg-[#0F0F0F] px-2 py-1 text-[10px] font-medium text-neutral-300"
+                    className="rounded-lg border border-border bg-card px-2 py-1 text-[10px] font-medium text-muted-foreground"
                   >
                     {skill}
                   </span>
@@ -385,7 +385,7 @@ function AboutPage() {
                   href={PORTFOLIO_CONFIG.github}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full border border-[#3B82F6] bg-[#3B82F6]/10 px-4 py-2 text-xs font-semibold text-white transition-all hover:border-[#3B82F6] hover:bg-[#3B82F6]/20"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#3B82F6] bg-[#3B82F6]/10 px-4 py-2 text-xs font-semibold text-foreground transition-all hover:border-[#3B82F6] hover:bg-[#3B82F6]/20"
                 >
                   <ExternalLink className="h-3.5 w-3.5" /> View GitHub
                 </a>
@@ -393,7 +393,7 @@ function AboutPage() {
                   href={PORTFOLIO_CONFIG.linkedin}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full border border-[#3B82F6] bg-[#3B82F6]/10 px-4 py-2 text-xs font-semibold text-white transition-all hover:border-[#3B82F6] hover:bg-[#3B82F6]/20"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#3B82F6] bg-[#3B82F6]/10 px-4 py-2 text-xs font-semibold text-foreground transition-all hover:border-[#3B82F6] hover:bg-[#3B82F6]/20"
                 >
                   <ExternalLink className="h-3.5 w-3.5" /> LinkedIn
                 </a>
@@ -421,7 +421,7 @@ function AboutPage() {
                     className="reveal relative flex gap-6"
                     style={{ transitionDelay: `${i * 80}ms` }}
                   >
-                    <div className="relative flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border border-[#262626] bg-gradient-brand text-xs font-black text-[#0a0e1a] shadow-lg">
+                    <div className="relative flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border border-border bg-gradient-brand text-xs font-black text-[#0a0e1a] shadow-lg">
                       {t.year}
                     </div>
                     <div className="flex-1 card-3d rounded-2xl p-5">
@@ -465,7 +465,7 @@ function AboutPage() {
                     {g.items.map((item) => (
                       <span
                         key={item}
-                        className="rounded-lg border border-[#262626] bg-[#0F0F0F] px-3 py-1.5 text-xs font-medium text-neutral-300"
+                        className="rounded-lg border border-border bg-card px-3 py-1.5 text-xs font-medium text-muted-foreground"
                       >
                         {item}
                       </span>
@@ -541,7 +541,7 @@ function AboutPage() {
                       </div>
                     </div>
 
-                    <p className="mt-6 text-base leading-relaxed text-neutral-300">
+                    <p className="mt-6 text-base leading-relaxed text-muted-foreground">
                       Comprehensive 4-year program covering machine learning, deep learning, AI systems, statistical modeling, 
                       data engineering, and software development. Published researcher in IoT-based non-invasive health monitoring 
                       using embedded machine learning on ESP32 platforms.
@@ -576,7 +576,7 @@ function AboutPage() {
                       <a
                         href="/certificates/bs-degree-certificate.jpg"
                         download="Zohaib-BS-Data-Science-Certificate.jpg"
-                        className="inline-flex items-center gap-2.5 rounded-full border border-[#06B6D4] bg-[#06B6D4]/10 px-6 py-3 text-sm font-semibold text-white transition-all hover:border-[#06B6D4] hover:bg-[#06B6D4]/20"
+                        className="inline-flex items-center gap-2.5 rounded-full border border-[#06B6D4] bg-[#06B6D4]/10 px-6 py-3 text-sm font-semibold text-foreground transition-all hover:border-[#06B6D4] hover:bg-[#06B6D4]/20"
                       >
                         <Download className="h-4 w-4" />
                         Download
@@ -586,7 +586,7 @@ function AboutPage() {
 
                   {/* Right: Certificate image preview */}
                   <div className="relative hidden lg:block">
-                    <div className="group/img relative overflow-hidden rounded-2xl border border-[#262626] bg-[#0F0F0F] p-3 shadow-2xl transition-all hover:border-[#06B6D4]">
+                    <div className="group/img relative overflow-hidden rounded-2xl border border-border bg-card p-3 shadow-2xl transition-all hover:border-[#06B6D4]">
                       <img
                         src="/certificates/bs-degree-certificate.jpg"
                         alt="BS Data Science Certificate"
@@ -683,7 +683,7 @@ function AboutPage() {
                           href={cert.file}
                           target="_blank"
                           rel="noreferrer"
-                          className="flex-1 inline-flex items-center justify-center gap-2 rounded-full border border-[#3B82F6]/30 bg-[#3B82F6]/10 px-4 py-2.5 text-xs font-semibold text-white transition-all hover:border-[#3B82F6]/60 hover:bg-[#3B82F6]/20"
+                          className="flex-1 inline-flex items-center justify-center gap-2 rounded-full border border-[#3B82F6]/30 bg-[#3B82F6]/10 px-4 py-2.5 text-xs font-semibold text-foreground transition-all hover:border-[#3B82F6]/60 hover:bg-[#3B82F6]/20"
                         >
                           <Eye className="h-3.5 w-3.5" />
                           View
@@ -691,7 +691,7 @@ function AboutPage() {
                         <a
                           href={cert.file}
                           download
-                          className="inline-flex items-center justify-center gap-2 rounded-full border border-[#06B6D4]/30 bg-[#06B6D4]/10 px-4 py-2.5 text-xs font-semibold text-white transition-all hover:border-[#06B6D4]/60 hover:bg-[#06B6D4]/20"
+                          className="inline-flex items-center justify-center gap-2 rounded-full border border-[#06B6D4]/30 bg-[#06B6D4]/10 px-4 py-2.5 text-xs font-semibold text-foreground transition-all hover:border-[#06B6D4]/60 hover:bg-[#06B6D4]/20"
                         >
                           <Download className="h-3.5 w-3.5" />
                         </a>
@@ -707,7 +707,7 @@ function AboutPage() {
         {/* CTA */}
         <section className="py-16 sm:py-20">
           <div className="mx-auto max-w-4xl px-5 text-center lg:px-8">
-            <div className="reveal rounded-3xl border border-[#262626] bg-gradient-to-br from-[#3FD3E8]/[0.05] to-[#6C5CE7]/[0.05] p-12">
+            <div className="reveal rounded-3xl border border-border bg-gradient-to-br from-[#3FD3E8]/[0.05] to-[#6C5CE7]/[0.05] p-12">
               <h2 className="font-display text-3xl font-bold sm:text-4xl">
                 Ready to work together?
               </h2>
@@ -737,3 +737,5 @@ function AboutPage() {
     </div>
   );
 }
+
+

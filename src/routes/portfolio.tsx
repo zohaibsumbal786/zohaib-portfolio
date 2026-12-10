@@ -512,7 +512,7 @@ function PortfolioPage() {
         />
 
         {/* Stats bar */}
-        <section className="py-10 border-y border-[#262626] bg-[#0F0F0F]">
+        <section className="py-10 border-y border-border bg-card">
           <div className="mx-auto max-w-7xl px-5 lg:px-8">
             <div className="grid grid-cols-2 gap-6 sm:grid-cols-4 text-center">
               {[
@@ -525,7 +525,7 @@ function PortfolioPage() {
                   <p className="font-display text-3xl font-black text-gradient">
                     {s.n}
                   </p>
-                  <p className="mt-1 text-sm text-neutral-300">
+                  <p className="mt-1 text-sm text-muted-foreground">
                     {s.label}
                   </p>
                 </div>
@@ -548,7 +548,7 @@ function PortfolioPage() {
                   className={`rounded-full border px-5 py-2 text-sm font-medium transition-all ${
                     active === cat
                       ? "border-[#06B6D4] bg-[#06B6D4]/10 text-[#06B6D4] shadow-[0_0_20px_-8px_rgba(6,182,212,0.5)]"
-                      : "border-[#262626] bg-[#0F0F0F] text-neutral-300 hover:border-[#3B82F6]/50 hover:text-white"
+                      : "border-border bg-card text-muted-foreground hover:border-[#3B82F6]/50 hover:text-white"
                   }`}
                 >
                   {cat} (
@@ -604,11 +604,11 @@ function PortfolioPage() {
                       </div>
                     ))}
                   </div>
-                  <div className="mt-5 flex flex-wrap gap-1.5 border-t border-[#262626] pt-4">
+                  <div className="mt-5 flex flex-wrap gap-1.5 border-t border-border pt-4">
                     {w.tech.map((t) => (
                       <span
                         key={t}
-                        className="rounded-lg border border-[#262626] bg-[#0F0F0F] px-2.5 py-1 text-[11px] font-medium text-neutral-300"
+                        className="rounded-lg border border-border bg-card px-2.5 py-1 text-[11px] font-medium text-muted-foreground"
                       >
                         {t}
                       </span>
@@ -622,7 +622,7 @@ function PortfolioPage() {
               <div className="mt-10 flex justify-center">
                 <button
                   onClick={() => setShowAll((v) => !v)}
-                  className="inline-flex items-center gap-2.5 rounded-full border border-[#262626] bg-[#0F0F0F] px-7 py-3 text-sm font-semibold text-white transition-all hover:border-[#06B6D4] hover:bg-[#06B6D4]/10 hover:text-[#06B6D4]"
+                  className="inline-flex items-center gap-2.5 rounded-full border border-border bg-card px-7 py-3 text-sm font-semibold text-foreground transition-all hover:border-[#06B6D4] hover:bg-[#06B6D4]/10 hover:text-[#06B6D4]"
                 >
                   {showAll
                     ? "Show less"
@@ -697,7 +697,7 @@ function PortfolioPage() {
                   <p className="font-display text-2xl font-black text-gradient">
                     {cat.count}
                   </p>
-                  <p className="mt-1 text-xs text-neutral-300">
+                  <p className="mt-1 text-xs text-muted-foreground">
                     {cat.label}
                   </p>
                 </div>
@@ -709,7 +709,7 @@ function PortfolioPage() {
         {/* CTA */}
         <section className="py-16 sm:py-20">
           <div className="mx-auto max-w-4xl px-5 text-center lg:px-8">
-            <div className="reveal rounded-3xl border border-[#262626] bg-gradient-to-br from-[#3FD3E8]/[0.05] to-[#6C5CE7]/[0.05] p-12">
+            <div className="reveal rounded-3xl border border-border bg-gradient-to-br from-[#3FD3E8]/[0.05] to-[#6C5CE7]/[0.05] p-12">
               <ExternalLink className="mx-auto h-10 w-10 text-[#06B6D4] mb-5" />
               <h2 className="font-display text-3xl font-bold">
                 Have a unique project?
@@ -733,3 +733,4 @@ function PortfolioPage() {
     </div>
   );
 }
+

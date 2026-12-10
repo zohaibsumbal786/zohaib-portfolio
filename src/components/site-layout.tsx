@@ -7,6 +7,8 @@ import {
   Mail,
   MapPin,
   Phone,
+  Moon,
+  Sun,
 } from "lucide-react";
 
 export const WHATSAPP_NUMBER = "+92 306 1032323";
@@ -90,6 +92,40 @@ export function useReveal() {
   }, []);
 }
 
+export function ThemeToggle() {
+  const [theme, setTheme] = useState<'light' | 'dark'>('dark');
+
+  useEffect(() => {
+    // Read from localStorage on mount
+    const stored = localStorage.getItem('theme') as 'light' | 'dark' | null;
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const initial = stored || (prefersDark ? 'dark' : 'light');
+    setTheme(initial);
+    document.documentElement.classList.toggle('dark', initial === 'dark');
+  }, []);
+
+  const toggleTheme = () => {
+    const newTheme = theme === 'dark' ? 'light' : 'dark';
+    setTheme(newTheme);
+    localStorage.setItem('theme', newTheme);
+    document.documentElement.classList.toggle('dark', newTheme === 'dark');
+  };
+
+  return (
+    <button
+      onClick={toggleTheme}
+      aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
+      className="grid h-9 w-9 place-items-center rounded-lg border border-border bg-card text-foreground transition-colors hover:bg-muted"
+    >
+      {theme === 'dark' ? (
+        <Sun className="h-4 w-4" />
+      ) : (
+        <Moon className="h-4 w-4" />
+      )}
+    </button>
+  );
+}
+
 export function SiteNav() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -109,7 +145,7 @@ export function SiteNav() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled ? "border-b border-white/[0.06] bg-[oklch(0.14_0.025_265)]/95 backdrop-blur-xl" : "bg-transparent"}`}
+      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled ? "border-b border-border bg-background/95 backdrop-blur-xl" : "bg-transparent"}`}
     >
       <div className="mx-auto flex h-[64px] max-w-7xl items-center justify-between px-6 lg:px-8">
         <Link to="/" className="shrink-0">
@@ -144,11 +180,12 @@ export function SiteNav() {
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">
+          <ThemeToggle />
           <a
             href={WHATSAPP_HREF}
             target="_blank"
             rel="noreferrer"
-            className="flex items-center gap-2 rounded-lg border border-white/[0.08] px-4 py-2 text-sm font-medium text-muted-foreground transition-colors hover:border-white/[0.15] hover:text-foreground"
+            className="flex items-center gap-2 rounded-lg border border-border px-4 py-2 text-sm font-medium text-muted-foreground transition-colors hover:border-border hover:text-foreground"
           >
             <WhatsAppIcon className="h-4 w-4 text-[#25D366]" />
             <span className="hidden sm:inline">WhatsApp</span>
@@ -182,7 +219,7 @@ export function SiteNav() {
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-white/[0.06] bg-[oklch(0.14_0.025_265)] lg:hidden">
+        <div className="border-t border-border bg-background lg:hidden">
           <nav className="mx-auto flex max-w-7xl flex-col px-5 py-4 gap-1">
             {[
               { label: "Skills", to: "/services" },
@@ -201,17 +238,17 @@ export function SiteNav() {
                     | "/blog"
                     | "/contact"
                 }
-                className="rounded-lg px-4 py-3 text-sm font-medium text-muted-foreground hover:bg-white/[0.04] hover:text-foreground transition-colors"
+                className="rounded-lg px-4 py-3 text-sm font-medium text-muted-foreground hover:bg-muted hover:text-foreground transition-colors"
               >
                 {item.label}
               </Link>
             ))}
-            <div className="mt-4 flex flex-col gap-2 border-t border-white/[0.06] pt-4">
+            <div className="mt-4 flex flex-col gap-2 border-t border-border pt-4">
               <a
                 href={WHATSAPP_HREF}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center gap-2 rounded-lg border border-white/[0.08] px-4 py-3 text-sm font-medium text-muted-foreground"
+                className="flex items-center gap-2 rounded-lg border border-border px-4 py-3 text-sm font-medium text-muted-foreground"
               >
                 <WhatsAppIcon className="h-4 w-4 text-[#25D366]" />
                 WhatsApp
@@ -250,7 +287,7 @@ const FOOTER_QUICK = [
 
 export function SiteFooter() {
   return (
-    <footer className="relative bg-[oklch(0.12_0.025_265)]">
+    <footer className="relative bg-card">
       <div className="mx-auto max-w-7xl px-5 pt-16 pb-12 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-[1.8fr_1fr_1.2fr_1.4fr]">
           <div>
@@ -362,7 +399,7 @@ export function SiteFooter() {
         </div>
       </div>
 
-      <div className="border-t border-white/[0.06]">
+      <div className="border-t border-border">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-5 py-5 text-xs text-muted-foreground/50 sm:flex-row lg:px-8">
           <p>© 2026 Zohaib Ahmad Khan Sumbal. All rights reserved.</p>
           <div className="flex gap-5">
