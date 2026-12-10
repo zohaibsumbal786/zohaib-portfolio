@@ -129,12 +129,12 @@ export function AIChatbot() {
       {/* Chatbot Window */}
       {isOpen && (
         <div
-          className={`fixed bottom-6 left-6 z-50 flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-[oklch(0.17_0.035_255)] shadow-2xl backdrop-blur-xl transition-all ${
+          className={`fixed bottom-6 left-6 z-50 flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-2xl backdrop-blur-xl transition-all ${
             isMinimized ? "h-16 w-80" : "h-[600px] w-96"
           }`}
         >
           {/* Header */}
-          <div className="flex items-center justify-between border-b border-white/10 bg-gradient-to-r from-[#06B6D4]/10 to-[#7C3AED]/10 px-4 py-3">
+          <div className="flex items-center justify-between border-b border-border bg-gradient-to-r from-[#06B6D4]/10 to-[#7C3AED]/10 px-4 py-3">
             <div className="flex items-center gap-3">
               <div className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-brand">
                 <Bot className="h-5 w-5 text-white" />
@@ -147,14 +147,14 @@ export function AIChatbot() {
             <div className="flex items-center gap-2">
               <button
                 onClick={() => setIsMinimized(!isMinimized)}
-                className="rounded-lg p-2 text-muted-foreground transition-colors hover:bg-white/5 hover:text-foreground"
+                className="rounded-lg p-2 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
                 aria-label={isMinimized ? "Maximize" : "Minimize"}
               >
                 {isMinimized ? <Maximize2 className="h-4 w-4" /> : <Minimize2 className="h-4 w-4" />}
               </button>
               <button
                 onClick={() => setIsOpen(false)}
-                className="rounded-lg p-2 text-muted-foreground transition-colors hover:bg-white/5 hover:text-foreground"
+                className="rounded-lg p-2 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
                 aria-label="Close chat"
               >
                 <X className="h-4 w-4" />
@@ -175,7 +175,7 @@ export function AIChatbot() {
                       className={`max-w-[85%] rounded-2xl px-4 py-3 text-sm leading-relaxed ${
                         msg.role === "user"
                           ? "bg-gradient-brand text-white"
-                          : "border border-white/10 bg-white/5 text-foreground"
+                          : "border border-border bg-muted text-foreground"
                       }`}
                       style={{ whiteSpace: "pre-line" }}
                     >
@@ -186,7 +186,7 @@ export function AIChatbot() {
 
                 {isTyping && (
                   <div className="flex justify-start">
-                    <div className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3">
+                    <div className="rounded-2xl border border-border bg-muted px-4 py-3">
                       <div className="flex gap-1">
                         <span className="h-2 w-2 animate-bounce rounded-full bg-[#06B6D4]" style={{ animationDelay: "0ms" }} />
                         <span className="h-2 w-2 animate-bounce rounded-full bg-[#7C3AED]" style={{ animationDelay: "150ms" }} />
@@ -201,14 +201,14 @@ export function AIChatbot() {
 
               {/* Quick Questions */}
               {messages.length === 1 && (
-                <div className="border-t border-white/10 p-4">
+                <div className="border-t border-border p-4">
                   <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Quick Questions:</p>
                   <div className="space-y-2">
                     {quickQuestions.map((q, idx) => (
                       <button
                         key={idx}
                         onClick={() => handleQuickQuestion(q)}
-                        className="w-full rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-left text-xs text-foreground transition-all hover:border-[#06B6D4]/40 hover:bg-[#06B6D4]/10"
+                        className="w-full rounded-lg border border-border bg-muted px-3 py-2 text-left text-xs text-foreground transition-all hover:border-[#06B6D4]/40 hover:bg-[#06B6D4]/10"
                       >
                         {q}
                       </button>
@@ -218,14 +218,14 @@ export function AIChatbot() {
               )}
 
               {/* Input */}
-              <form onSubmit={handleSubmit} className="border-t border-white/10 p-4">
+              <form onSubmit={handleSubmit} className="border-t border-border p-4">
                 <div className="flex gap-2">
                   <input
                     type="text"
                     value={input}
                     onChange={(e) => setInput(e.target.value)}
                     placeholder="Ask me anything..."
-                    className="flex-1 rounded-lg border border-white/10 bg-white/5 px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-[#06B6D4]/40 focus:outline-none focus:ring-2 focus:ring-[#06B6D4]/20"
+                    className="flex-1 rounded-lg border border-border bg-muted px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-[#06B6D4]/40 focus:outline-none focus:ring-2 focus:ring-[#06B6D4]/20"
                   />
                   <button
                     type="submit"

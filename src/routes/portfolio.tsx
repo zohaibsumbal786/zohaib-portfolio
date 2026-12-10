@@ -548,7 +548,7 @@ function PortfolioPage() {
                   className={`rounded-full border px-5 py-2 text-sm font-medium transition-all ${
                     active === cat
                       ? "border-[#06B6D4] bg-[#06B6D4]/10 text-[#06B6D4] shadow-[0_0_20px_-8px_rgba(6,182,212,0.5)]"
-                      : "border-border bg-card text-muted-foreground hover:border-[#3B82F6]/50 hover:text-white"
+                      : "border-border bg-card text-muted-foreground hover:border-[#3B82F6]/50 hover:text-foreground"
                   }`}
                 >
                   {cat} (

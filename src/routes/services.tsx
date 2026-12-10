@@ -225,7 +225,7 @@ function ServicesPage() {
                     <p className="mt-2 text-base font-semibold text-gradient">
                       {s.tagline}
                     </p>
-                    <p className="mt-4 text-base leading-relaxed text-white">
+                    <p className="mt-4 text-base leading-relaxed text-foreground">
                       {s.body}
                     </p>
                     <div className="mt-6 grid grid-cols-2 gap-y-2.5 gap-x-4">

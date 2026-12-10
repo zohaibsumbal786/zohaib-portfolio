@@ -347,7 +347,7 @@ function AboutPage() {
               <div className="flex items-start gap-5">
                 <div className="relative shrink-0 inline-flex h-[72px] w-[72px] items-center justify-center rounded-2xl bg-gradient-to-br from-[#3FD3E8] to-[#4B6EF5] text-2xl font-black text-white shadow-lg">
                   ZK
-                  <span className="absolute -bottom-1 -right-1 h-4 w-4 rounded-full border-2 border-[oklch(0.19_0.038_265)] bg-[#25D366]" />
+                  <span className="absolute -bottom-1 -right-1 h-4 w-4 rounded-full border-2 border-background bg-[#25D366]" />
                 </div>
                 <div className="flex-1 min-w-0">
                   <h3 className="font-display text-xl font-bold">
@@ -443,11 +443,11 @@ function AboutPage() {
         <section className="relative py-20 sm:py-24">
           <div className="mx-auto max-w-7xl px-5 lg:px-8">
             <div className="reveal flex items-center gap-4 mb-10">
-              <div className="h-px flex-1 bg-[#262626]" />
+              <div className="h-px flex-1 bg-border" />
               <span className="text-xs font-bold uppercase tracking-[0.22em] text-muted-foreground">
                 Technology Stack
               </span>
-              <div className="h-px flex-1 bg-[#262626]" />
+              <div className="h-px flex-1 bg-border" />
             </div>
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {TECH_GROUPS.map((g, i) => (
@@ -723,7 +723,7 @@ function AboutPage() {
                 </Link>
                 <Link
                   to="/portfolio"
-                  className="inline-flex items-center gap-2 rounded-full border border-white/15 px-7 py-3.5 text-sm font-semibold transition-all hover:border-white/25"
+                  className="inline-flex items-center gap-2 rounded-full border border-border px-7 py-3.5 text-sm font-semibold transition-all hover:border-[#06B6D4]/40 hover:bg-[#06B6D4]/10"
                 >
                   See my work
                 </Link>

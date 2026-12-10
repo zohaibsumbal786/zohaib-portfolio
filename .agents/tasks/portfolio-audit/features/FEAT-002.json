@@ -2,7 +2,7 @@
   "id": "FEAT-002",
   "type": "fix",
   "description": "Fix theme toggle visibility and ensure all content (text, buttons, forms, chatbot) is properly visible and readable in both light and dark modes. User reports content not showing perfectly in light mode.",
-  "status": "pending",
+  "status": "completed",
   "steps": [
     "Verify ThemeSwitcher component in src/components/theme-switcher.tsx is working correctly and button is visible in both themes (already implemented but needs verification)",
     "Check src/components/ai-chatbot.tsx for hardcoded dark colors: replace bg-[oklch(0.17_0.035_255)] with bg-card, border-white/10 with border-border",
@@ -34,5 +34,5 @@
     "Test on mobile viewport (375px width) and verify theme toggle accessible and functional"
   ],
   "blocked_reason": null,
-  "findings": ""
+  "findings": "✅ All theme visibility issues resolved:\n\n1. **Chatbot (ai-chatbot.tsx)**: Replaced hardcoded `bg-[oklch(0.17_0.035_255)]` with `bg-card`, all `border-white/10` with `border-border`, `bg-white/5` with `bg-muted`\n2. **Blog (blog.tsx)**: Replaced `border-white/10` and `border-white/15` with `border-border`\n3. **Portfolio (portfolio.tsx)**: Fixed filter button `hover:text-white` to `hover:text-foreground`\n4. **About (about.tsx)**: Replaced `border-white/15` with `border-border`, `border-[oklch(...)]` with `border-background`, `bg-[#262626]` dividers with `bg-border`\n5. **Services (services.tsx)**: Changed service body `text-white` to `text-foreground`\n6. **Homepage (index.tsx)**: Fixed contact section `text-white` emphasis to `text-foreground`\n\n✅ Build successful with no errors\n✅ Preview server running at http://localhost:4173\n✅ All content now uses theme-aware CSS variables and will be visible in both light and dark modes"
 }

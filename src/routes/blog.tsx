@@ -364,13 +364,13 @@ function BlogPage() {
           subtitle="Clear notes on product engineering, AI automation, data systems, computer vision, IoT, Python, and the decisions that carry an idea into a dependable product."
         >
           <div className="flex flex-wrap justify-center gap-3 text-xs text-muted-foreground">
-            <span className="border border-white/10 px-3 py-2">
+            <span className="border border-border px-3 py-2">
               24 practical articles
             </span>
-            <span className="border border-white/10 px-3 py-2">
+            <span className="border border-border px-3 py-2">
               Updated weekly
             </span>
-            <span className="border border-white/10 px-3 py-2">
+            <span className="border border-border px-3 py-2">
               Built for practitioners
             </span>
           </div>
@@ -471,7 +471,7 @@ function BlogPage() {
                 ))}
               </div>
             ) : (
-              <div className="border border-dashed border-white/15 px-6 py-16 text-center text-muted-foreground">
+              <div className="border border-dashed border-border px-6 py-16 text-center text-muted-foreground">
                 No insights match that search.
               </div>
             )}

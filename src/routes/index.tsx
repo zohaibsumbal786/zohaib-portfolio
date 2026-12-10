@@ -983,7 +983,7 @@ function Contact() {
               <p className="font-semibold">Typical response time</p>
               <p className="mt-1.5 text-sm text-muted-foreground">
                 I respond within{" "}
-                <span className="font-semibold text-white">
+                <span className="font-semibold text-foreground">
                   24 hours on business days.
                 </span>{" "}
                 WhatsApp is fastest for urgent matters.
