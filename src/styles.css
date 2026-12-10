@@ -462,10 +462,16 @@
   font-size: 12px;
   font-weight: 500;
   background: rgba(6, 182, 212, 0.1);
-  border: 1px solid rgba(6, 182, 212, 0.25);
-  color: #67e8f9;
+  border: 1px solid rgba(6, 182, 212, 0.3);
+  color: #0891b2;
   cursor: default;
   transition: all 0.2s ease;
+}
+
+.dark .skill-pill {
+  color: #67e8f9;
+  background: rgba(6, 182, 212, 0.1);
+  border-color: rgba(6, 182, 212, 0.25);
 }
 
 .skill-pill:hover {
@@ -518,7 +524,7 @@
 .zk-monogram .zk-name {
   font-weight: 700;
   font-size: 18px;
-  background: linear-gradient(135deg, #e2e8f0 0%, #06b6d4 100%);
+  background: linear-gradient(135deg, #3B82F6 0%, #06b6d4 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

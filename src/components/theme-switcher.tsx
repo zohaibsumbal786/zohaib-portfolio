@@ -7,12 +7,12 @@ import { Sun, Moon } from "lucide-react";
 type Theme = 'light' | 'dark';
 
 export function ThemeSwitcher() {
-  const [theme, setTheme] = useState<Theme>('light');
+  const [theme, setTheme] = useState<Theme>('dark');
 
   // Load saved theme on mount
   useEffect(() => {
     const saved = localStorage.getItem('theme') as Theme;
-    const initial = saved || 'light';
+    const initial = saved || 'dark';
     setTheme(initial);
     applyTheme(initial);
   }, []);
@@ -22,12 +22,10 @@ export function ThemeSwitcher() {
     
     if (newTheme === 'dark') {
       root.classList.add('dark');
-      document.body.style.backgroundColor = '#000000';
-      document.body.style.color = '#FFFFFF';
+      root.style.colorScheme = 'dark';
     } else {
       root.classList.remove('dark');
-      document.body.style.backgroundColor = '#FFFFFF';
-      document.body.style.color = '#0F172A';
+      root.style.colorScheme = 'light';
     }
   };
 
