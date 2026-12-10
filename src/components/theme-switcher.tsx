@@ -34,6 +34,11 @@ export function ThemeSwitcher() {
     setTheme(newTheme);
     localStorage.setItem('theme', newTheme);
     applyTheme(newTheme);
+    
+    // Force re-render after a small delay to ensure CSS updates
+    setTimeout(() => {
+      window.dispatchEvent(new Event('themechange'));
+    }, 10);
   };
 
   return (

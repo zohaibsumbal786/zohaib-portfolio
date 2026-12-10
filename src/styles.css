@@ -639,6 +639,25 @@
   html {
     scroll-behavior: auto;
   }
+  
+  /* Disable animations on restored classes */
+  .card-3d,
+  .card-hover,
+  .glass-card,
+  .skill-pill,
+  .btn-hover,
+  .tech-grid,
+  .tech-beam,
+  .tech-ring,
+  .tech-node {
+    animation: none !important;
+  }
+  
+  .card-3d:hover,
+  .card-hover:hover,
+  .glass-card:hover {
+    transform: none !important;
+  }
 }
 
 /* Focus visible for accessibility */
@@ -648,14 +667,184 @@
 }
 
 /* ========================================
+   RESTORED MISSING CLASSES
+   Professional, subtle animations that enhance UX
+   ======================================== */
+
+/* 3D Card with professional hover effect */
+.card-3d {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  will-change: transform;
+}
+
+.card-3d:hover {
+  transform: translateY(-2px);
+  border-color: rgba(59, 130, 246, 0.3);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.dark .card-3d:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4), 0 0 15px rgba(59, 130, 246, 0.1);
+}
+
+/* Circuit board background pattern for sections */
+.circuit-bg {
+  position: relative;
+  overflow: hidden;
+}
+
+.circuit-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(to right, var(--border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+  background-size: 40px 40px;
+  opacity: 0.3;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.dark .circuit-bg::before {
+  opacity: 0.15;
+}
+
+/* Tech field background container */
+.tech-field {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0.6;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.dark .tech-field {
+  opacity: 0.4;
+}
+
+/* Animated grid lines */
+.tech-grid {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(to right, rgba(59, 130, 246, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
+  animation: grid-flow 20s linear infinite;
+}
+
+@keyframes grid-flow {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(50px, 50px);
+  }
+}
+
+/* Sweeping beam animations */
+.tech-beam {
+  position: absolute;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent, var(--cyan-glow), transparent);
+  opacity: 0.3;
+  animation: beam-sweep 8s ease-in-out infinite;
+}
+
+.tech-beam.two {
+  animation-delay: 4s;
+  background: linear-gradient(to bottom, transparent, var(--blue-glow), transparent);
+}
+
+@keyframes beam-sweep {
+  0%, 100% {
+    left: -2px;
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.3;
+  }
+  50% {
+    left: 50%;
+    opacity: 0.3;
+  }
+  90% {
+    opacity: 0.3;
+  }
+  100% {
+    left: 100%;
+    opacity: 0;
+  }
+}
+
+/* Pulsing rings */
+.tech-ring {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border: 2px solid var(--cyan-glow);
+  border-radius: 50%;
+  opacity: 0;
+  animation: ring-pulse 6s ease-in-out infinite;
+}
+
+.tech-ring.one {
+  top: 10%;
+  left: 10%;
+}
+
+.tech-ring.two {
+  bottom: 10%;
+  right: 10%;
+  animation-delay: 3s;
+  border-color: var(--blue-glow);
+}
+
+@keyframes ring-pulse {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 0.2;
+    transform: scale(1.2);
+  }
+}
+
+/* Glowing nodes */
+.tech-node {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: var(--cyan-glow);
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--cyan-glow);
+  animation: node-glow 3s ease-in-out infinite;
+}
+
+@keyframes node-glow {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.2);
+  }
+}
+
+/* ========================================
    REMOVED HEAVY ANIMATIONS
    These were removed per user request for professional worldwide standard:
-   - .circuit-bg (circuit backgrounds)
-   - .tech-field, .tech-grid, .tech-beam, .tech-ring, .tech-node (tech decorations)
    - .orb, .orb-cyan, .orb-violet, .orb-blue (floating orbs)
    - .hero-3d-element (heavy 3D transforms)
    - .floating-particle (particle effects)
-   - .card-3d with complex rotateX/rotateY
    - Heavy backdrop-blur effects
    - Complex morph animations
    ======================================== */

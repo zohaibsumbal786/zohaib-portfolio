@@ -1,0 +1,38 @@
+{
+  "id": "FEAT-002",
+  "type": "fix",
+  "description": "Fix theme toggle visibility and ensure all content (text, buttons, forms, chatbot) is properly visible and readable in both light and dark modes. User reports content not showing perfectly in light mode.",
+  "status": "pending",
+  "steps": [
+    "Verify ThemeSwitcher component in src/components/theme-switcher.tsx is working correctly and button is visible in both themes (already implemented but needs verification)",
+    "Check src/components/ai-chatbot.tsx for hardcoded dark colors: replace bg-[oklch(0.17_0.035_255)] with bg-card, border-white/10 with border-border",
+    "Scan all route files (index.tsx, portfolio.tsx, about.tsx, services.tsx, contact.tsx, blog.tsx) for hardcoded colors like #000, #fff, #FFFFFF and replace with CSS variables",
+    "Verify gradient text (.text-gradient utility) has proper fallback color for accessibility",
+    "Check form inputs, buttons, and interactive elements use theme-aware border-border and bg-card",
+    "Test all sections in light mode: Hero text, service cards, project cards, about content, contact form, blog posts",
+    "Test chatbot in light mode: panel background, message bubbles, input field, buttons all visible with proper contrast"
+  ],
+  "acceptance_criteria": [
+    "Theme toggle button (Sun/Moon icon) is visible and correctly positioned in top-right corner in both themes",
+    "Clicking theme toggle smoothly switches between light and dark without page flash",
+    "localStorage persists theme choice across page reloads",
+    "In light mode: all text is dark and readable on light backgrounds, all borders are visible",
+    "In dark mode: all text is light and readable on dark backgrounds, maintains current styling",
+    "Chatbot panel is fully visible and functional in both themes with proper contrast",
+    "All form inputs, buttons, and interactive elements are visible and have proper hover states in both themes",
+    "No hardcoded #000 or #fff colors remain in components (all use CSS variables)"
+  ],
+  "verification": [
+    "Run: npm run build && npm run preview",
+    "Open http://localhost:4173 in browser",
+    "Verify theme starts in saved preference or defaults to dark",
+    "Click theme toggle button (top-right) and verify smooth switch to light mode",
+    "In LIGHT MODE: scroll through entire homepage and verify all text is readable, all sections visible, all cards have proper borders",
+    "In LIGHT MODE: open chatbot (bottom-left button) and verify panel, messages, input field all visible with good contrast",
+    "Toggle back to DARK MODE and verify everything still works as before",
+    "Reload page and verify theme persists from localStorage",
+    "Test on mobile viewport (375px width) and verify theme toggle accessible and functional"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}

@@ -1,0 +1,40 @@
+{
+  "id": "FEAT-003",
+  "type": "feat",
+  "description": "Enhance SEO for worldwide professional ranking by adding Open Graph image, comprehensive structured data (Person, WebSite, ProfessionalService schemas), and optimizing meta tags for Pakistan, USA, Europe, and UAE target markets.",
+  "status": "pending",
+  "steps": [
+    "Create professional OG image (1200x630px) with name 'Zohaib Ahmed Khan Sumbal', title 'Data Scientist & AI Engineer', location 'Pakistan', gradient background matching site theme - save to public/og-image.jpg",
+    "Update src/routes/__root.tsx head() to add comprehensive JSON-LD structured data with @graph containing WebSite, Person, and ProfessionalService schemas",
+    "Add areaServed to ProfessionalService schema listing Pakistan, United States, United Arab Emirates, Europe for geographic targeting",
+    "Verify all meta tags in __root.tsx include geo tags (geo.region: PK-MUZ, geo.placename: Muzaffargarh, Pakistan)",
+    "Update public/robots.txt sitemap URL to use current Cloudflare Pages domain: https://zohaib-portfolio-7gi.pages.dev/sitemap.xml",
+    "Verify src/routes/sitemap[.]xml.ts includes all routes with proper priority (homepage 1.0, portfolio/services 0.9, others 0.7-0.8) and weekly/monthly changefreq",
+    "Add meta tags for extended keywords targeting: 'AI Engineer Pakistan', 'Machine Learning Consultant Pakistan', 'Data Scientist Multan', 'AI Developer for hire', 'RAG Systems Expert', 'Computer Vision Engineer'",
+    "Ensure all route-specific head() functions in index.tsx, portfolio.tsx, about.tsx, services.tsx have canonical URLs and proper titles"
+  ],
+  "acceptance_criteria": [
+    "public/og-image.jpg exists and is properly formatted (1200x630px, <500KB)",
+    "Visiting https://zohaib-portfolio-7gi.pages.dev shows OG image in social media preview cards (WhatsApp, LinkedIn, Facebook)",
+    "JSON-LD structured data validates without errors at https://validator.schema.org/",
+    "robots.txt references correct domain and sitemap is accessible at /sitemap.xml",
+    "Sitemap includes all 6 routes (/, /portfolio, /services, /about, /blog, /contact) with proper priorities",
+    "Google Rich Results Test shows Person and ProfessionalService schemas correctly",
+    "Meta tags target all geographic regions: Pakistan, USA, UAE, Europe",
+    "All pages have unique title tags and descriptions",
+    "Canonical URLs are set for all routes"
+  ],
+  "verification": [
+    "Run: npm run build && npm run preview",
+    "Visit http://localhost:4173/robots.txt and verify content is correct",
+    "Visit http://localhost:4173/sitemap.xml and verify XML is valid with all routes",
+    "Use view-source:http://localhost:4173 and check <head> section contains JSON-LD script with @graph",
+    "Copy JSON-LD content and validate at https://validator.schema.org/ - must show no errors",
+    "After deployment, use https://www.opengraph.xyz/ to validate OG tags and image preview",
+    "After deployment, use Google Rich Results Test (https://search.google.com/test/rich-results) on live URL",
+    "Share live URL on WhatsApp and verify OG image and description appear in preview card",
+    "Check meta tags include keywords for Pakistan, USA, UAE, Europe markets"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}

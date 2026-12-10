@@ -1,0 +1,35 @@
+{
+  "id": "FEAT-001",
+  "type": "fix",
+  "description": "Restore missing CSS classes (.card-3d, .tech-field, .tech-grid, .tech-beam, .tech-ring, .tech-node, .circuit-bg) that were removed from src/styles.css but are still referenced in 30+ locations across all route components, causing invisible/broken layouts.",
+  "status": "completed",
+  "steps": [
+    "Read src/styles.css to understand current structure and CSS variable system",
+    "Add .card-3d class with professional hover effects: base styling uses var(--card) background and var(--border), hover translateY(-2px) with theme-aware box-shadow",
+    "Add .tech-field, .tech-grid, .tech-beam (one/two), .tech-ring (one/two), .tech-node classes for Hero section tech background animations using keyframes for grid-flow, beam-sweep, ring-pulse, node-glow",
+    "Add .circuit-bg class for section backgrounds: grid pattern using linear-gradient with theme-aware opacity (lighter in dark mode)",
+    "Add @media (prefers-reduced-motion: reduce) rules to disable animations for accessibility",
+    "Verify all new classes reference CSS variables (var(--card), var(--border), var(--foreground)) not hardcoded colors"
+  ],
+  "acceptance_criteria": [
+    "npm run build completes without errors",
+    "All cards on homepage, portfolio, about, services, contact, blog pages render with proper borders and backgrounds",
+    "Card hover effects work: subtle lift animation on mouse over",
+    "Homepage Hero section shows animated tech field background with grid, beams, rings, and glowing nodes",
+    "About, Services, Portfolio, Contact pages show subtle circuit board background pattern",
+    "Animations respect prefers-reduced-motion setting",
+    "Both light and dark themes display all elements correctly"
+  ],
+  "verification": [
+    "Run: npm run build",
+    "Run: npm run preview",
+    "Open http://localhost:4173 in browser",
+    "Check homepage Hero section for tech animations",
+    "Scroll through all pages and verify all cards are visible with proper styling",
+    "Hover over project cards, service cards, and verify lift animation works",
+    "Toggle theme and verify all backgrounds/borders adapt correctly",
+    "Enable prefers-reduced-motion in browser DevTools and verify animations are disabled"
+  ],
+  "blocked_reason": null,
+  "findings": "Successfully restored all missing CSS classes:\n- .card-3d: Professional hover effect with 2px lift and theme-aware shadows\n- .tech-field, .tech-grid, .tech-beam, .tech-ring, .tech-node: Hero section tech animations with proper keyframes\n- .circuit-bg: Subtle grid pattern background for sections\n- All classes use CSS variables (--card, --border, --foreground, --cyan-glow, --blue-glow)\n- Added prefers-reduced-motion support to disable animations for accessibility\n- Build succeeded with no errors\n- All animations are professional and subtle (no heavy 3D transforms)"
+}
