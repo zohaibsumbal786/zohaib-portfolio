@@ -29,7 +29,18 @@ import {
 
 export const Route = createFileRoute("/services")({
   head: () => ({
-    meta: [{ title: "Services — Zohaib Ahmad Khan Sumbal" }],
+    meta: [
+      { title: "AI & Data Science Services — Zohaib Ahmed Khan Sumbal" },
+      {
+        name: "description",
+        content: "Professional AI engineering and data science services: AI agents & automation, machine learning solutions, computer vision, RAG systems, IoT development, and full-stack applications for businesses worldwide.",
+      },
+      {
+        name: "keywords",
+        content: "AI services, machine learning consulting, AI agent development, computer vision services, RAG system development, IoT solutions, data science consulting, AI development services",
+      },
+    ],
+    links: [{ rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/services" }],
   }),
   component: ServicesPage,
 });

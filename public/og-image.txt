@@ -1,0 +1,58 @@
+OG IMAGE SPECIFICATION FOR PROFESSIONAL DESIGN
+==============================================
+
+Required specifications for public/og-image.jpg:
+
+DIMENSIONS: 1200 x 630 pixels (OpenGraph standard)
+FILE SIZE: < 500KB
+FORMAT: JPG or PNG
+
+CONTENT REQUIREMENTS:
+- Name: "Zohaib Ahmed Khan Sumbal"
+- Title: "Data Scientist & AI Engineer"
+- Location: "Pakistan"
+- Professional headshot photo (if available)
+
+DESIGN SPECIFICATIONS:
+- Background: Gradient matching site theme
+  - Dark background: from #0A0F1E (deep navy) to #1A1F3E (dark purple-blue)
+  - Accent colors: Cyan #3FD3E8 and Blue #4B6EF5 (matching site accent colors)
+  - Use subtle geometric patterns or circuit board patterns from site design
+
+- Typography:
+  - Use 'Space Grotesk' or 'Inter' font family (matching site fonts)
+  - Name: Large, bold, 72-80px
+  - Title: Medium weight, 36-48px
+  - Location: Small, 24-32px with location pin icon
+
+- Layout:
+  - Professional, clean, modern design
+  - Left or center alignment
+  - Adequate padding (60-80px on all sides)
+  - Add subtle glow effects around text using accent colors
+  - Optional: Add AI/tech icons (circuit patterns, neural network nodes)
+
+- Color scheme: 
+  - Text color: White (#FFFFFF) or light gray (#E5E7EB)
+  - Accent highlights: Cyan (#3FD3E8) for name or key elements
+  - Background: Dark gradient as specified above
+
+BRAND CONSISTENCY:
+- Match the site's professional, modern, tech-forward aesthetic
+- Use the same color palette as the main website
+- Maintain clean, minimalist design without clutter
+
+TOOLS TO CREATE:
+- Canva (use OG Image template, 1200x630px)
+- Figma (create custom design)
+- Photoshop or GIMP
+- Online OG image generators (customize with these specs)
+
+TESTING:
+After creating the image:
+1. Upload as public/og-image.jpg
+2. Test file size is < 500KB
+3. Test preview at https://www.opengraph.xyz/
+4. Share URL on WhatsApp/LinkedIn to verify preview card
+
+FILE LOCATION: Save final image as public/og-image.jpg in this project.

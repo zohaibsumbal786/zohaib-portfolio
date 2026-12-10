@@ -94,10 +94,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         },
         {
           name: "keywords",
-          content: "Data Scientist Pakistan, AI Engineer, Machine Learning Expert, Computer Vision, Agentic AI, RAG Systems, IoT Developer, Full Stack Developer, AI Consultant, Zohaib Ahmed Khan Sumbal, MNSUAM, Multan, Muzaffargarh",
+          content: "Data Scientist Pakistan, AI Engineer Pakistan, Machine Learning Consultant Pakistan, Data Scientist Multan, AI Developer for hire, RAG Systems Expert, Computer Vision Engineer, Agentic AI, Machine Learning Expert USA, AI Consultant UAE, IoT Developer Europe, Full Stack Developer, AI Consultant, Zohaib Ahmed Khan Sumbal, MNSUAM, Multan, Muzaffargarh, Artificial Intelligence Services, Deep Learning Engineer, NLP Expert, ChatGPT Integration, Custom AI Solutions",
         },
         { name: "author", content: "Zohaib Ahmed Khan Sumbal" },
-        { name: "robots", content: "index, follow" },
+        { name: "robots", content: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" },
         { name: "language", content: "English" },
         { name: "revisit-after", content: "7 days" },
         { name: "distribution", content: "global" },
@@ -105,11 +105,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         // Open Graph / Facebook
         {
           property: "og:type",
-          content: "website",
+          content: "profile",
         },
         {
           property: "og:url",
-          content: "https://zohaibsumbal.com/",
+          content: "https://zohaib-portfolio-7gi.pages.dev/",
         },
         {
           property: "og:title",
@@ -122,7 +122,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         },
         {
           property: "og:image",
-          content: "https://zohaibsumbal.com/og-image.jpg",
+          content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg",
+        },
+        {
+          property: "og:image:width",
+          content: "1200",
+        },
+        {
+          property: "og:image:height",
+          content: "630",
         },
         {
           property: "og:site_name",
@@ -137,7 +145,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         { name: "twitter:card", content: "summary_large_image" },
         {
           name: "twitter:url",
-          content: "https://zohaibsumbal.com/",
+          content: "https://zohaib-portfolio-7gi.pages.dev/",
         },
         {
           name: "twitter:title",
@@ -150,16 +158,216 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         },
         {
           name: "twitter:image",
-          content: "https://zohaibsumbal.com/og-image.jpg",
+          content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg",
         },
         
-        // Additional SEO
+        // Geographic SEO
         { name: "geo.region", content: "PK-MUZ" },
         { name: "geo.placename", content: "Muzaffargarh, Pakistan" },
         { name: "geo.position", content: "30.0704;71.1931" },
         { name: "ICBM", content: "30.0704, 71.1931" },
       ],
+      scripts: [
+        // JSON-LD Structured Data with @graph for Enhanced SEO
+        {
+          type: "application/ld+json",
+          children: JSON.stringify({
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "WebSite",
+                "@id": "https://zohaib-portfolio-7gi.pages.dev/#website",
+                "url": "https://zohaib-portfolio-7gi.pages.dev/",
+                "name": "Zohaib Ahmed Khan Sumbal - Data Scientist & AI Engineer",
+                "description": "Professional Data Scientist & AI Engineer specializing in agentic AI, machine learning, computer vision, and full-stack development.",
+                "publisher": {
+                  "@id": "https://zohaib-portfolio-7gi.pages.dev/#person"
+                },
+                "inLanguage": "en-US",
+                "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://zohaib-portfolio-7gi.pages.dev/?s={search_term_string}"
+                  },
+                  "query-input": "required name=search_term_string"
+                }
+              },
+              {
+                "@type": "Person",
+                "@id": "https://zohaib-portfolio-7gi.pages.dev/#person",
+                "name": "Zohaib Ahmed Khan Sumbal",
+                "url": "https://zohaib-portfolio-7gi.pages.dev/",
+                "image": {
+                  "@type": "ImageObject",
+                  "url": "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg",
+                  "width": 1200,
+                  "height": 630
+                },
+                "jobTitle": "Data Scientist & AI Engineer",
+                "worksFor": {
+                  "@type": "Organization",
+                  "name": "Freelance / Consultant"
+                },
+                "alumniOf": {
+                  "@type": "CollegeOrUniversity",
+                  "name": "Minhaj University Lahore",
+                  "alternateName": "MNSUAM"
+                },
+                "address": {
+                  "@type": "PostalAddress",
+                  "addressLocality": "Muzaffargarh",
+                  "addressRegion": "Punjab",
+                  "addressCountry": "PK"
+                },
+                "email": "zohaibsumbal786@gmail.com",
+                "telephone": "+923007651469",
+                "sameAs": [
+                  "https://www.linkedin.com/in/zohaib-ahmed-khan-sumbal-5257",
+                  "https://github.com/zohaibsumbal786"
+                ],
+                "knowsAbout": [
+                  "Artificial Intelligence",
+                  "Machine Learning",
+                  "Data Science",
+                  "Computer Vision",
+                  "Natural Language Processing",
+                  "Deep Learning",
+                  "Agentic AI Systems",
+                  "RAG Systems",
+                  "IoT Development",
+                  "Full Stack Development",
+                  "Python",
+                  "TensorFlow",
+                  "PyTorch",
+                  "React",
+                  "Node.js"
+                ],
+                "hasOccupation": {
+                  "@type": "Occupation",
+                  "name": "Data Scientist & AI Engineer",
+                  "occupationLocation": {
+                    "@type": "Country",
+                    "name": "Pakistan"
+                  },
+                  "skills": [
+                    "Python",
+                    "TensorFlow",
+                    "PyTorch",
+                    "React",
+                    "Node.js",
+                    "Machine Learning",
+                    "Deep Learning",
+                    "Computer Vision",
+                    "NLP",
+                    "LangChain",
+                    "OpenCV"
+                  ]
+                }
+              },
+              {
+                "@type": "ProfessionalService",
+                "@id": "https://zohaib-portfolio-7gi.pages.dev/#service",
+                "name": "Zohaib Ahmed Khan Sumbal - AI & Data Science Services",
+                "url": "https://zohaib-portfolio-7gi.pages.dev/services",
+                "description": "Professional AI engineering and data science services including agentic AI systems, machine learning models, computer vision solutions, RAG systems, IoT development, and full-stack applications.",
+                "provider": {
+                  "@id": "https://zohaib-portfolio-7gi.pages.dev/#person"
+                },
+                "areaServed": [
+                  {
+                    "@type": "Country",
+                    "name": "Pakistan"
+                  },
+                  {
+                    "@type": "Country",
+                    "name": "United States"
+                  },
+                  {
+                    "@type": "Country",
+                    "name": "United Arab Emirates"
+                  },
+                  {
+                    "@type": "Place",
+                    "name": "Europe"
+                  }
+                ],
+                "serviceType": [
+                  "AI Agent Development",
+                  "Machine Learning Consulting",
+                  "Computer Vision Solutions",
+                  "RAG System Implementation",
+                  "IoT Development",
+                  "Full Stack Development",
+                  "Data Science Consulting",
+                  "Custom AI Solutions"
+                ],
+                "priceRange": "$$",
+                "hasOfferCatalog": {
+                  "@type": "OfferCatalog",
+                  "name": "AI & Data Science Services",
+                  "itemListElement": [
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "AI Agents & Automation",
+                        "description": "Autonomous AI agents for business automation, customer support, lead qualification, and workflow optimization"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Machine Learning Solutions",
+                        "description": "Custom ML models, predictive analytics, and intelligent systems for business insights"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Computer Vision Systems",
+                        "description": "Object detection, image classification, facial recognition, and video analytics solutions"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "RAG & NLP Systems",
+                        "description": "Retrieval-Augmented Generation systems, chatbots, and natural language processing solutions"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "IoT Development",
+                        "description": "Smart device integration, sensor networks, and IoT automation systems"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Full Stack Development",
+                        "description": "Modern web applications with React, Node.js, and cloud deployment"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          })
+        }
+      ],
       links: [
+        {
+          rel: "icon",
+          type: "image/svg+xml",
+          href: "/favicon.svg",
+        },
         {
           rel: "stylesheet",
           href: appCss,
@@ -174,8 +382,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           rel: "stylesheet",
           href: "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap",
         },
-        { rel: "canonical", href: "https://zohaibsumbal.com/" },
-        { rel: "alternate", hrefLang: "en", href: "https://zohaibsumbal.com/" },
+        { rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+        { rel: "alternate", hrefLang: "en", href: "https://zohaib-portfolio-7gi.pages.dev/" },
       ],
     }),
     shellComponent: RootShell,

@@ -32,13 +32,18 @@ import { useState } from "react";
 export const Route = createFileRoute("/blog")({
   head: () => ({
     meta: [
-      { title: "Insights — Zohaib Ahmad Khan Sumbal" },
+      { title: "Blog & Insights — Zohaib Ahmed Khan Sumbal | AI & Data Science" },
       {
         name: "description",
         content:
-          "Practical insights on AI agents, RAG, machine learning, computer vision, Python, analytics, IoT, and production software engineering.",
+          "Practical insights on AI agents, RAG systems, machine learning, computer vision, Python, analytics, IoT, and production software engineering from an experienced AI engineer.",
+      },
+      {
+        name: "keywords",
+        content: "AI blog, machine learning insights, data science articles, AI engineering blog, tech insights, AI tutorials",
       },
     ],
+    links: [{ rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/blog" }],
   }),
   component: BlogPage,
 });

@@ -28,7 +28,20 @@ import {
 } from "lucide-react";
 
 export const Route = createFileRoute("/contact")({
-  head: () => ({ meta: [{ title: "Contact — Zohaib Ahmad Khan Sumbal" }] }),
+  head: () => ({
+    meta: [
+      { title: "Contact Zohaib Ahmed Khan Sumbal — Hire AI Engineer" },
+      {
+        name: "description",
+        content: "Get in touch to discuss your AI and data science project needs. Available for freelance work and consulting in Pakistan, USA, UAE, and Europe. Let's build intelligent solutions together.",
+      },
+      {
+        name: "keywords",
+        content: "contact AI engineer, hire data scientist, AI consulting contact, machine learning freelancer, get in touch AI expert",
+      },
+    ],
+    links: [{ rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/contact" }],
+  }),
   component: ContactPage,
 });
 

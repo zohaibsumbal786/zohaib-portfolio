@@ -35,7 +35,20 @@ import {
 import { PORTFOLIO_CONFIG } from "@/lib/portfolio-config";
 
 export const Route = createFileRoute("/about")({
-  head: () => ({ meta: [{ title: "About — Zohaib Ahmad Khan Sumbal" }] }),
+  head: () => ({
+    meta: [
+      { title: "About Zohaib Ahmed Khan Sumbal — Data Scientist & AI Engineer" },
+      {
+        name: "description",
+        content: "Learn about my journey in AI and data science. BS Data Science graduate from MNSUAM with expertise in agentic AI, machine learning, computer vision, and full-stack development. 12+ professional certifications.",
+      },
+      {
+        name: "keywords",
+        content: "AI engineer bio, data scientist background, MNSUAM graduate, AI certifications, machine learning expert, professional background",
+      },
+    ],
+    links: [{ rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/about" }],
+  }),
   component: AboutPage,
 });
 
@@ -339,14 +352,16 @@ function AboutPage() {
                 Zohaib, you get the specialist — not a middleman.
               </p>
             </div>
-            <article className="reveal card-3d group relative overflow-hidden rounded-2xl p-8 max-w-3xl mx-auto">
+            <div className="reveal grid lg:grid-cols-[1fr_auto] gap-8 items-center max-w-6xl mx-auto">
+              {/* Left side - Text content */}
+              <article className="card-3d group relative overflow-hidden rounded-2xl p-8">
               <div
                 aria-hidden
                 className="absolute inset-0 -z-10 opacity-0 transition-opacity duration-700 group-hover:opacity-[0.03] bg-gradient-to-br from-[#3FD3E8] to-[#4B6EF5]"
               />
               <div className="flex items-start gap-5">
                 <div className="relative shrink-0 inline-flex h-[72px] w-[72px] items-center justify-center rounded-2xl bg-gradient-to-br from-[#3FD3E8] to-[#4B6EF5] text-2xl font-black text-white shadow-lg">
-                  ZK
+                  ZS
                   <span className="absolute -bottom-1 -right-1 h-4 w-4 rounded-full border-2 border-background bg-[#25D366]" />
                 </div>
                 <div className="flex-1 min-w-0">
@@ -399,6 +414,19 @@ function AboutPage() {
                 </a>
               </div>
             </article>
+            
+            {/* Right side - Profile Picture */}
+            <div className="reveal flex justify-center lg:justify-end">
+              <div className="relative group">
+                <div className="absolute -inset-1 bg-gradient-to-br from-[#3FD3E8] to-[#4B6EF5] rounded-3xl blur opacity-25 group-hover:opacity-40 transition duration-500"></div>
+                <img 
+                  src="/profile-photo.png" 
+                  alt="Zohaib Ahmed Khan Sumbal - AI Expert & Data Scientist"
+                  className="relative w-64 h-64 lg:w-72 lg:h-72 rounded-3xl object-cover shadow-2xl ring-2 ring-[#3FD3E8]/30"
+                />
+              </div>
+            </div>
+            </div>
           </div>
         </section>
 

@@ -1,7 +1,0 @@
-{
-  "task_id": "portfolio-audit",
-  "task_description": "Fix all CSS visibility issues, restore missing styles, verify theme toggle functionality, enhance SEO meta tags and structured data, and optimize performance for worldwide professional ranking",
-  "status": "pending",
-  "feature_order": ["FEAT-001", "FEAT-002", "FEAT-003", "FEAT-004"],
-  "blocked_reason": null
-}

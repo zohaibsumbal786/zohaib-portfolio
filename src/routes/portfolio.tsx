@@ -46,7 +46,20 @@ import {
 } from "lucide-react";
 
 export const Route = createFileRoute("/portfolio")({
-  head: () => ({ meta: [{ title: "Portfolio — Zohaib Ahmad Khan Sumbal" }] }),
+  head: () => ({
+    meta: [
+      { title: "Portfolio — Zohaib Ahmed Khan Sumbal | 30+ AI/ML Projects" },
+      {
+        name: "description",
+        content: "Explore my portfolio of 30+ AI and machine learning projects including agentic AI systems, RAG implementations, computer vision applications, IoT solutions, and full-stack development work.",
+      },
+      {
+        name: "keywords",
+        content: "AI projects, machine learning portfolio, computer vision projects, RAG systems, IoT projects, data science portfolio, AI engineer work",
+      },
+    ],
+    links: [{ rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" }],
+  }),
   component: PortfolioPage,
 });
 

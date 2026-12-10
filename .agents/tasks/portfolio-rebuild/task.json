@@ -1,7 +1,0 @@
-{
-  "task_id": "portfolio-rebuild",
-  "task_description": "Rebuild personal portfolio to match the clean, personal, professional style of jawadahmad.me — replace 8-theme switcher with light/dark toggle, convert all agency copy to first-person, keep all data (12 certs, 30+ projects, security features), and implement minimal typography-focused design",
-  "status": "pending",
-  "feature_order": ["FEAT-001", "FEAT-002", "FEAT-003"],
-  "blocked_reason": null
-}
