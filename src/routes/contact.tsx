@@ -135,15 +135,15 @@ function ContactPage() {
         />
 
         {/* Contact block */}
-        <section className="relative py-16 sm:py-24">
-          <div className="mx-auto max-w-7xl px-5 lg:px-8">
-            <div className="grid gap-10 lg:grid-cols-[1.6fr_1fr]">
+        <section className="relative py-12 sm:py-16 lg:py-24">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div className="grid gap-6 sm:gap-8 lg:gap-10 lg:grid-cols-[1.6fr_1fr]">
               {/* Form */}
               <form
                 ref={formRef}
                 onSubmit={onSubmit}
                 noValidate
-                className="reveal card-3d rounded-2xl p-8 sm:p-10"
+                className="reveal card-3d rounded-2xl p-6 sm:p-8 lg:p-10"
                 aria-label="Project inquiry form"
               >
                 {submitted && (
@@ -160,10 +160,10 @@ function ContactPage() {
                     </div>
                   </div>
                 )}
-                <h2 className="font-display text-2xl font-bold mb-7">
+                <h2 className="font-display text-xl sm:text-2xl font-bold mb-5 sm:mb-7">
                   Send me a message
                 </h2>
-                <div className="grid gap-5 sm:grid-cols-2">
+                <div className="grid gap-4 sm:gap-5 sm:grid-cols-2">
                   <Field label="Full Name *" id="name" error={errors.name}>
                     <input
                       id="name"
@@ -255,26 +255,26 @@ function ContactPage() {
                     />
                   </Field>
                 </div>
-                <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                <div className="mt-6 sm:mt-7 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                   <button
                     type="submit"
-                    className="inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-brand px-7 py-3.5 text-sm font-bold text-[#0a0e1a] shadow-[0_0_40px_-8px_rgba(63,211,232,0.5)] transition-all hover:scale-105"
+                    className="inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-brand px-6 sm:px-7 py-3.5 min-h-[44px] text-sm font-bold text-[#0a0e1a] shadow-[0_0_40px_-8px_rgba(63,211,232,0.5)] transition-all hover:scale-105"
                   >
                     Send Message <ArrowRight className="h-4 w-4" />
                   </button>
-                  <p className="text-xs text-muted-foreground">
+                  <p className="text-xs text-muted-foreground text-center sm:text-left">
                     I reply within 1 business day. No spam, ever.
                   </p>
                 </div>
               </form>
 
               {/* Sidebar */}
-              <aside className="reveal flex flex-col gap-5">
-                <div className="card-3d rounded-2xl p-7">
-                  <h3 className="font-display text-lg font-bold mb-6">
+              <aside className="reveal flex flex-col gap-4 sm:gap-5">
+                <div className="card-3d rounded-2xl p-5 sm:p-7">
+                  <h3 className="font-display text-base sm:text-lg font-bold mb-5 sm:mb-6">
                     Direct Contact
                   </h3>
-                  <ul className="space-y-5">
+                  <ul className="space-y-4 sm:space-y-5">
                     {[
                       {
                         icon: Mail,
@@ -300,16 +300,16 @@ function ContactPage() {
                         href: "tel:+923061032323",
                       },
                     ].map((item) => (
-                      <li key={item.label} className="flex items-center gap-4">
+                      <li key={item.label} className="flex items-center gap-3 sm:gap-4">
                         <div
-                          className={`grid h-10 w-10 shrink-0 place-items-center rounded-xl ${item.color}`}
+                          className={`grid h-9 w-9 sm:h-10 sm:w-10 shrink-0 place-items-center rounded-xl ${item.color}`}
                         >
                           <item.icon
                             className={`h-4 w-4 ${item.iconColor ?? "text-[#0a0e1a]"}`}
                           />
                         </div>
-                        <div className="min-w-0">
-                          <p className="text-xs font-bold uppercase tracking-[0.15em] text-muted-foreground/60">
+                        <div className="min-w-0 flex-1">
+                          <p className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.12em] sm:tracking-[0.15em] text-muted-foreground/60">
                             {item.label}
                           </p>
                           <a
@@ -317,22 +317,22 @@ function ContactPage() {
                             {...(item.external
                               ? { target: "_blank", rel: "noreferrer" }
                               : {})}
-                            className="text-sm font-medium text-foreground transition-colors hover:text-[color:var(--cyan-glow)] truncate block"
+                            className="text-xs sm:text-sm font-medium text-foreground transition-colors hover:text-[color:var(--cyan-glow)] truncate block min-h-[44px] flex items-center"
                           >
                             {item.value}
                           </a>
                         </div>
                       </li>
                     ))}
-                    <li className="flex items-center gap-4">
-                      <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-card">
+                    <li className="flex items-center gap-3 sm:gap-4">
+                      <div className="grid h-9 w-9 sm:h-10 sm:w-10 shrink-0 place-items-center rounded-xl bg-card">
                         <MapPin className="h-4 w-4 text-[#06B6D4]" />
                       </div>
-                      <div>
-                        <p className="text-xs font-bold uppercase tracking-[0.15em] text-muted-foreground/60">
+                      <div className="flex-1">
+                        <p className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.12em] sm:tracking-[0.15em] text-muted-foreground/60">
                           Location
                         </p>
-                        <p className="text-sm font-medium text-foreground">
+                        <p className="text-xs sm:text-sm font-medium text-foreground">
                           Remote-first · Available Globally
                         </p>
                       </div>
@@ -342,7 +342,7 @@ function ContactPage() {
                     href={WHATSAPP_HREF}
                     target="_blank"
                     rel="noreferrer"
-                    className="mt-6 flex w-full items-center justify-center gap-2.5 rounded-xl border border-[#25D366]/25 bg-[#25D366]/10 py-3.5 text-sm font-bold text-[#25D366] transition-all hover:bg-[#25D366]/15"
+                    className="mt-5 sm:mt-6 flex w-full items-center justify-center gap-2.5 rounded-xl border border-[#25D366]/25 bg-[#25D366]/10 py-3.5 min-h-[44px] text-sm font-bold text-[#25D366] transition-all hover:bg-[#25D366]/15"
                   >
                     <WhatsAppIcon className="h-4 w-4" /> Chat on WhatsApp Now
                   </a>
@@ -386,16 +386,16 @@ function ContactPage() {
         </section>
 
         {/* What to expect */}
-        <section className="relative py-16 sm:py-20 overflow-hidden">
+        <section className="relative py-12 sm:py-16 lg:py-20 overflow-hidden">
           <div aria-hidden className="circuit-bg absolute inset-0 opacity-15" />
-          <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
-            <div className="reveal text-center max-w-2xl mx-auto mb-12">
+          <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div className="reveal text-center max-w-2xl mx-auto mb-8 sm:mb-10 lg:mb-12">
               <span className="eyebrow">What happens next</span>
-              <h2 className="mt-4 font-display text-3xl font-bold">
+              <h2 className="mt-3 sm:mt-4 font-display text-2xl sm:text-3xl font-bold">
                 From first message to project kickoff.
               </h2>
             </div>
-            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid gap-4 sm:gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {[
                 {
                   n: "01",
@@ -424,21 +424,21 @@ function ContactPage() {
               ].map((step, i) => (
                 <div
                   key={step.n}
-                  className="reveal card-3d rounded-2xl p-6"
+                  className="reveal card-3d rounded-2xl p-5 sm:p-6"
                   style={{ transitionDelay: `${i * 70}ms` }}
                 >
-                  <div className="flex items-center justify-between mb-5">
-                    <span className="font-display text-3xl font-black text-gradient opacity-40">
+                  <div className="flex items-center justify-between mb-4 sm:mb-5">
+                    <span className="font-display text-2xl sm:text-3xl font-black text-gradient opacity-40">
                       {step.n}
                     </span>
-                    <div className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-brand">
+                    <div className="grid h-9 w-9 sm:h-10 sm:w-10 place-items-center rounded-xl bg-gradient-brand">
                       <step.icon className="h-4 w-4 text-[#0a0e1a]" />
                     </div>
                   </div>
-                  <h3 className="font-display text-base font-bold">
+                  <h3 className="font-display text-sm sm:text-base font-bold">
                     {step.title}
                   </h3>
-                  <p className="mt-2 text-sm text-muted-foreground">
+                  <p className="mt-2 text-xs sm:text-sm text-muted-foreground">
                     {step.body}
                   </p>
                 </div>
@@ -448,11 +448,11 @@ function ContactPage() {
         </section>
 
         {/* FAQ */}
-        <section className="relative py-16 sm:py-20">
-          <div className="mx-auto max-w-4xl px-5 lg:px-8">
-            <div className="reveal text-center mb-12">
+        <section className="relative py-12 sm:py-16 lg:py-20">
+          <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+            <div className="reveal text-center mb-8 sm:mb-10 lg:mb-12">
               <span className="eyebrow">FAQ</span>
-              <h2 className="mt-4 font-display text-3xl font-bold">
+              <h2 className="mt-3 sm:mt-4 font-display text-2xl sm:text-3xl font-bold">
                 Common questions.
               </h2>
             </div>

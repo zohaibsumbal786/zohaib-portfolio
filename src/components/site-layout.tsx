@@ -65,9 +65,9 @@ export function FloatingWhatsApp() {
       target="_blank"
       rel="noreferrer"
       aria-label="Chat on WhatsApp"
-      className="fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 text-sm font-semibold text-white shadow-lg transition-all hover:scale-105 hover:shadow-xl"
+      className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 flex items-center gap-2 rounded-full bg-[#25D366] px-4 py-3 sm:px-5 sm:py-3 min-h-[48px] min-w-[48px] text-sm font-semibold text-white shadow-lg transition-all hover:scale-105 hover:shadow-xl"
     >
-      <WhatsAppIcon className="h-5 w-5" />
+      <WhatsAppIcon className="h-5 w-5 sm:h-5 sm:w-5" />
       <span className="hidden sm:inline">Chat on WhatsApp</span>
     </a>
   );
@@ -115,12 +115,12 @@ export function ThemeToggle() {
     <button
       onClick={toggleTheme}
       aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
-      className="grid h-9 w-9 place-items-center rounded-lg border border-border bg-card text-foreground transition-colors hover:bg-muted"
+      className="grid h-10 w-10 sm:h-9 sm:w-9 place-items-center rounded-lg border border-border bg-card text-foreground transition-colors hover:bg-muted min-h-[44px] min-w-[44px] sm:min-h-0 sm:min-w-0"
     >
       {theme === 'dark' ? (
-        <Sun className="h-4 w-4" />
+        <Sun className="h-4 w-4 sm:h-4 sm:w-4" />
       ) : (
-        <Moon className="h-4 w-4" />
+        <Moon className="h-4 w-4 sm:h-4 sm:w-4" />
       )}
     </button>
   );
@@ -202,7 +202,7 @@ export function SiteNav() {
         <button
           aria-label="Toggle menu"
           onClick={() => setMobileOpen((v) => !v)}
-          className="grid h-9 w-9 place-items-center rounded-lg lg:hidden"
+          className="grid h-10 w-10 place-items-center rounded-lg lg:hidden min-h-[44px] min-w-[44px]"
         >
           <div className="flex flex-col gap-[5px]">
             <span
@@ -288,10 +288,10 @@ const FOOTER_QUICK = [
 export function SiteFooter() {
   return (
     <footer className="relative bg-card">
-      <div className="mx-auto max-w-7xl px-5 pt-16 pb-12 lg:px-8">
-        <div className="grid gap-10 lg:grid-cols-[1.8fr_1fr_1.2fr_1.4fr]">
+      <div className="mx-auto max-w-7xl px-4 pt-12 pb-8 sm:px-6 sm:pt-16 sm:pb-12 lg:px-8">
+        <div className="grid gap-8 sm:gap-10 sm:grid-cols-2 lg:grid-cols-[1.8fr_1fr_1.2fr_1.4fr]">
           <div>
-            <Link to="/" className="inline-flex items-center gap-3 mb-5">
+            <Link to="/" className="inline-flex items-center gap-3 mb-4 sm:mb-5">
               <ZKMonogram />
             </Link>
             <p className="text-sm leading-relaxed text-muted-foreground max-w-xs">
@@ -299,7 +299,7 @@ export function SiteFooter() {
               ML pipelines, computer vision solutions, IoT embedded devices, and
               full-stack applications.
             </p>
-            <div className="mt-6 flex gap-3">
+            <div className="mt-5 sm:mt-6 flex gap-3">
               <Social href={GITHUB_URL} label="GitHub">
                 <Github className="h-4 w-4" />
               </Social>
@@ -313,10 +313,10 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-[0.2em] text-muted-foreground/60 mb-5">
+            <h4 className="text-xs font-bold uppercase tracking-[0.2em] text-muted-foreground/60 mb-4 sm:mb-5">
               Quick Links
             </h4>
-            <ul className="space-y-2.5">
+            <ul className="space-y-2 sm:space-y-2.5">
               {FOOTER_QUICK.map((l) => (
                 <li key={l.to}>
                   <Link
@@ -329,7 +329,7 @@ export function SiteFooter() {
                         | "/blog"
                         | "/contact"
                     }
-                    className="text-sm text-foreground/65 transition-colors hover:text-[color:var(--cyan-glow)]"
+                    className="text-sm text-foreground/65 transition-colors hover:text-[color:var(--cyan-glow)] inline-block min-h-[44px] flex items-center"
                   >
                     {l.label}
                   </Link>
@@ -339,15 +339,15 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-[0.2em] text-muted-foreground/60 mb-5">
+            <h4 className="text-xs font-bold uppercase tracking-[0.2em] text-muted-foreground/60 mb-4 sm:mb-5">
               Services
             </h4>
-            <ul className="space-y-2.5">
+            <ul className="space-y-2 sm:space-y-2.5">
               {FOOTER_SERVICES.map((s) => (
                 <li key={s}>
                   <Link
                     to="/services"
-                    className="text-sm text-foreground/65 transition-colors hover:text-[color:var(--cyan-glow)]"
+                    className="text-sm text-foreground/65 transition-colors hover:text-[color:var(--cyan-glow)] inline-block"
                   >
                     {s}
                   </Link>
@@ -357,17 +357,17 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-[0.2em] text-muted-foreground/60 mb-5">
+            <h4 className="text-xs font-bold uppercase tracking-[0.2em] text-muted-foreground/60 mb-4 sm:mb-5">
               Contact
             </h4>
             <ul className="space-y-3">
               <li>
                 <a
                   href={`mailto:${EMAIL}`}
-                  className="flex items-center gap-2.5 text-sm text-foreground/65 hover:text-[color:var(--cyan-glow)] transition-colors"
+                  className="flex items-center gap-2.5 text-sm text-foreground/65 hover:text-[color:var(--cyan-glow)] transition-colors min-h-[44px]"
                 >
                   <Mail className="h-4 w-4 text-[color:var(--cyan-glow)] shrink-0" />
-                  {EMAIL}
+                  <span className="break-all">{EMAIL}</span>
                 </a>
               </li>
               <li>
@@ -375,7 +375,7 @@ export function SiteFooter() {
                   href={WHATSAPP_HREF}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex items-center gap-2.5 text-sm text-foreground/65 hover:text-[color:var(--cyan-glow)] transition-colors"
+                  className="flex items-center gap-2.5 text-sm text-foreground/65 hover:text-[color:var(--cyan-glow)] transition-colors min-h-[44px]"
                 >
                   <WhatsAppIcon className="h-4 w-4 text-[#25D366] shrink-0" />
                   {WHATSAPP_NUMBER}
@@ -384,13 +384,13 @@ export function SiteFooter() {
               <li>
                 <a
                   href="tel:+923061032323"
-                  className="flex items-center gap-2.5 text-sm text-foreground/65 hover:text-[color:var(--cyan-glow)] transition-colors"
+                  className="flex items-center gap-2.5 text-sm text-foreground/65 hover:text-[color:var(--cyan-glow)] transition-colors min-h-[44px]"
                 >
                   <Phone className="h-4 w-4 text-[color:var(--cyan-glow)] shrink-0" />
                   {WHATSAPP_NUMBER}
                 </a>
               </li>
-              <li className="flex items-center gap-2.5 text-sm text-foreground/65">
+              <li className="flex items-center gap-2.5 text-sm text-foreground/65 min-h-[44px]">
                 <MapPin className="h-4 w-4 text-[color:var(--cyan-glow)] shrink-0" />
                 Muzaffargarh, Pakistan · Remote
               </li>
@@ -400,18 +400,18 @@ export function SiteFooter() {
       </div>
 
       <div className="border-t border-border">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-5 py-5 text-xs text-muted-foreground/50 sm:flex-row lg:px-8">
-          <p>© 2026 Zohaib Ahmad Khan Sumbal. All rights reserved.</p>
-          <div className="flex gap-5">
-            <a href="#" className="hover:text-foreground transition-colors">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 py-4 sm:px-6 sm:py-5 text-xs text-muted-foreground/50 sm:flex-row lg:px-8">
+          <p className="text-center sm:text-left">© 2026 Zohaib Ahmad Khan Sumbal. All rights reserved.</p>
+          <div className="flex gap-4 sm:gap-5">
+            <a href="#" className="hover:text-foreground transition-colors min-h-[44px] flex items-center">
               Privacy Policy
             </a>
-            <a href="#" className="hover:text-foreground transition-colors">
+            <a href="#" className="hover:text-foreground transition-colors min-h-[44px] flex items-center">
               Terms of Service
             </a>
           </div>
-          <p className="text-gradient font-bold tracking-[0.2em] text-[10px]">
-            DATA SCIENTIST · AI ENGINEER · PAKISTAN
+          <p className="text-gradient font-bold tracking-[0.15em] sm:tracking-[0.2em] text-[10px] text-center sm:text-left">
+            DATA SCIENTIST · AI ENGINEER
           </p>
         </div>
       </div>
@@ -434,13 +434,13 @@ export function PageHero({
   children?: React.ReactNode;
 }) {
   return (
-    <section className="relative isolate flex min-h-[55vh] items-center overflow-hidden pt-20">
-      <div className="relative mx-auto w-full max-w-7xl px-5 py-20 lg:px-8">
+    <section className="relative isolate flex min-h-[50vh] sm:min-h-[55vh] items-center overflow-hidden pt-20">
+      <div className="relative mx-auto w-full max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
         <div className="mx-auto max-w-3xl text-center">
-          <div className="reveal inline-flex items-center gap-2.5 rounded-full border border-[#3FD3E8]/25 bg-[#3FD3E8]/8 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-[color:var(--cyan-glow)] mb-6">
+          <div className="reveal inline-flex items-center gap-2.5 rounded-full border border-[#3FD3E8]/25 bg-[#3FD3E8]/8 px-3 py-1.5 sm:px-4 sm:py-2 text-[10px] sm:text-xs font-semibold uppercase tracking-[0.15em] sm:tracking-[0.2em] text-[color:var(--cyan-glow)] mb-5 sm:mb-6">
             {eyebrow}
           </div>
-          <h1 className="reveal font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+          <h1 className="reveal font-display text-2xl font-bold leading-tight tracking-tight sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl">
             {title}
             {titleGradient && (
               <>
@@ -449,10 +449,10 @@ export function PageHero({
               </>
             )}
           </h1>
-          <p className="reveal mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
+          <p className="reveal mx-auto mt-5 sm:mt-6 max-w-2xl text-base sm:text-lg leading-relaxed text-muted-foreground px-2">
             {subtitle}
           </p>
-          {children && <div className="reveal mt-8">{children}</div>}
+          {children && <div className="reveal mt-6 sm:mt-8">{children}</div>}
         </div>
       </div>
     </section>

@@ -230,47 +230,48 @@ function Hero() {
       className="relative isolate flex min-h-[88svh] items-center overflow-hidden border-b border-border bg-background pt-20"
     >
       <TechField />
-      <div className="relative mx-auto w-full max-w-7xl px-5 py-20 lg:px-8">
-        <div className="grid lg:grid-cols-[1fr_auto] gap-12 items-center">
+      <div className="relative mx-auto w-full max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-20">
+        <div className="grid lg:grid-cols-[1fr_auto] gap-8 lg:gap-12 items-center">
           {/* Left side - Text content */}
           <div className="max-w-4xl">
-          <div className="reveal inline-flex items-center gap-2.5 border-l-2 border-[#3FD3E8] px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-[color:var(--cyan-glow)] mb-8">
+          <div className="reveal inline-flex items-center gap-2 sm:gap-2.5 border-l-2 border-[#3FD3E8] px-3 sm:px-4 py-2 text-[10px] sm:text-xs font-semibold uppercase tracking-[0.15em] sm:tracking-[0.2em] text-[color:var(--cyan-glow)] mb-6 sm:mb-8">
             <span className="relative flex h-2 w-2">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[color:var(--cyan-glow)] opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-[color:var(--cyan-glow)]" />
             </span>
-            DATA SCIENTIST · AI ENGINEER · PAKISTAN
+            <span className="hidden sm:inline">DATA SCIENTIST · AI ENGINEER · PAKISTAN</span>
+            <span className="sm:hidden">AI ENGINEER · PAKISTAN</span>
           </div>
-          <h1 className="reveal font-display text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-[5.25rem]">
+          <h1 className="reveal font-display text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl md:text-5xl lg:text-6xl xl:text-[5.25rem]">
             Zohaib Ahmed
             <br />
             <span className="bg-gradient-to-r from-[#3B82F6] to-[#06B6D4] bg-clip-text text-transparent">Khan Sumbal</span>
           </h1>
-          <p className="reveal mt-5 text-2xl font-semibold text-[color:var(--cyan-glow)]">
+          <p className="reveal mt-4 sm:mt-5 text-lg sm:text-xl md:text-2xl font-semibold text-[color:var(--cyan-glow)]">
             {PORTFOLIO_CONFIG.title}
           </p>
-          <p className="reveal mt-7 max-w-2xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
+          <p className="reveal mt-5 sm:mt-7 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg lg:text-xl">
             {PORTFOLIO_CONFIG.bio}
           </p>
-          <div className="reveal mt-10 flex flex-wrap items-center gap-4">
+          <div className="reveal mt-8 sm:mt-10 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 sm:gap-4">
             <a
               href="#contact"
-              className="group inline-flex items-center gap-2.5 rounded-full bg-gradient-brand px-7 py-3.5 text-base font-semibold text-[#0a0e1a] shadow-[0_0_50px_-10px_rgba(63,211,232,0.7)] transition-all hover:scale-105"
+              className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-brand px-6 sm:px-7 py-3.5 min-h-[44px] text-sm sm:text-base font-semibold text-[#0a0e1a] shadow-[0_0_50px_-10px_rgba(63,211,232,0.7)] transition-all hover:scale-105"
             >
               Work With Me{" "}
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </a>
             <a
               href="#projects"
-              className="inline-flex items-center gap-2.5 rounded-full border border-border bg-card px-7 py-3.5 text-base font-semibold text-foreground transition-all hover:border-[#3B82F6] hover:bg-muted"
+              className="inline-flex items-center justify-center gap-2.5 rounded-full border border-border bg-card px-6 sm:px-7 py-3.5 min-h-[44px] text-sm sm:text-base font-semibold text-foreground transition-all hover:border-[#3B82F6] hover:bg-muted"
             >
               View Projects <ArrowUpRight className="h-4 w-4" />
             </a>
           </div>
         </div>
         
-        {/* Right side - Profile Picture */}
-        <div className="reveal hidden lg:flex justify-center lg:justify-end">
+        {/* Right side - Profile Picture - Also show on mobile */}
+        <div className="reveal flex justify-center lg:justify-end mt-8 lg:mt-0">
           <div className="relative group">
             {/* Glowing background effect */}
             <div className="absolute -inset-4 bg-gradient-to-br from-[#3FD3E8] via-[#3B82F6] to-[#4B6EF5] rounded-full blur-2xl opacity-30 group-hover:opacity-50 transition duration-500 animate-pulse"></div>
@@ -279,34 +280,34 @@ function Hero() {
               <img 
                 src="/profile-photo.png" 
                 alt="Zohaib Ahmed Khan Sumbal - AI Expert"
-                className="relative w-80 h-80 rounded-full object-cover shadow-2xl ring-4 ring-[#3FD3E8]/30 mix-blend-lighten dark:mix-blend-normal"
+                className="relative w-48 h-48 sm:w-64 sm:h-64 lg:w-80 lg:h-80 rounded-full object-cover shadow-2xl ring-4 ring-[#3FD3E8]/30 mix-blend-lighten dark:mix-blend-normal"
                 style={{
                   filter: 'drop-shadow(0 25px 50px rgba(63, 211, 232, 0.5))',
                 }}
               />
               {/* Active status badge */}
-              <div className="absolute bottom-8 right-8 flex items-center gap-2 bg-background/90 backdrop-blur-sm rounded-full px-4 py-2 border border-[#25D366]/30 shadow-lg">
-                <span className="relative flex h-3 w-3">
+              <div className="absolute bottom-4 right-4 sm:bottom-6 sm:right-6 lg:bottom-8 lg:right-8 flex items-center gap-1.5 sm:gap-2 bg-background/90 backdrop-blur-sm rounded-full px-2.5 sm:px-4 py-1.5 sm:py-2 border border-[#25D366]/30 shadow-lg">
+                <span className="relative flex h-2 w-2 sm:h-3 sm:w-3">
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#25D366] opacity-75"></span>
-                  <span className="relative inline-flex h-3 w-3 rounded-full bg-[#25D366]"></span>
+                  <span className="relative inline-flex h-2 w-2 sm:h-3 sm:w-3 rounded-full bg-[#25D366]"></span>
                 </span>
-                <span className="text-xs font-semibold text-foreground">Available for hire</span>
+                <span className="text-[10px] sm:text-xs font-semibold text-foreground">Available for hire</span>
               </div>
             </div>
           </div>
         </div>
         </div>
         
-        <div className="reveal mt-20 grid max-w-3xl grid-cols-2 gap-1 overflow-hidden rounded-2xl border border-border bg-border sm:grid-cols-4">
+        <div className="reveal mt-12 sm:mt-16 lg:mt-20 grid max-w-3xl grid-cols-2 gap-1 overflow-hidden rounded-2xl border border-border bg-border sm:grid-cols-4">
           {PORTFOLIO_CONFIG.stats.map((s) => (
             <div
               key={s.label}
-              className="bg-card px-6 py-6 text-center"
+              className="bg-card px-4 py-4 sm:px-6 sm:py-6 text-center"
             >
-              <p className="font-display text-3xl font-bold text-[#06B6D4]">
+              <p className="font-display text-2xl sm:text-3xl font-bold text-[#06B6D4]">
                 {s.n}
               </p>
-              <p className="mt-1.5 text-xs text-muted-foreground">{s.label}</p>
+              <p className="mt-1 sm:mt-1.5 text-[10px] sm:text-xs text-muted-foreground">{s.label}</p>
             </div>
           ))}
         </div>
@@ -465,27 +466,27 @@ function Services() {
   return (
     <section
       id="services"
-      className="relative scroll-mt-20 bg-background py-28 sm:py-36"
+      className="relative scroll-mt-20 bg-background py-16 sm:py-24 lg:py-28 xl:py-36"
     >
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 [background:radial-gradient(ellipse_80%_50%_at_50%_-20%,rgba(63,211,232,0.07),transparent)]"
       />
-      <div className="mx-auto max-w-7xl px-5 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="reveal mx-auto max-w-2xl text-center">
           <span className="eyebrow">What I do</span>
-          <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
+          <h2 className="mt-3 sm:mt-4 font-display text-2xl font-bold tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
             Everything you need to ship intelligent software.
           </h2>
-          <p className="mt-5 text-lg text-muted-foreground">
+          <p className="mt-4 sm:mt-5 text-base sm:text-lg text-muted-foreground px-4">
             Six deep capabilities. Every engagement ends in production code -- not a presentation.
           </p>
         </div>
-        <div className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 sm:mt-12 lg:mt-16 grid gap-5 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((s, i) => (
             <article
               key={s.title}
-              className="reveal card-3d group relative overflow-hidden rounded-2xl p-8 transition-all duration-500 hover:-translate-y-1.5"
+              className="reveal card-3d group relative overflow-hidden rounded-2xl p-6 sm:p-8 transition-all duration-500 hover:-translate-y-1.5"
               style={{ transitionDelay: `${(i % 3) * 50}ms` }}
             >
               <div
@@ -494,27 +495,27 @@ function Services() {
               />
               <div className="relative">
                 <div
-                  className={`inline-flex h-13 w-13 items-center justify-center rounded-2xl bg-gradient-to-br ${s.color} p-3 shadow-lg`}
+                  className={`inline-flex h-12 w-12 sm:h-13 sm:w-13 items-center justify-center rounded-2xl bg-gradient-to-br ${s.color} p-2.5 sm:p-3 shadow-lg`}
                 >
-                  <s.icon className="h-6 w-6 text-white" />
+                  <s.icon className="h-5 w-5 sm:h-6 sm:w-6 text-white" />
                 </div>
-                <h3 className="mt-6 font-display text-xl font-bold">
+                <h3 className="mt-5 sm:mt-6 font-display text-lg sm:text-xl font-bold">
                   {s.title}
                 </h3>
-                <p className="mt-1.5 text-sm font-semibold text-gradient">
+                <p className="mt-1.5 text-xs sm:text-sm font-semibold text-gradient">
                   {s.tagline}
                 </p>
-                <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
+                <p className="mt-3 sm:mt-4 text-sm leading-relaxed text-muted-foreground">
                   {s.body}
                 </p>
-                <ul className="mt-5 space-y-2.5">
+                <ul className="mt-4 sm:mt-5 space-y-2 sm:space-y-2.5">
                   {s.bullets.map((b) => (
                     <li
                       key={b}
-                      className="flex items-start gap-2.5 text-sm text-foreground"
+                      className="flex items-start gap-2 sm:gap-2.5 text-xs sm:text-sm text-foreground"
                     >
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#06B6D4]" />
-                      {b}
+                      <Check className="mt-0.5 h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0 text-[#06B6D4]" />
+                      <span>{b}</span>
                     </li>
                   ))}
                 </ul>
@@ -522,9 +523,9 @@ function Services() {
             </article>
           ))}
         </div>
-        <div className="reveal card-3d mt-12 overflow-hidden rounded-2xl p-8 sm:flex sm:items-center sm:justify-between gap-6">
+        <div className="reveal card-3d mt-8 sm:mt-12 overflow-hidden rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
           <div>
-            <p className="font-display text-xl font-bold">
+            <p className="font-display text-lg sm:text-xl font-bold">
               Have a custom project in mind?
             </p>
             <p className="mt-1 text-sm text-muted-foreground">
@@ -534,7 +535,7 @@ function Services() {
           </div>
           <Link
             to="/services"
-            className="mt-5 inline-flex shrink-0 items-center gap-2 rounded-full bg-gradient-brand px-6 py-3 text-sm font-semibold text-[#0a0e1a] transition-all hover:scale-105 sm:mt-0"
+            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-gradient-brand px-5 sm:px-6 py-3 min-h-[44px] text-sm font-semibold text-[#0a0e1a] transition-all hover:scale-105"
           >
             Explore all services <ArrowRight className="h-4 w-4" />
           </Link>
@@ -583,19 +584,19 @@ function About() {
   return (
     <section
       id="about"
-      className="relative scroll-mt-20 bg-background py-28 sm:py-36"
+      className="relative scroll-mt-20 bg-background py-16 sm:py-24 lg:py-28 xl:py-36"
     >
       <div
         aria-hidden
         className="circuit-bg absolute inset-0 opacity-25 [mask-image:radial-gradient(ellipse_at_center,black_20%,transparent_70%)]"
       />
-      <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="reveal mx-auto max-w-3xl text-center">
           <span className="eyebrow">About Me</span>
-          <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
+          <h2 className="mt-3 sm:mt-4 font-display text-2xl font-bold tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
             Building production-grade AI systems.
           </h2>
-          <p className="mt-5 text-lg leading-relaxed text-muted-foreground">
+          <p className="mt-4 sm:mt-5 text-base sm:text-lg leading-relaxed text-muted-foreground px-2">
             I combine deep expertise in AI agents, computer vision, IoT, and
             full-stack development with a startup's speed and a craftsman's
             attention to detail. I don't do proof-of-concepts -- I build and
@@ -603,23 +604,23 @@ function About() {
           </p>
           <Link
             to="/about"
-            className="mt-7 inline-flex items-center gap-2 rounded-full border border-border bg-card px-6 py-3 text-sm font-semibold text-foreground transition-all hover:border-[#3B82F6] hover:bg-muted"
+            className="mt-5 sm:mt-7 inline-flex items-center gap-2 rounded-full border border-border bg-card px-5 sm:px-6 py-2.5 sm:py-3 min-h-[44px] text-sm font-semibold text-foreground transition-all hover:border-[#3B82F6] hover:bg-muted"
           >
             Learn more about me <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
-        <div className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 sm:mt-12 lg:mt-16 grid gap-4 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {PILLARS.map((p, i) => (
             <div
               key={p.title}
-              className="reveal card-3d rounded-2xl p-7 transition-all hover:-translate-y-1"
+              className="reveal card-3d rounded-2xl p-5 sm:p-7 transition-all hover:-translate-y-1"
               style={{ transitionDelay: `${i * 50}ms` }}
             >
-              <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-brand mb-5">
-                <p.icon className="h-5 w-5 text-[#0a0e1a]" />
+              <div className="inline-flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-xl bg-gradient-brand mb-4 sm:mb-5">
+                <p.icon className="h-4 w-4 sm:h-5 sm:w-5 text-[#0a0e1a]" />
               </div>
-              <h3 className="font-display text-lg font-bold">{p.title}</h3>
-              <p className="mt-2.5 text-sm leading-relaxed text-muted-foreground">
+              <h3 className="font-display text-base sm:text-lg font-bold">{p.title}</h3>
+              <p className="mt-2 sm:mt-2.5 text-sm leading-relaxed text-muted-foreground">
                 {p.body}
               </p>
             </div>
@@ -681,36 +682,36 @@ function Portfolio() {
   return (
     <section
       id="work"
-      className="relative scroll-mt-20 bg-background py-28 sm:py-36"
+      className="relative scroll-mt-20 bg-background py-16 sm:py-24 lg:py-28 xl:py-36"
     >
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 [background:radial-gradient(ellipse_80%_50%_at_50%_0%,rgba(63,211,232,0.06),transparent)]"
       />
-      <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
-        <div className="reveal flex flex-col items-start justify-between gap-5 sm:flex-row sm:items-end">
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="reveal flex flex-col items-start justify-between gap-4 sm:gap-5 sm:flex-row sm:items-end">
           <div className="max-w-2xl">
             <span className="eyebrow">My work</span>
-            <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
+            <h2 className="mt-3 sm:mt-4 font-display text-2xl font-bold tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
               30+ projects. Every one production-ready.
             </h2>
-            <p className="mt-5 text-lg text-muted-foreground">
+            <p className="mt-4 sm:mt-5 text-base sm:text-lg text-muted-foreground">
               A snapshot of what I've built -- from AI agents to full-stack
               systems. Full portfolio on the next page.
             </p>
           </div>
           <Link
             to="/portfolio"
-            className="shrink-0 inline-flex items-center gap-2 rounded-full border border-border bg-card px-5 py-2.5 text-sm font-semibold text-foreground transition-all hover:border-[#3B82F6] hover:bg-muted"
+            className="shrink-0 inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 sm:px-5 py-2.5 min-h-[44px] text-sm font-semibold text-foreground transition-all hover:border-[#3B82F6] hover:bg-muted"
           >
             View all 30+ projects <ArrowUpRight className="h-4 w-4" />
           </Link>
         </div>
-        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 sm:mt-10 lg:mt-12 grid gap-5 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
           {WORK_PREVIEW.map((w, i) => (
             <article
               key={w.title}
-              className="reveal card-3d group relative overflow-hidden rounded-2xl p-7 transition-all duration-500 hover:-translate-y-1.5"
+              className="reveal card-3d group relative overflow-hidden rounded-2xl p-5 sm:p-7 transition-all duration-500 hover:-translate-y-1.5"
               style={{ transitionDelay: `${(i % 3) * 50}ms` }}
             >
               <div
@@ -719,24 +720,24 @@ function Portfolio() {
                 style={{ background: "var(--gradient-brand)" }}
               />
               <div className="flex items-start justify-between">
-                <div className="grid h-12 w-12 place-items-center rounded-xl bg-gradient-brand shadow-md">
-                  <w.icon className="h-5 w-5 text-[#0a0e1a]" />
+                <div className="grid h-10 w-10 sm:h-12 sm:w-12 place-items-center rounded-xl bg-gradient-brand shadow-md">
+                  <w.icon className="h-4 w-4 sm:h-5 sm:w-5 text-[#0a0e1a]" />
                 </div>
-                <span className="rounded-full border border-border px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+                <span className="rounded-full border border-border px-2.5 sm:px-3 py-1 text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.15em] sm:tracking-[0.18em] text-muted-foreground">
                   {w.tag}
                 </span>
               </div>
-              <h3 className="mt-6 font-display text-lg font-bold leading-snug">
+              <h3 className="mt-5 sm:mt-6 font-display text-base sm:text-lg font-bold leading-snug">
                 {w.title}
               </h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              <p className="mt-2.5 sm:mt-3 text-xs sm:text-sm leading-relaxed text-muted-foreground">
                 {w.body}
               </p>
-              <div className="mt-5 flex flex-wrap gap-1.5">
+              <div className="mt-4 sm:mt-5 flex flex-wrap gap-1.5">
                 {w.tech.map((t) => (
                   <span
                     key={t}
-                    className="rounded-lg border border-border bg-card px-2.5 py-1 text-[11px] font-medium text-muted-foreground"
+                    className="rounded-lg border border-border bg-card px-2 sm:px-2.5 py-1 text-[10px] sm:text-[11px] font-medium text-muted-foreground"
                   >
                     {t}
                   </span>
@@ -745,10 +746,10 @@ function Portfolio() {
             </article>
           ))}
         </div>
-        <div className="reveal mt-10 text-center">
+        <div className="reveal mt-8 sm:mt-10 text-center">
           <Link
             to="/portfolio"
-            className="inline-flex items-center gap-2.5 rounded-full bg-gradient-brand px-7 py-3.5 text-sm font-bold text-[#0a0e1a] shadow-[0_0_40px_-10px_rgba(63,211,232,0.5)] transition-all hover:scale-105"
+            className="inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-brand px-6 sm:px-7 py-3.5 min-h-[44px] text-sm font-bold text-[#0a0e1a] shadow-[0_0_40px_-10px_rgba(63,211,232,0.5)] transition-all hover:scale-105"
           >
             See all 30+ projects <ArrowRight className="h-4 w-4" />
           </Link>
@@ -802,36 +803,36 @@ function Contact() {
   return (
     <section
       id="contact"
-      className="relative scroll-mt-20 bg-background py-28 sm:py-36"
+      className="relative scroll-mt-20 bg-background py-16 sm:py-24 lg:py-28 xl:py-36"
     >
-      <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="reveal mx-auto max-w-2xl text-center">
           <span className="eyebrow">Get in touch</span>
-          <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">
+          <h2 className="mt-3 sm:mt-4 font-display text-2xl font-bold tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
             Let's talk about your project.
           </h2>
-          <p className="mt-5 text-lg text-muted-foreground">
+          <p className="mt-4 sm:mt-5 text-base sm:text-lg text-muted-foreground px-2">
             Describe what you're building. I'll respond with a focused plan
             within one business day.
           </p>
         </div>
-        <div className="mt-14 grid gap-10 lg:grid-cols-[1.5fr_1fr]">
+        <div className="mt-10 sm:mt-12 lg:mt-14 grid gap-6 sm:gap-8 lg:gap-10 lg:grid-cols-[1.5fr_1fr]">
           <form
             ref={formRef}
             onSubmit={onSubmit}
             noValidate
-            className="reveal rounded-2xl border border-border bg-card p-8 sm:p-10"
+            className="reveal rounded-2xl border border-border bg-card p-6 sm:p-8 lg:p-10"
             aria-label="Project inquiry form"
           >
             {submitted && (
-              <div className="mb-7 flex items-start gap-3 rounded-xl border border-[color:var(--cyan-glow)]/30 bg-[color:var(--cyan-glow)]/[0.08] px-5 py-4">
-                <Check className="mt-0.5 h-5 w-5 shrink-0 text-[color:var(--cyan-glow)]" />
-                <p className="text-sm text-foreground">
+              <div className="mb-6 sm:mb-7 flex items-start gap-2.5 sm:gap-3 rounded-xl border border-[color:var(--cyan-glow)]/30 bg-[color:var(--cyan-glow)]/[0.08] px-4 sm:px-5 py-3.5 sm:py-4">
+                <Check className="mt-0.5 h-4 w-4 sm:h-5 sm:w-5 shrink-0 text-[color:var(--cyan-glow)]" />
+                <p className="text-xs sm:text-sm text-foreground">
                   Thanks! I'll review your project and respond within 24 hours with a detailed plan.
                 </p>
               </div>
             )}
-            <div className="grid gap-5 sm:grid-cols-2">
+            <div className="grid gap-4 sm:gap-5 sm:grid-cols-2">
               <CField label="Full Name *" id="name" error={errors.name}>
                 <input
                   id="name"
@@ -883,7 +884,7 @@ function Contact() {
                 </select>
               </CField>
             </div>
-            <div className="mt-5">
+            <div className="mt-4 sm:mt-5">
               <CField
                 label="Project Details *"
                 id="message"
@@ -899,80 +900,80 @@ function Contact() {
                 />
               </CField>
             </div>
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <div className="mt-6 sm:mt-7 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
               <button
                 type="submit"
-                className="inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-brand px-7 py-3.5 text-sm font-bold text-[#0a0e1a] shadow-[0_0_40px_-8px_rgba(63,211,232,0.5)] transition-all hover:scale-105"
+                className="inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-brand px-6 sm:px-7 py-3.5 min-h-[44px] text-sm font-bold text-[#0a0e1a] shadow-[0_0_40px_-8px_rgba(63,211,232,0.5)] transition-all hover:scale-105"
               >
                 Send Message <ArrowRight className="h-4 w-4" />
               </button>
-              <p className="text-xs text-muted-foreground">
+              <p className="text-xs text-muted-foreground text-center sm:text-left">
                 I reply within 1 business day. No spam.
               </p>
             </div>
           </form>
-          <aside className="reveal flex flex-col gap-5">
-            <div className="rounded-2xl border border-border bg-card p-7">
-              <h3 className="font-display text-lg font-bold mb-5">
+          <aside className="reveal flex flex-col gap-4 sm:gap-5">
+            <div className="rounded-2xl border border-border bg-card p-5 sm:p-7">
+              <h3 className="font-display text-base sm:text-lg font-bold mb-4 sm:mb-5">
                 Direct Contact
               </h3>
-              <ul className="space-y-4">
-                <li className="flex items-center gap-3.5">
-                  <div className="grid h-9 w-9 place-items-center rounded-lg bg-gradient-brand">
+              <ul className="space-y-3.5 sm:space-y-4">
+                <li className="flex items-center gap-3 sm:gap-3.5">
+                  <div className="grid h-9 w-9 sm:h-10 sm:w-10 shrink-0 place-items-center rounded-lg bg-gradient-brand">
                     <Mail className="h-4 w-4 text-[#0a0e1a]" />
                   </div>
-                  <div>
-                    <p className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
+                  <div className="min-w-0 flex-1">
+                    <p className="text-[10px] sm:text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
                       Email
                     </p>
                     <a
                       href={`mailto:${EMAIL}`}
-                      className="text-sm font-medium hover:text-[color:var(--cyan-glow)] transition-colors"
+                      className="text-xs sm:text-sm font-medium hover:text-[color:var(--cyan-glow)] transition-colors truncate block"
                     >
                       {EMAIL}
                     </a>
                   </div>
                 </li>
-                <li className="flex items-center gap-3.5">
-                  <div className="grid h-9 w-9 place-items-center rounded-lg bg-[#25D366]/20">
+                <li className="flex items-center gap-3 sm:gap-3.5">
+                  <div className="grid h-9 w-9 sm:h-10 sm:w-10 shrink-0 place-items-center rounded-lg bg-[#25D366]/20">
                     <WhatsAppIcon className="h-4 w-4 text-[#25D366]" />
                   </div>
-                  <div>
-                    <p className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
+                  <div className="min-w-0 flex-1">
+                    <p className="text-[10px] sm:text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
                       WhatsApp
                     </p>
                     <a
                       href={WHATSAPP_HREF}
                       target="_blank"
                       rel="noreferrer"
-                      className="text-sm font-medium hover:text-[color:var(--cyan-glow)] transition-colors"
+                      className="text-xs sm:text-sm font-medium hover:text-[color:var(--cyan-glow)] transition-colors"
                     >
                       {WHATSAPP_NUMBER}
                     </a>
                   </div>
                 </li>
-                <li className="flex items-center gap-3.5">
-                  <div className="grid h-9 w-9 place-items-center rounded-lg bg-card">
+                <li className="flex items-center gap-3 sm:gap-3.5">
+                  <div className="grid h-9 w-9 sm:h-10 sm:w-10 shrink-0 place-items-center rounded-lg bg-card">
                     <Phone className="h-4 w-4 text-[#06B6D4]" />
                   </div>
-                  <div>
-                    <p className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
+                  <div className="min-w-0 flex-1">
+                    <p className="text-[10px] sm:text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
                       Phone
                     </p>
                     <a
                       href="tel:+923156977277"
-                      className="text-sm font-medium hover:text-[color:var(--cyan-glow)] transition-colors"
+                      className="text-xs sm:text-sm font-medium hover:text-[color:var(--cyan-glow)] transition-colors"
                     >
                       {WHATSAPP_NUMBER}
                     </a>
                   </div>
                 </li>
-                <li className="flex items-center gap-3.5">
-                  <div className="grid h-9 w-9 place-items-center rounded-lg bg-card">
+                <li className="flex items-center gap-3 sm:gap-3.5">
+                  <div className="grid h-9 w-9 sm:h-10 sm:w-10 shrink-0 place-items-center rounded-lg bg-card">
                     <MapPin className="h-4 w-4 text-[#06B6D4]" />
                   </div>
-                  <div>
-                    <p className="text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
+                  <div className="min-w-0 flex-1">
+                    <p className="text-[10px] sm:text-xs text-muted-foreground uppercase tracking-wider mb-0.5">
                       Location
                     </p>
                     <p className="text-sm font-medium">

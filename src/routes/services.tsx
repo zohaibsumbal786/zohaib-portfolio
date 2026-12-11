@@ -211,64 +211,64 @@ function ServicesPage() {
         </PageHero>
 
         {/* Service cards */}
-        <section className="relative py-20 sm:py-28">
-          <div className="mx-auto max-w-7xl px-5 lg:px-8 space-y-8">
+        <section className="relative py-12 sm:py-16 lg:py-20 xl:py-28">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-6 sm:space-y-8">
             {SERVICES.map((s, i) => (
               <article
                 key={s.title}
-                className={`reveal group relative overflow-hidden rounded-3xl border border-border bg-gradient-to-br ${s.bg} p-8 transition-all hover:border-[#3B82F6]/50 lg:p-10`}
+                className={`reveal group relative overflow-hidden rounded-2xl sm:rounded-3xl border border-border bg-gradient-to-br ${s.bg} p-6 sm:p-8 lg:p-10 transition-all hover:border-[#3B82F6]/50`}
                 style={{ transitionDelay: `${(i % 2) * 60}ms` }}
               >
                 <div
                   aria-hidden
-                  className={`pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full opacity-0 blur-3xl transition-opacity duration-700 group-hover:opacity-25 bg-gradient-to-br ${s.color}`}
+                  className={`pointer-events-none absolute -right-20 sm:-right-24 -top-20 sm:-top-24 h-48 w-48 sm:h-64 sm:w-64 rounded-full opacity-0 blur-3xl transition-opacity duration-700 group-hover:opacity-25 bg-gradient-to-br ${s.color}`}
                 />
-                <div className="grid gap-10 lg:grid-cols-[1fr_1fr]">
+                <div className="grid gap-6 sm:gap-8 lg:gap-10 lg:grid-cols-[1fr_1fr]">
                   <div>
                     <div
-                      className={`inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br ${s.color} shadow-lg mb-5`}
+                      className={`inline-flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-2xl bg-gradient-to-br ${s.color} shadow-lg mb-4 sm:mb-5`}
                     >
-                      <s.icon className="h-7 w-7 text-white" />
+                      <s.icon className="h-6 w-6 sm:h-7 sm:w-7 text-white" />
                     </div>
-                    <h2 className="font-display text-2xl font-bold lg:text-3xl">
+                    <h2 className="font-display text-xl sm:text-2xl lg:text-3xl font-bold">
                       {s.title}
                     </h2>
-                    <p className="mt-2 text-base font-semibold text-gradient">
+                    <p className="mt-2 text-sm sm:text-base font-semibold text-gradient">
                       {s.tagline}
                     </p>
-                    <p className="mt-4 text-base leading-relaxed text-foreground">
+                    <p className="mt-3 sm:mt-4 text-sm sm:text-base leading-relaxed text-foreground">
                       {s.body}
                     </p>
-                    <div className="mt-6 grid grid-cols-2 gap-y-2.5 gap-x-4">
+                    <div className="mt-5 sm:mt-6 grid grid-cols-1 sm:grid-cols-2 gap-y-2 sm:gap-y-2.5 gap-x-3 sm:gap-x-4">
                       {s.bullets.map((b) => (
                         <div
                           key={b}
-                          className="flex items-start gap-2 text-sm text-foreground/80"
+                          className="flex items-start gap-2 text-xs sm:text-sm text-foreground/80"
                         >
-                          <Check className="mt-0.5 h-4 w-4 shrink-0 text-[color:var(--cyan-glow)]" />
-                          {b}
+                          <Check className="mt-0.5 h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0 text-[color:var(--cyan-glow)]" />
+                          <span>{b}</span>
                         </div>
                       ))}
                     </div>
                   </div>
                   <div>
-                    <p className="text-xs font-bold uppercase tracking-[0.2em] text-muted-foreground/70 mb-4">
+                    <p className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.18em] sm:tracking-[0.2em] text-muted-foreground/70 mb-3 sm:mb-4">
                       Use Cases
                     </p>
-                    <div className="space-y-3">
+                    <div className="space-y-2.5 sm:space-y-3">
                       {s.useCases.map((uc) => (
                         <div
                           key={uc}
-                          className="flex items-start gap-3 rounded-xl border border-border bg-card px-4 py-3.5"
+                          className="flex items-start gap-2.5 sm:gap-3 rounded-xl border border-border bg-card px-3 sm:px-4 py-3 sm:py-3.5"
                         >
-                          <Zap className="mt-0.5 h-4 w-4 shrink-0 text-[#06B6D4]" />
-                          <p className="text-sm text-muted-foreground">{uc}</p>
+                          <Zap className="mt-0.5 h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0 text-[#06B6D4]" />
+                          <p className="text-xs sm:text-sm text-muted-foreground">{uc}</p>
                         </div>
                       ))}
                     </div>
                     <Link
                       to="/contact"
-                      className={`mt-6 inline-flex items-center gap-2 rounded-full bg-gradient-to-r ${s.color} px-5 py-2.5 text-sm font-bold text-white shadow-md transition-all hover:scale-105`}
+                      className={`mt-5 sm:mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r ${s.color} px-4 sm:px-5 py-2.5 min-h-[44px] text-sm font-bold text-white shadow-md transition-all hover:scale-105`}
                     >
                       Inquire about {s.title.split(" ")[0]}{" "}
                       <ArrowRight className="h-4 w-4" />
@@ -281,16 +281,16 @@ function ServicesPage() {
         </section>
 
         {/* Why us */}
-        <section className="relative py-20 sm:py-28 overflow-hidden">
+        <section className="relative py-12 sm:py-16 lg:py-20 xl:py-28 overflow-hidden">
           <div aria-hidden className="circuit-bg absolute inset-0 opacity-20" />
-          <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
-            <div className="reveal text-center max-w-2xl mx-auto mb-14">
+          <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div className="reveal text-center max-w-2xl mx-auto mb-10 sm:mb-12 lg:mb-14">
               <span className="eyebrow">Why work with me</span>
-              <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">
+              <h2 className="mt-3 sm:mt-4 font-display text-2xl sm:text-3xl md:text-4xl font-bold">
                 I don't just advise. I build and ship.
               </h2>
             </div>
-            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid gap-4 sm:gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {[
                 {
                   icon: Clock,
@@ -335,16 +335,16 @@ function ServicesPage() {
               ].map((item, i) => (
                 <div
                   key={item.title}
-                  className="reveal glass-card rounded-2xl p-6 transition-all hover:border-[#3B82F6]/50"
+                  className="reveal glass-card rounded-2xl p-5 sm:p-6 transition-all hover:border-[#3B82F6]/50"
                   style={{ transitionDelay: `${(i % 4) * 50}ms` }}
                 >
-                  <div className="grid h-11 w-11 place-items-center rounded-xl bg-gradient-brand mb-4">
-                    <item.icon className="h-5 w-5 text-[#0a0e1a]" />
+                  <div className="grid h-10 w-10 sm:h-11 sm:w-11 place-items-center rounded-xl bg-gradient-brand mb-3 sm:mb-4">
+                    <item.icon className="h-4 w-4 sm:h-5 sm:w-5 text-[#0a0e1a]" />
                   </div>
-                  <h3 className="font-display text-base font-bold">
+                  <h3 className="font-display text-sm sm:text-base font-bold">
                     {item.title}
                   </h3>
-                  <p className="mt-2 text-sm text-muted-foreground">
+                  <p className="mt-2 text-xs sm:text-sm text-muted-foreground">
                     {item.body}
                   </p>
                 </div>
@@ -354,20 +354,20 @@ function ServicesPage() {
         </section>
 
         {/* CTA */}
-        <section className="py-20 sm:py-24">
-          <div className="mx-auto max-w-4xl px-5 text-center lg:px-8">
-            <div className="reveal rounded-3xl border border-border bg-gradient-to-br from-[#3FD3E8]/[0.06] to-[#6C5CE7]/[0.06] p-12">
-              <h2 className="font-display text-3xl font-bold sm:text-4xl">
+        <section className="py-12 sm:py-16 lg:py-20 xl:py-24">
+          <div className="mx-auto max-w-4xl px-4 sm:px-6 text-center lg:px-8">
+            <div className="reveal rounded-2xl sm:rounded-3xl border border-border bg-gradient-to-br from-[#3FD3E8]/[0.06] to-[#6C5CE7]/[0.06] p-8 sm:p-10 lg:p-12">
+              <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-bold">
                 Ready to get started?
               </h2>
-              <p className="mt-4 text-lg text-muted-foreground">
+              <p className="mt-3 sm:mt-4 text-base sm:text-lg text-muted-foreground px-2">
                 Tell me your challenge. I'll respond with a focused plan within
                 one business day.
               </p>
-              <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4">
                 <Link
                   to="/contact"
-                  className="inline-flex items-center gap-2.5 rounded-full bg-gradient-brand px-8 py-4 text-base font-bold text-[#0a0e1a] shadow-[0_0_50px_-10px_rgba(63,211,232,0.6)] transition-all hover:scale-105"
+                  className="inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-brand px-6 sm:px-8 py-3.5 sm:py-4 min-h-[48px] text-sm sm:text-base font-bold text-[#0a0e1a] shadow-[0_0_50px_-10px_rgba(63,211,232,0.6)] transition-all hover:scale-105"
                 >
                   Start a Project <ArrowRight className="h-4 w-4" />
                 </Link>
@@ -375,7 +375,7 @@ function ServicesPage() {
                   href={WHATSAPP_HREF}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-2.5 rounded-full border border-border bg-card px-8 py-4 text-base font-semibold transition-all hover:border-[#06B6D4] hover:text-[#06B6D4]"
+                  className="inline-flex items-center justify-center gap-2.5 rounded-full border border-border bg-card px-6 sm:px-8 py-3.5 sm:py-4 min-h-[48px] text-sm sm:text-base font-semibold transition-all hover:border-[#06B6D4] hover:text-[#06B6D4]"
                 >
                   Chat on WhatsApp
                 </a>
