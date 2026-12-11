@@ -1,0 +1,47 @@
+{
+  "id": "FEAT-003",
+  "type": "feat",
+  "description": "Add niche branding and advanced project categorization. Add specialization badges to portfolio hero (AI Agent Expert, Computer Vision Specialist, IoT Systems Engineer, Full-Stack AI Developer). Add project category filter system with tech-specific subcategories (expand beyond current 5 categories to include: AI Agents, Computer Vision, IoT, Machine Learning, Deep Learning, RAG Systems, Full-Stack, Data Science). Add project feature badges (Featured Project, Production-Ready, Open Source, Research) to project cards based on project attributes. Update about.tsx and services.tsx to link relevant projects per service type.",
+  "status": "pending",
+  "steps": [
+    "Read src/routes/portfolio.tsx CATEGORIES array and project filtering logic (useState active, filter WORK array)",
+    "Expand CATEGORIES array from current 5 to 9 categories: 'All', 'AI Agents', 'Computer Vision', 'IoT & Embedded', 'Machine Learning', 'Deep Learning', 'RAG & NLP', 'Full-Stack Systems', 'Data Science'",
+    "Update all 22 WORK entries to use new granular categories (map current 'AI Agents' → keep, 'ML & Vision' → split into 'Computer Vision' and 'Machine Learning', etc.)",
+    "Add specialization badges to portfolio.tsx PageHero section: render 4 inline badges below subtitle: 'AI Agent Expert', 'Computer Vision Specialist', 'IoT Systems Engineer', 'Full-Stack AI Developer' using rounded-full border with cyan/blue gradient styling",
+    "Add project badge system: define badge types (Featured, Production-Ready, Open Source, Research) with corresponding icons and colors",
+    "Add badges array to each WORK entry: badges: ['Featured', 'Production-Ready'] for featured projects, ['Open Source'] for projects with public GitHub repos, ['Research'] for IoT glucose monitoring project",
+    "Render badges on project cards: display as small rounded badges in top-right corner (absolute positioning) or below project icon with flex-wrap gap",
+    "In services.tsx, add 'Related Projects' section to each service card: list 2-3 relevant projects from portfolio matching that service category, with links to /portfolio filtered view or direct project cards",
+    "In about.tsx 'Notable Projects' section (if doesn't exist, add new section after Timeline): showcase 6 featured projects with mini cards linking to /portfolio",
+    "Update category filter buttons styling: add project count per category in parentheses (already exists, verify counts update correctly with new categories)",
+    "Add smooth scroll to projects grid when category filter clicked: use window.scrollTo({ top: 400, behavior: 'smooth' }) after setActive (this pattern already exists for category badges section)",
+    "Test all category filters: click each category, verify correct projects shown, verify project count matches"
+  ],
+  "acceptance_criteria": [
+    "Portfolio page displays 4 specialization badges in hero section with professional styling",
+    "9 project categories available in filter buttons (up from 5), with accurate project counts",
+    "All 22 projects correctly categorized under new granular categories",
+    "Project badges (Featured, Production-Ready, Open Source, Research) display on relevant project cards",
+    "Services page shows 2-3 related projects per service with links to portfolio",
+    "About page includes Notable Projects section with 6 featured project mini-cards",
+    "Category filter buttons show correct project counts and filter works correctly",
+    "Smooth scroll to projects grid when clicking category from stats section"
+  ],
+  "verification": [
+    "npm run build — build succeeds",
+    "npm run dev — start dev server",
+    "Navigate to /portfolio",
+    "Verify 4 specialization badges visible in hero section below subtitle",
+    "Verify 9 category filter buttons rendered with project counts",
+    "Click each category filter — verify correct projects displayed, count matches",
+    "Verify Featured projects show 'Featured' badge in top-right corner",
+    "Scroll down to category highlights section — click a category badge — page scrolls to projects grid and filters to that category",
+    "Navigate to /services",
+    "Verify each service card shows 2-3 related projects with links",
+    "Navigate to /about",
+    "Verify Notable Projects section exists with 6 featured project cards",
+    "npm run lint — no new errors"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}

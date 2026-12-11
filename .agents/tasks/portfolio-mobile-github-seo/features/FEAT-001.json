@@ -1,0 +1,37 @@
+{
+  "id": "FEAT-001",
+  "type": "fix",
+  "description": "Fix mobile navigation UI: hamburger menu button hidden behind theme toggle on mobile viewports. The ThemeToggle component in SiteNav renders in desktop-only block (hidden lg:flex), leaving no theme toggle visible on mobile. The hamburger button (lg:hidden) has no explicit z-index and may overlap with other elements. Add ThemeToggle to mobile header row next to hamburger, ensure both have min 44x44px touch targets, set hamburger z-index above other header elements, and verify correct layout at 320px-768px widths.",
+  "status": "pending",
+  "steps": [
+    "Read src/components/site-layout.tsx SiteNav component (lines 125-220 approximately) to understand current mobile header structure",
+    "Identify the desktop-only ThemeToggle rendering block (hidden lg:flex) and the mobile hamburger button block (lg:hidden)",
+    "Add ThemeToggle component call inside the mobile-visible header section (before or after hamburger button) with appropriate Tailwind spacing classes (gap-2 or gap-3)",
+    "Ensure ThemeToggle already has min-h-[44px] min-w-[44px] classes for mobile touch target (currently h-10 w-10 with min-h-[44px] min-w-[44px] on mobile - verify this is correct)",
+    "Add z-10 or z-20 class to hamburger button wrapper to ensure it appears above theme toggle if they overlap",
+    "Wrap both ThemeToggle and hamburger in a flex container with items-center and gap-3 for consistent spacing",
+    "Test in Chrome DevTools at 320px, 375px, 414px, 768px viewport widths to verify both elements visible and functional",
+    "Verify theme toggle functionality: clicking toggles dark/light mode and persists to localStorage without page reload"
+  ],
+  "acceptance_criteria": [
+    "Both ThemeToggle and hamburger button visible on mobile viewports (< 1024px)",
+    "Both elements have min 44x44px touch target size on mobile",
+    "Hamburger button has z-index class ensuring it appears above other elements",
+    "No visual overlap or clipping between theme toggle and hamburger",
+    "Theme toggle functional on mobile: clicking toggles theme and updates localStorage",
+    "Layout correctly spaced at 320px, 375px, 768px widths with no horizontal scroll"
+  ],
+  "verification": [
+    "npm run build — build succeeds with no TypeScript errors",
+    "npm run dev — start dev server",
+    "Open http://localhost:5173 in Chrome DevTools",
+    "Set viewport to 375px width (iPhone SE)",
+    "Verify both theme toggle icon (Sun/Moon) and hamburger icon visible in header",
+    "Click theme toggle — verify theme switches immediately",
+    "Click hamburger — verify mobile menu opens",
+    "Repeat at 320px and 768px widths",
+    "npm run lint — no new ESLint errors"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}

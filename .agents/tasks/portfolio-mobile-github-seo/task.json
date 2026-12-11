@@ -1,0 +1,12 @@
+{
+  "task_id": "portfolio-mobile-github-seo",
+  "task_description": "Fix mobile navigation UI issues (hamburger hidden behind theme toggle), integrate real GitHub repository data for all projects with detailed case studies, add niche branding elements (specialization badges and category filters), enhance SEO with advanced meta tags and JSON-LD structured data, and add project page enhancements (demo/code buttons, related projects, expandable case studies)",
+  "status": "pending",
+  "feature_order": [
+    "FEAT-001",
+    "FEAT-002",
+    "FEAT-003",
+    "FEAT-004"
+  ],
+  "blocked_reason": null
+}

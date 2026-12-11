@@ -1,0 +1,46 @@
+{
+  "id": "FEAT-002",
+  "type": "feat",
+  "description": "Integrate real GitHub repository data for all portfolio projects and add detailed case studies. Fetch all public repos from https://api.github.com/users/zohaibsumbal786/repos, match them to existing project entries in portfolio.tsx WORK array and portfolio-config.ts FEATURED_PROJECTS array, add GitHub URLs to every matched project. Expand each project entry with case study object containing: problem (what challenge was being solved), solution (approach taken), challenges (technical obstacles faced and how overcome), implementation (key technical details and architecture), results (measurable outcomes or impact). Update portfolio.tsx project cards to display GitHub link icon and expandable case study section. This is a large feature combining API data fetching, data structure updates across two files, and UI component enhancements.",
+  "status": "pending",
+  "steps": [
+    "Create new utility function in src/lib/github-repos.ts to fetch repos from GitHub API: async function fetchGitHubRepos(): Promise<GitHubRepo[]> using fetch() with User-Agent header",
+    "Define TypeScript interfaces: GitHubRepo (name, description, html_url, topics, language, stargazers_count, created_at), ProjectCaseStudy (problem, solution, challenges[], implementation, results)",
+    "Update WORK array type in src/routes/portfolio.tsx to include optional github?: string and caseStudy?: ProjectCaseStudy fields",
+    "Update FEATURED_PROJECTS array type in src/lib/portfolio-config.ts to include caseStudy field",
+    "Write GitHub repo matching logic: match repo names to project titles (normalize strings: lowercase, remove special chars, compare substrings). Prioritize projects with existing github URLs in portfolio-config.ts",
+    "Add detailed case studies for all 22 projects in WORK array. Source information from project titles, tech stacks, and outcomes. Example case study structure: AI WhatsApp Business Assistant — problem: 'Businesses lose leads outside business hours and can't scale human support 24/7', solution: 'Autonomous AI agent with LangChain tool-calling, Twilio WhatsApp integration, and CRM webhooks', challenges: ['Handling multilingual queries reliably', 'Human handoff triggers without false escalations', 'Conversation context persistence across sessions'], implementation: 'Node.js backend with LangChain agent, OpenAI GPT-4 function calling, Twilio WhatsApp Business API, Redis for session storage, PostgreSQL for conversation logs, human-in-loop approval queue', results: '80%+ autonomous resolution rate, 24/7 availability, 60% reduction in support costs, integrated into existing CRM'",
+    "Write case studies for all 22 WORK entries following this pattern. Ensure each case study is 150-250 words total across all fields",
+    "Add GitHub icon link to each project card in portfolio.tsx: render ExternalLink or Github icon from lucide-react next to tech stack, linking to project.github if present",
+    "Add expandable case study section to each project card: add 'View Case Study' button that expands/collapses detailed case study content below outcomes. Use useState for expand/collapse per card",
+    "Style case study section: use border-t border-border mt-4 pt-4, display each case study field (Problem, Solution, Challenges, Implementation, Results) as labeled sections with text-xs uppercase tracking-wide labels and text-sm content",
+    "Update portfolio.tsx to display GitHub star count badge if available from API data",
+    "Test fetching GitHub repos in development: call fetchGitHubRepos() on component mount, log results to verify API response",
+    "Handle API errors gracefully: if fetch fails, projects still render with manually-added GitHub URLs from code"
+  ],
+  "acceptance_criteria": [
+    "All 22 projects in WORK array have detailed case studies with problem, solution, challenges, implementation, results fields",
+    "All projects with known GitHub repos have github URL property populated",
+    "GitHub icon link renders on each project card that has a github URL",
+    "Case study section expandable/collapsible per project card via 'View Case Study' button",
+    "Case study content displays with clear labeled sections and readable typography",
+    "GitHub API fetch works in development with error handling for network failures",
+    "No TypeScript errors in portfolio.tsx or portfolio-config.ts after type updates"
+  ],
+  "verification": [
+    "npm run build — build succeeds",
+    "Open src/routes/portfolio.tsx — verify WORK array entries have caseStudy objects",
+    "npm run dev — start dev server",
+    "Navigate to /portfolio page",
+    "Verify GitHub icon visible on project cards (ExternalLink or Github icon from lucide-react)",
+    "Click GitHub icon — opens GitHub repo in new tab (for projects with URLs)",
+    "Click 'View Case Study' button on a project card — case study section expands below",
+    "Verify case study displays: Problem, Solution, Challenges, Implementation, Results sections",
+    "Click button again — section collapses",
+    "Check browser console — no errors, GitHub API fetch succeeds or fails gracefully",
+    "Verify at least 15 of 22 projects have GitHub URLs populated",
+    "npm run lint — no new errors"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}

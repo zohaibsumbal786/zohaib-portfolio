@@ -199,23 +199,26 @@ export function SiteNav() {
           </Link>
         </div>
 
-        <button
-          aria-label="Toggle menu"
-          onClick={() => setMobileOpen((v) => !v)}
-          className="grid h-10 w-10 place-items-center rounded-lg lg:hidden min-h-[44px] min-w-[44px]"
-        >
-          <div className="flex flex-col gap-[5px]">
-            <span
-              className={`block h-[1.5px] w-5 bg-foreground/80 transition-all duration-300 ${mobileOpen ? "translate-y-[6.5px] rotate-45" : ""}`}
-            />
-            <span
-              className={`block h-[1.5px] w-5 bg-foreground/80 transition-all duration-300 ${mobileOpen ? "opacity-0" : ""}`}
-            />
-            <span
-              className={`block h-[1.5px] w-5 bg-foreground/80 transition-all duration-300 ${mobileOpen ? "-translate-y-[6.5px] -rotate-45" : ""}`}
-            />
-          </div>
-        </button>
+        <div className="flex items-center gap-3 lg:hidden">
+          <ThemeToggle />
+          <button
+            aria-label="Toggle menu"
+            onClick={() => setMobileOpen((v) => !v)}
+            className="relative z-20 grid h-10 w-10 place-items-center rounded-lg border border-border bg-card hover:bg-muted transition-colors min-h-[44px] min-w-[44px]"
+          >
+            <div className="flex flex-col gap-[5px]">
+              <span
+                className={`block h-[1.5px] w-5 bg-foreground/80 transition-all duration-300 ${mobileOpen ? "translate-y-[6.5px] rotate-45" : ""}`}
+              />
+              <span
+                className={`block h-[1.5px] w-5 bg-foreground/80 transition-all duration-300 ${mobileOpen ? "opacity-0" : ""}`}
+              />
+              <span
+                className={`block h-[1.5px] w-5 bg-foreground/80 transition-all duration-300 ${mobileOpen ? "-translate-y-[6.5px] -rotate-45" : ""}`}
+              />
+            </div>
+          </button>
+        </div>
       </div>
 
       {mobileOpen && (
