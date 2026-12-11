@@ -32,18 +32,60 @@ import { useState } from "react";
 export const Route = createFileRoute("/blog")({
   head: () => ({
     meta: [
-      { title: "Blog & Insights — Zohaib Ahmed Khan Sumbal | AI & Data Science" },
+      { title: "AI & Tech Insights | Zohaib Sumbal Blog | AI Engineer Pakistan" },
       {
         name: "description",
         content:
-          "Practical insights on AI agents, RAG systems, machine learning, computer vision, Python, analytics, IoT, and production software engineering from an experienced AI engineer.",
+          "Expert insights on AI agents, RAG systems, machine learning, computer vision, Python, IoT, and production software engineering. Practical tutorials and case studies from an experienced AI engineer delivering 30+ real-world projects.",
       },
       {
         name: "keywords",
-        content: "AI blog, machine learning insights, data science articles, AI engineering blog, tech insights, AI tutorials",
+        content: "AI blog Pakistan, machine learning insights, data science articles, AI engineering blog, tech insights, AI tutorials, RAG systems guide, agentic AI blog, computer vision tutorials",
+      },
+      { name: "author", content: "Zohaib Ahmed Khan Sumbal" },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://zohaib-portfolio-7gi.pages.dev/blog" },
+      { property: "og:title", content: "AI & Tech Insights Blog | Zohaib Sumbal" },
+      { property: "og:description", content: "Practical insights on AI agents, RAG, ML, computer vision, and production engineering from 30+ real projects." },
+      { property: "og:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "AI & Tech Insights | Zohaib Sumbal" },
+      { name: "twitter:description", content: "Expert AI engineering insights and tutorials from real-world projects." },
+      { name: "twitter:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+    ],
+    links: [
+      { rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
+      { rel: "alternate", hrefLang: "en", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
+      { rel: "alternate", hrefLang: "en-US", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
+      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
+      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
+      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
+      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
+      { rel: "alternate", hrefLang: "x-default", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://zohaib-portfolio-7gi.pages.dev/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://zohaib-portfolio-7gi.pages.dev/blog"
+            }
+          ]
+        }),
       },
     ],
-    links: [{ rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/blog" }],
   }),
   component: BlogPage,
 });
@@ -443,7 +485,7 @@ function BlogPage() {
                     >
                       <img
                         src={article.image}
-                        alt=""
+                        alt={`${article.title} - AI Engineering Blog Article Cover`}
                         loading="lazy"
                         className="h-44 w-full object-cover opacity-80 transition duration-500 group-hover:scale-105 group-hover:opacity-100"
                       />

@@ -30,17 +30,141 @@ import {
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "AI & Data Science Services — Zohaib Ahmed Khan Sumbal" },
+      { title: "AI Engineering Services | Machine Learning, Computer Vision, IoT | Pakistan" },
       {
         name: "description",
-        content: "Professional AI engineering and data science services: AI agents & automation, machine learning solutions, computer vision, RAG systems, IoT development, and full-stack applications for businesses worldwide.",
+        content: "Professional AI engineering and data science services for businesses worldwide: AI agents & automation, machine learning solutions, computer vision, RAG systems, IoT development, and full-stack applications. Serving Pakistan, USA, UAE, Saudi Arabia. Get a quote today.",
       },
       {
         name: "keywords",
-        content: "AI services, machine learning consulting, AI agent development, computer vision services, RAG system development, IoT solutions, data science consulting, AI development services",
+        content: "AI services Pakistan, machine learning consulting, AI agent development services, computer vision services, RAG system development, IoT solutions, data science consulting Pakistan, AI development services UAE, hire AI engineer",
+      },
+      { name: "author", content: "Zohaib Ahmed Khan Sumbal" },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://zohaib-portfolio-7gi.pages.dev/services" },
+      { property: "og:title", content: "AI Engineering Services | Zohaib Sumbal" },
+      { property: "og:description", content: "Professional AI & ML services: agents, computer vision, RAG, IoT, and full-stack development for global clients." },
+      { property: "og:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "AI Engineering Services | Zohaib Sumbal" },
+      { name: "twitter:description", content: "AI agents, ML solutions, computer vision, RAG systems, and IoT development services." },
+      { name: "twitter:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+    ],
+    links: [
+      { rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
+      { rel: "alternate", hrefLang: "en", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
+      { rel: "alternate", hrefLang: "en-US", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
+      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
+      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
+      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
+      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
+      { rel: "alternate", hrefLang: "x-default", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://zohaib-portfolio-7gi.pages.dev/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://zohaib-portfolio-7gi.pages.dev/services"
+            }
+          ]
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          "name": "AI & Data Science Services",
+          "itemListElement": [
+            {
+              "@type": "Service",
+              "position": 1,
+              "name": "AI Agents & Automation",
+              "description": "Custom AI agents that handle support, lead generation, sales conversations, and end-to-end workflows operating 24/7 without human intervention.",
+              "provider": {
+                "@type": "Person",
+                "name": "Zohaib Ahmed Khan Sumbal"
+              },
+              "areaServed": ["PK", "US", "AE", "SA", "QA", "KW", "GB"],
+              "serviceType": "AI Agent Development"
+            },
+            {
+              "@type": "Service",
+              "position": 2,
+              "name": "Machine Learning Solutions",
+              "description": "Production ML pipelines for fraud detection, demand forecasting, classification, trained on your data and deployed with monitoring.",
+              "provider": {
+                "@type": "Person",
+                "name": "Zohaib Ahmed Khan Sumbal"
+              },
+              "areaServed": ["PK", "US", "AE", "SA", "QA", "KW", "GB"],
+              "serviceType": "Machine Learning Consulting"
+            },
+            {
+              "@type": "Service",
+              "position": 3,
+              "name": "Generative AI Integration",
+              "description": "RAG systems, GPT-powered tools, document intelligence, and domain-tuned AI assistants on your private data with full security.",
+              "provider": {
+                "@type": "Person",
+                "name": "Zohaib Ahmed Khan Sumbal"
+              },
+              "areaServed": ["PK", "US", "AE", "SA", "QA", "KW", "GB"],
+              "serviceType": "RAG System Development"
+            },
+            {
+              "@type": "Service",
+              "position": 4,
+              "name": "Data Science & Analytics",
+              "description": "Power BI and Tableau dashboards, custom KPI engineering, and data pipelines turning scattered data into a single source of truth.",
+              "provider": {
+                "@type": "Person",
+                "name": "Zohaib Ahmed Khan Sumbal"
+              },
+              "areaServed": ["PK", "US", "AE", "SA", "QA", "KW", "GB"],
+              "serviceType": "Data Science Consulting"
+            },
+            {
+              "@type": "Service",
+              "position": 5,
+              "name": "IoT Systems & Embedded AI",
+              "description": "End-to-end IoT solutions with ESP32 firmware, sensor integration, MQTT pipelines, cloud dashboards, and edge AI inference.",
+              "provider": {
+                "@type": "Person",
+                "name": "Zohaib Ahmed Khan Sumbal"
+              },
+              "areaServed": ["PK", "US", "AE", "SA", "QA", "KW", "GB"],
+              "serviceType": "IoT Development"
+            },
+            {
+              "@type": "Service",
+              "position": 6,
+              "name": "Web & Full-Stack Development",
+              "description": "Modern web apps, admin dashboards, internal tools, and AI-powered SaaS products built with React, TanStack, and production-grade backends.",
+              "provider": {
+                "@type": "Person",
+                "name": "Zohaib Ahmed Khan Sumbal"
+              },
+              "areaServed": ["PK", "US", "AE", "SA", "QA", "KW", "GB"],
+              "serviceType": "Full Stack Development"
+            }
+          ]
+        }),
       },
     ],
-    links: [{ rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/services" }],
   }),
   component: ServicesPage,
 });

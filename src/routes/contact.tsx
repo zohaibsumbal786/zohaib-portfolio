@@ -30,17 +30,134 @@ import {
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact Zohaib Ahmed Khan Sumbal — Hire AI Engineer" },
+      { title: "Hire AI Engineer | Contact Zohaib Sumbal | Pakistan, UAE, USA" },
       {
         name: "description",
-        content: "Get in touch to discuss your AI and data science project needs. Available for freelance work and consulting in Pakistan, USA, UAE, and Europe. Let's build intelligent solutions together.",
+        content: "Contact Zohaib Ahmed Khan Sumbal for AI and data science projects. Available for freelance work and consulting in Pakistan, USA, UAE, Saudi Arabia, and worldwide. Fast response time. NDA-protected consultations. WhatsApp: +92 306 1032323 | Email: zohaibsumbal8@gmail.com",
       },
       {
         name: "keywords",
-        content: "contact AI engineer, hire data scientist, AI consulting contact, machine learning freelancer, get in touch AI expert",
+        content: "contact AI engineer Pakistan, hire data scientist, AI consulting contact, machine learning freelancer contact, get in touch AI expert, hire AI developer Muzaffargarh, AI engineer for hire UAE",
+      },
+      { name: "author", content: "Zohaib Ahmed Khan Sumbal" },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://zohaib-portfolio-7gi.pages.dev/contact" },
+      { property: "og:title", content: "Contact Zohaib Sumbal | Hire AI Engineer" },
+      { property: "og:description", content: "Get in touch for AI engineering and data science projects. Available worldwide with fast response time." },
+      { property: "og:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+      { name: "twitter:card", content: "summary" },
+      { name: "twitter:title", content: "Contact Zohaib Sumbal | Hire AI Engineer" },
+      { name: "twitter:description", content: "Available for AI/ML projects worldwide. Fast response, NDA-protected consultations." },
+    ],
+    links: [
+      { rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
+      { rel: "alternate", hrefLang: "en", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
+      { rel: "alternate", hrefLang: "en-US", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
+      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
+      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
+      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
+      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
+      { rel: "alternate", hrefLang: "x-default", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://zohaib-portfolio-7gi.pages.dev/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Contact",
+              "item": "https://zohaib-portfolio-7gi.pages.dev/contact"
+            }
+          ]
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "ContactPage",
+          "mainEntity": {
+            "@type": "Person",
+            "name": "Zohaib Ahmed Khan Sumbal",
+            "email": "zohaibsumbal8@gmail.com",
+            "telephone": "+923061032323",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Muzaffargarh",
+              "addressRegion": "Punjab",
+              "addressCountry": "PK"
+            }
+          }
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How quickly do you respond to project inquiries?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "I reply to all project inquiries within one business day. For urgent matters, WhatsApp is the fastest channel — I typically respond within a few hours during business hours."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you work with international clients?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — I'm a remote-first engineer and work with clients globally. I handle async communication across time zones and schedule calls at mutually convenient times."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you sign NDAs before project discussions?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Absolutely. I sign NDAs before any technical discussion begins. Your ideas, data, and business information stay fully confidential."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What happens after I fill out the contact form?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "I review your project details and reply within one business day with initial questions, a rough scope assessment, and proposed next steps — no sales call required first."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you take on small projects or only large ones?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "I work on projects of all sizes — from focused ML models and small automation tools to full product builds. I scope honestly and won't oversell what you don't need."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you provide post-launch support?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Post-launch support, bug fixes, model retraining, and ongoing improvements are part of how I deliver. I don't disappear after shipping."
+              }
+            }
+          ]
+        }),
       },
     ],
-    links: [{ rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/contact" }],
   }),
   component: ContactPage,
 });

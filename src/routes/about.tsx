@@ -37,17 +37,62 @@ import { PORTFOLIO_CONFIG } from "@/lib/portfolio-config";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Zohaib Ahmed Khan Sumbal — Data Scientist & AI Engineer" },
+      { title: "About Zohaib Sumbal | BS Data Science | AI Engineer Portfolio" },
       {
         name: "description",
-        content: "Learn about my journey in AI and data science. BS Data Science graduate from MNSUAM with expertise in agentic AI, machine learning, computer vision, and full-stack development. 12+ professional certifications.",
+        content: "Meet Zohaib Ahmed Khan Sumbal - BS Data Science graduate from MNSUAM with 30+ AI/ML projects delivered globally. Specializing in agentic AI systems, machine learning, computer vision, and production software engineering. 12+ professional certifications. Available for hire worldwide.",
       },
       {
         name: "keywords",
-        content: "AI engineer bio, data scientist background, MNSUAM graduate, AI certifications, machine learning expert, professional background",
+        content: "About AI engineer, data scientist background, MNSUAM graduate, AI certifications, machine learning expert bio, BS Data Science Pakistan, AI engineer Muzaffargarh",
+      },
+      { name: "author", content: "Zohaib Ahmed Khan Sumbal" },
+      { property: "og:type", content: "profile" },
+      { property: "og:url", content: "https://zohaib-portfolio-7gi.pages.dev/about" },
+      { property: "og:title", content: "About Zohaib Sumbal | AI Engineer & Data Scientist" },
+      { property: "og:description", content: "Professional AI Engineer with BS Data Science. 30+ projects delivered in AI agents, ML, computer vision, and IoT." },
+      { property: "og:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+      { property: "profile:first_name", content: "Zohaib Ahmed Khan" },
+      { property: "profile:last_name", content: "Sumbal" },
+      { property: "profile:username", content: "zohaibsumbal786" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "About Zohaib Sumbal | AI Engineer" },
+      { name: "twitter:description", content: "BS Data Science graduate. 30+ AI/ML projects delivered worldwide." },
+      { name: "twitter:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+    ],
+    links: [
+      { rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/about" },
+      { rel: "alternate", hrefLang: "en", href: "https://zohaib-portfolio-7gi.pages.dev/about" },
+      { rel: "alternate", hrefLang: "en-US", href: "https://zohaib-portfolio-7gi.pages.dev/about" },
+      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaib-portfolio-7gi.pages.dev/about" },
+      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaib-portfolio-7gi.pages.dev/about" },
+      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaib-portfolio-7gi.pages.dev/about" },
+      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaib-portfolio-7gi.pages.dev/about" },
+      { rel: "alternate", hrefLang: "x-default", href: "https://zohaib-portfolio-7gi.pages.dev/about" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://zohaib-portfolio-7gi.pages.dev/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "About",
+              "item": "https://zohaib-portfolio-7gi.pages.dev/about"
+            }
+          ]
+        }),
       },
     ],
-    links: [{ rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/about" }],
   }),
   component: AboutPage,
 });

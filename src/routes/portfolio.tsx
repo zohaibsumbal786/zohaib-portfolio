@@ -53,17 +53,60 @@ import {
 export const Route = createFileRoute("/portfolio")({
   head: () => ({
     meta: [
-      { title: "Portfolio — Zohaib Ahmed Khan Sumbal | 30+ AI/ML Projects" },
+      { title: "30+ AI/ML Projects | Computer Vision, RAG, IoT | Zohaib Sumbal" },
       {
         name: "description",
-        content: "Explore my portfolio of 30+ AI and machine learning projects including agentic AI systems, RAG implementations, computer vision applications, IoT solutions, and full-stack development work.",
+        content: "Explore 30+ production-ready AI and machine learning projects: Agentic AI systems, RAG implementations, computer vision applications, IoT solutions, fraud detection, and full-stack development. Real-world case studies with measurable results.",
       },
       {
         name: "keywords",
-        content: "AI projects, machine learning portfolio, computer vision projects, RAG systems, IoT projects, data science portfolio, AI engineer work",
+        content: "AI projects portfolio, machine learning case studies, computer vision projects, RAG systems, IoT projects, data science portfolio, AI engineer work, production AI systems, AI agent projects",
+      },
+      { name: "author", content: "Zohaib Ahmed Khan Sumbal" },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
+      { property: "og:site_name", content: "Zohaib Portfolio" },
+      { property: "og:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+      { property: "og:title", content: "30+ AI/ML Projects Portfolio | Zohaib Sumbal" },
+      { property: "og:description", content: "Production-ready AI projects: Agentic AI, RAG, Computer Vision, IoT, and ML systems with real business impact." },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+      { name: "twitter:title", content: "30+ AI/ML Projects Portfolio | Zohaib Sumbal" },
+      { name: "twitter:description", content: "Production-ready AI projects with real-world case studies and measurable results." },
+    ],
+    links: [
+      { rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
+      { rel: "alternate", hrefLang: "en", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
+      { rel: "alternate", hrefLang: "en-US", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
+      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
+      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
+      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
+      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
+      { rel: "alternate", hrefLang: "x-default", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://zohaib-portfolio-7gi.pages.dev/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Portfolio",
+              "item": "https://zohaib-portfolio-7gi.pages.dev/portfolio"
+            }
+          ]
+        }),
       },
     ],
-    links: [{ rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" }],
   }),
   component: PortfolioPage,
 });

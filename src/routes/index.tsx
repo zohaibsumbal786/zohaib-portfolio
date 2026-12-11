@@ -88,18 +88,34 @@ function Social({
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Zohaib Ahmed Khan Sumbal — Data Scientist & AI Engineer | Pakistan" },
+      { title: "Zohaib Sumbal | AI Engineer & Data Scientist Pakistan | Hire AI Expert" },
       {
         name: "description",
         content:
-          "Professional Data Scientist & AI Engineer from Pakistan. 30+ AI/ML projects | Agentic AI | RAG Systems | Computer Vision | IoT | Full-Stack Development. BS Data Science from MNSUAM.",
+          "Hire professional AI Engineer & Data Scientist from Pakistan. 30+ AI/ML projects delivered | Agentic AI Systems | RAG Implementation | Computer Vision | IoT Solutions | Available for USA, UAE, Saudi Arabia clients.",
       },
       {
         name: "keywords",
-        content: "Data Scientist, AI Engineer, Machine Learning, Agentic AI, RAG, Computer Vision, IoT, Pakistan, Zohaib Ahmed Khan Sumbal",
+        content: "Hire AI Engineer Pakistan, Data Scientist Pakistan, Machine Learning Expert, Agentic AI Developer, RAG Systems Expert, Computer Vision Engineer Pakistan, AI Consultant UAE, Hire Data Scientist Muzaffargarh, Zohaib Ahmed Khan Sumbal",
       },
+      { name: "author", content: "Zohaib Ahmed Khan Sumbal" },
+      { name: "geo.region", content: "PK-MUZ;US;AE;SA;QA;KW" },
+      { name: "geo.placename", content: "Muzaffargarh, Pakistan; Remote Worldwide" },
+      { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "Zohaib Ahmed Khan Sumbal" },
+      { property: "og:locale", content: "en_US" },
+      { property: "article:author", content: "Zohaib Ahmed Khan Sumbal" },
     ],
-    links: [{ rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/" }],
+    links: [
+      { rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+      { rel: "alternate", hrefLang: "en", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+      { rel: "alternate", hrefLang: "en-US", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+      { rel: "alternate", hrefLang: "x-default", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+    ],
     scripts: [
       {
         type: "application/ld+json",
@@ -140,6 +156,21 @@ export const Route = createFileRoute("/")({
             "name": "MNS University of Agriculture Multan",
             "description": "Bachelor of Science in Data Science"
           }
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://zohaib-portfolio-7gi.pages.dev/"
+            }
+          ]
         }),
       },
     ],

@@ -101,6 +101,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         { name: "language", content: "English" },
         { name: "revisit-after", content: "7 days" },
         { name: "distribution", content: "global" },
+        { name: "rating", content: "general" },
+        { name: "referrer", content: "no-referrer-when-downgrade" },
+        { name: "format-detection", content: "telephone=no" },
+        { name: "mobile-web-app-capable", content: "yes" },
+        { name: "apple-mobile-web-app-capable", content: "yes" },
+        { name: "apple-mobile-web-app-status-bar-style", content: "black-translucent" },
+        { name: "apple-mobile-web-app-title", content: "Zohaib - AI Engineer" },
+        { name: "theme-color", content: "#07111f" },
+        { name: "msapplication-TileColor", content: "#07111f" },
         
         // Open Graph / Facebook
         {
@@ -140,9 +149,19 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           property: "og:locale",
           content: "en_US",
         },
+        {
+          property: "og:locale:alternate",
+          content: "en_GB",
+        },
+        {
+          property: "og:locale:alternate",
+          content: "en_AE",
+        },
         
         // Twitter
         { name: "twitter:card", content: "summary_large_image" },
+        { name: "twitter:creator", content: "@zohaibsumbal786" },
+        { name: "twitter:site", content: "@zohaibsumbal786" },
         {
           name: "twitter:url",
           content: "https://zohaib-portfolio-7gi.pages.dev/",
@@ -162,8 +181,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         },
         
         // Geographic SEO
-        { name: "geo.region", content: "PK-MUZ" },
-        { name: "geo.placename", content: "Muzaffargarh, Pakistan" },
+        { name: "geo.region", content: "PK-MUZ;US;AE;SA;QA;KW" },
+        { name: "geo.placename", content: "Muzaffargarh, Pakistan; Remote Worldwide" },
         { name: "geo.position", content: "30.0704;71.1931" },
         { name: "ICBM", content: "30.0704, 71.1931" },
       ],
@@ -360,6 +379,29 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
               }
             ]
           })
+        },
+        // Organization Schema
+        {
+          type: "application/ld+json",
+          children: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Zohaib Sumbal AI Engineering",
+            "url": "https://zohaib-portfolio-7gi.pages.dev",
+            "logo": "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg",
+            "sameAs": [
+              "https://www.linkedin.com/in/zohaib-ahmed-bb4483369",
+              "https://github.com/zohaibsumbal786"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+923061032323",
+              "contactType": "Customer Service",
+              "email": "zohaibsumbal8@gmail.com",
+              "areaServed": ["PK", "US", "AE", "SA", "QA", "KW", "GB"],
+              "availableLanguage": ["English", "Urdu"]
+            }
+          })
         }
       ],
       links: [
@@ -384,6 +426,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         },
         { rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/" },
         { rel: "alternate", hrefLang: "en", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+        { rel: "alternate", hrefLang: "en-US", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+        { rel: "alternate", hrefLang: "en-GB", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+        { rel: "alternate", hrefLang: "en-AE", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+        { rel: "alternate", hrefLang: "en-SA", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+        { rel: "alternate", hrefLang: "en-PK", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+        { rel: "alternate", hrefLang: "x-default", href: "https://zohaib-portfolio-7gi.pages.dev/" },
       ],
     }),
     shellComponent: RootShell,
