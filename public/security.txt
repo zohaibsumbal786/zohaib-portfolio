@@ -1,0 +1,3 @@
+Contact: mailto:zohaibsumbal8@gmail.com
+Preferred-Languages: en
+Canonical: https://zohaibsumbal.com/.well-known/security.txt

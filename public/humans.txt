@@ -1,0 +1,9 @@
+/* TEAM */
+Developer: Zohaib Ahmed Khan Sumbal
+Site: https://zohaibsumbal.com
+Location: Muzaffargarh, Pakistan
+
+/* SITE */
+Standards: HTML5, CSS3, TypeScript, React
+Components: TanStack Start, Tailwind CSS
+Software: VS Code, Git
