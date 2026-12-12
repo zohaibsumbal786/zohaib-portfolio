@@ -51,10 +51,14 @@ export function Social({
 
 export function ZKMonogram() {
   return (
-    <span className="zk-monogram" aria-label="Zohaib Ahmad Khan Sumbal">
-      <span className="zk-badge">ZK</span>
+    <div className="flex items-center gap-3" aria-label="Zohaib Ahmed Khan Sumbal">
+      <img 
+        src="/profile-photo.png" 
+        alt="Zohaib Ahmed Khan Sumbal" 
+        className="h-10 w-10 rounded-full object-cover ring-2 ring-[#3FD3E8]/30 hover:ring-[#3FD3E8]/60 transition-all"
+      />
       <span className="zk-name">Zohaib</span>
-    </span>
+    </div>
   );
 }
 
@@ -145,7 +149,7 @@ export function SiteNav() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled ? "border-b border-border bg-background/95 backdrop-blur-xl" : "bg-transparent"}`}
+      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled ? "border-b border-border bg-background backdrop-blur-xl" : "bg-background border-b border-border/50"}`}
     >
       <div className="mx-auto flex h-[64px] max-w-7xl items-center justify-between px-6 lg:px-8">
         <Link to="/" className="shrink-0">
@@ -222,8 +226,8 @@ export function SiteNav() {
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-border bg-background lg:hidden">
-          <nav className="mx-auto flex max-w-7xl flex-col px-5 py-4 gap-1">
+        <div className="border-t border-border bg-background lg:hidden z-50">
+          <nav className="mx-auto flex max-w-7xl flex-col px-5 py-4 gap-1 bg-background">
             {[
               { label: "Skills", to: "/services" },
               { label: "Work", to: "/portfolio" },

@@ -293,7 +293,7 @@ function Hero() {
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </a>
             <a
-              href="#projects"
+              href="#work"
               className="inline-flex items-center justify-center gap-2.5 rounded-full border border-border bg-card px-6 sm:px-7 py-3.5 min-h-[44px] text-sm sm:text-base font-semibold text-foreground transition-all hover:border-[#3B82F6] hover:bg-muted"
             >
               View Projects <ArrowUpRight className="h-4 w-4" />
