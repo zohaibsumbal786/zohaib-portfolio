@@ -13,7 +13,6 @@ import appCss from "../styles.css?url";
 import { reportError } from "../lib/error-reporting";
 import { AIChatbot } from "@/components/ai-chatbot";
 import { ContentProtection } from "@/components/content-protection";
-import { ThemeSwitcher } from "@/components/theme-switcher";
 import { CustomCursor } from "@/components/custom-cursor";
 import { ScrollToTop } from "@/components/page-transition";
 
@@ -488,9 +487,6 @@ function RootComponent() {
       
       {/* Scroll to top on route change */}
       <ScrollToTop />
-      
-      {/* Theme Switcher - Top Right Corner */}
-      <ThemeSwitcher />
       
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <div className="page-transition-enter-active">
