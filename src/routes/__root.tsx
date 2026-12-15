@@ -97,6 +97,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         },
         { name: "author", content: "Zohaib Ahmed Khan Sumbal" },
         { name: "robots", content: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" },
+        { name: "google-site-verification", content: "daf429c46a652890" },
         { name: "language", content: "English" },
         { name: "revisit-after", content: "7 days" },
         { name: "distribution", content: "global" },
@@ -117,7 +118,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         },
         {
           property: "og:url",
-          content: "https://zohaib-portfolio-7gi.pages.dev/",
+          content: "https://zohaibsumbal.com/",
         },
         {
           property: "og:title",
@@ -130,7 +131,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         },
         {
           property: "og:image",
-          content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg",
+          content: "https://zohaibsumbal.com/og-image.jpg",
         },
         {
           property: "og:image:width",
@@ -163,7 +164,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         { name: "twitter:site", content: "@zohaibsumbal786" },
         {
           name: "twitter:url",
-          content: "https://zohaib-portfolio-7gi.pages.dev/",
+          content: "https://zohaibsumbal.com/",
         },
         {
           name: "twitter:title",
@@ -176,7 +177,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         },
         {
           name: "twitter:image",
-          content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg",
+          content: "https://zohaibsumbal.com/og-image.jpg",
         },
         
         // Geographic SEO
@@ -194,31 +195,31 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             "@graph": [
               {
                 "@type": "WebSite",
-                "@id": "https://zohaib-portfolio-7gi.pages.dev/#website",
-                "url": "https://zohaib-portfolio-7gi.pages.dev/",
+                "@id": "https://zohaibsumbal.com/#website",
+                "url": "https://zohaibsumbal.com/",
                 "name": "Zohaib Ahmed Khan Sumbal - Data Scientist & AI Engineer",
                 "description": "Professional Data Scientist & AI Engineer specializing in agentic AI, machine learning, computer vision, and full-stack development.",
                 "publisher": {
-                  "@id": "https://zohaib-portfolio-7gi.pages.dev/#person"
+                  "@id": "https://zohaibsumbal.com/#person"
                 },
                 "inLanguage": "en-US",
                 "potentialAction": {
                   "@type": "SearchAction",
                   "target": {
                     "@type": "EntryPoint",
-                    "urlTemplate": "https://zohaib-portfolio-7gi.pages.dev/?s={search_term_string}"
+                    "urlTemplate": "https://zohaibsumbal.com/?s={search_term_string}"
                   },
                   "query-input": "required name=search_term_string"
                 }
               },
               {
                 "@type": "Person",
-                "@id": "https://zohaib-portfolio-7gi.pages.dev/#person",
+                "@id": "https://zohaibsumbal.com/#person",
                 "name": "Zohaib Ahmed Khan Sumbal",
-                "url": "https://zohaib-portfolio-7gi.pages.dev/",
+                "url": "https://zohaibsumbal.com/",
                 "image": {
                   "@type": "ImageObject",
-                  "url": "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg",
+                  "url": "https://zohaibsumbal.com/og-image.jpg",
                   "width": 1200,
                   "height": 630
                 },
@@ -285,12 +286,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
               },
               {
                 "@type": "ProfessionalService",
-                "@id": "https://zohaib-portfolio-7gi.pages.dev/#service",
+                "@id": "https://zohaibsumbal.com/#service",
                 "name": "Zohaib Ahmed Khan Sumbal - AI & Data Science Services",
-                "url": "https://zohaib-portfolio-7gi.pages.dev/services",
+                "url": "https://zohaibsumbal.com/services",
                 "description": "Professional AI engineering and data science services including agentic AI systems, machine learning models, computer vision solutions, RAG systems, IoT development, and full-stack applications.",
                 "provider": {
-                  "@id": "https://zohaib-portfolio-7gi.pages.dev/#person"
+                  "@id": "https://zohaibsumbal.com/#person"
                 },
                 "areaServed": [
                   {
@@ -386,8 +387,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             "@context": "https://schema.org",
             "@type": "Organization",
             "name": "Zohaib Sumbal AI Engineering",
-            "url": "https://zohaib-portfolio-7gi.pages.dev",
-            "logo": "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg",
+            "url": "https://zohaibsumbal.com",
+            "logo": "https://zohaibsumbal.com/og-image.jpg",
             "sameAs": [
               "https://www.linkedin.com/in/zohaib-ahmed-bb4483369",
               "https://github.com/zohaibsumbal786"
@@ -423,14 +424,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           rel: "stylesheet",
           href: "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap",
         },
-        { rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/" },
-        { rel: "alternate", hrefLang: "en", href: "https://zohaib-portfolio-7gi.pages.dev/" },
-        { rel: "alternate", hrefLang: "en-US", href: "https://zohaib-portfolio-7gi.pages.dev/" },
-        { rel: "alternate", hrefLang: "en-GB", href: "https://zohaib-portfolio-7gi.pages.dev/" },
-        { rel: "alternate", hrefLang: "en-AE", href: "https://zohaib-portfolio-7gi.pages.dev/" },
-        { rel: "alternate", hrefLang: "en-SA", href: "https://zohaib-portfolio-7gi.pages.dev/" },
-        { rel: "alternate", hrefLang: "en-PK", href: "https://zohaib-portfolio-7gi.pages.dev/" },
-        { rel: "alternate", hrefLang: "x-default", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+        { rel: "canonical", href: "https://zohaibsumbal.com/" },
+        { rel: "alternate", hrefLang: "en", href: "https://zohaibsumbal.com/" },
+        { rel: "alternate", hrefLang: "en-US", href: "https://zohaibsumbal.com/" },
+        { rel: "alternate", hrefLang: "en-GB", href: "https://zohaibsumbal.com/" },
+        { rel: "alternate", hrefLang: "en-AE", href: "https://zohaibsumbal.com/" },
+        { rel: "alternate", hrefLang: "en-SA", href: "https://zohaibsumbal.com/" },
+        { rel: "alternate", hrefLang: "en-PK", href: "https://zohaibsumbal.com/" },
+        { rel: "alternate", hrefLang: "x-default", href: "https://zohaibsumbal.com/" },
       ],
     }),
     shellComponent: RootShell,

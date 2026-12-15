@@ -41,24 +41,24 @@ export const Route = createFileRoute("/services")({
       },
       { name: "author", content: "Zohaib Ahmed Khan Sumbal" },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://zohaib-portfolio-7gi.pages.dev/services" },
+      { property: "og:url", content: "https://zohaibsumbal.com/services" },
       { property: "og:title", content: "AI Engineering Services | Zohaib Sumbal" },
       { property: "og:description", content: "Professional AI & ML services: agents, computer vision, RAG, IoT, and full-stack development for global clients." },
-      { property: "og:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+      { property: "og:image", content: "https://zohaibsumbal.com/og-image.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "AI Engineering Services | Zohaib Sumbal" },
       { name: "twitter:description", content: "AI agents, ML solutions, computer vision, RAG systems, and IoT development services." },
-      { name: "twitter:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+      { name: "twitter:image", content: "https://zohaibsumbal.com/og-image.jpg" },
     ],
     links: [
-      { rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
-      { rel: "alternate", hrefLang: "en", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
-      { rel: "alternate", hrefLang: "en-US", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
-      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
-      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
-      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
-      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
-      { rel: "alternate", hrefLang: "x-default", href: "https://zohaib-portfolio-7gi.pages.dev/services" },
+      { rel: "canonical", href: "https://zohaibsumbal.com/services" },
+      { rel: "alternate", hrefLang: "en", href: "https://zohaibsumbal.com/services" },
+      { rel: "alternate", hrefLang: "en-US", href: "https://zohaibsumbal.com/services" },
+      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaibsumbal.com/services" },
+      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaibsumbal.com/services" },
+      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaibsumbal.com/services" },
+      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaibsumbal.com/services" },
+      { rel: "alternate", hrefLang: "x-default", href: "https://zohaibsumbal.com/services" },
     ],
     scripts: [
       {
@@ -71,13 +71,13 @@ export const Route = createFileRoute("/services")({
               "@type": "ListItem",
               "position": 1,
               "name": "Home",
-              "item": "https://zohaib-portfolio-7gi.pages.dev/"
+              "item": "https://zohaibsumbal.com/"
             },
             {
               "@type": "ListItem",
               "position": 2,
               "name": "Services",
-              "item": "https://zohaib-portfolio-7gi.pages.dev/services"
+              "item": "https://zohaibsumbal.com/services"
             }
           ]
         }),

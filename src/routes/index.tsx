@@ -107,14 +107,14 @@ export const Route = createFileRoute("/")({
       { property: "article:author", content: "Zohaib Ahmed Khan Sumbal" },
     ],
     links: [
-      { rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/" },
-      { rel: "alternate", hrefLang: "en", href: "https://zohaib-portfolio-7gi.pages.dev/" },
-      { rel: "alternate", hrefLang: "en-US", href: "https://zohaib-portfolio-7gi.pages.dev/" },
-      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaib-portfolio-7gi.pages.dev/" },
-      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaib-portfolio-7gi.pages.dev/" },
-      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaib-portfolio-7gi.pages.dev/" },
-      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaib-portfolio-7gi.pages.dev/" },
-      { rel: "alternate", hrefLang: "x-default", href: "https://zohaib-portfolio-7gi.pages.dev/" },
+      { rel: "canonical", href: "https://zohaibsumbal.com/" },
+      { rel: "alternate", hrefLang: "en", href: "https://zohaibsumbal.com/" },
+      { rel: "alternate", hrefLang: "en-US", href: "https://zohaibsumbal.com/" },
+      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaibsumbal.com/" },
+      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaibsumbal.com/" },
+      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaibsumbal.com/" },
+      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaibsumbal.com/" },
+      { rel: "alternate", hrefLang: "x-default", href: "https://zohaibsumbal.com/" },
     ],
     scripts: [
       {
@@ -125,7 +125,7 @@ export const Route = createFileRoute("/")({
           "name": "Zohaib Ahmed Khan Sumbal",
           "jobTitle": "Data Scientist & AI Engineer",
           "description": "Professional Data Scientist and AI Engineer specializing in agentic AI, machine learning, computer vision, IoT, and full-stack development.",
-          "url": "https://zohaib-portfolio-7gi.pages.dev",
+          "url": "https://zohaibsumbal.com",
           "sameAs": [
             "https://github.com/zohaibsumbal786",
             "https://www.linkedin.com/in/zohaib-ahmed-khan-sumbal",
@@ -168,7 +168,7 @@ export const Route = createFileRoute("/")({
               "@type": "ListItem",
               "position": 1,
               "name": "Home",
-              "item": "https://zohaib-portfolio-7gi.pages.dev/"
+              "item": "https://zohaibsumbal.com/"
             }
           ]
         }),

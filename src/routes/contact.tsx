@@ -41,23 +41,23 @@ export const Route = createFileRoute("/contact")({
       },
       { name: "author", content: "Zohaib Ahmed Khan Sumbal" },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://zohaib-portfolio-7gi.pages.dev/contact" },
+      { property: "og:url", content: "https://zohaibsumbal.com/contact" },
       { property: "og:title", content: "Contact Zohaib Sumbal | Hire AI Engineer" },
       { property: "og:description", content: "Get in touch for AI engineering and data science projects. Available worldwide with fast response time." },
-      { property: "og:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+      { property: "og:image", content: "https://zohaibsumbal.com/og-image.jpg" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:title", content: "Contact Zohaib Sumbal | Hire AI Engineer" },
       { name: "twitter:description", content: "Available for AI/ML projects worldwide. Fast response, NDA-protected consultations." },
     ],
     links: [
-      { rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
-      { rel: "alternate", hrefLang: "en", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
-      { rel: "alternate", hrefLang: "en-US", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
-      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
-      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
-      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
-      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
-      { rel: "alternate", hrefLang: "x-default", href: "https://zohaib-portfolio-7gi.pages.dev/contact" },
+      { rel: "canonical", href: "https://zohaibsumbal.com/contact" },
+      { rel: "alternate", hrefLang: "en", href: "https://zohaibsumbal.com/contact" },
+      { rel: "alternate", hrefLang: "en-US", href: "https://zohaibsumbal.com/contact" },
+      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaibsumbal.com/contact" },
+      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaibsumbal.com/contact" },
+      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaibsumbal.com/contact" },
+      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaibsumbal.com/contact" },
+      { rel: "alternate", hrefLang: "x-default", href: "https://zohaibsumbal.com/contact" },
     ],
     scripts: [
       {
@@ -70,13 +70,13 @@ export const Route = createFileRoute("/contact")({
               "@type": "ListItem",
               "position": 1,
               "name": "Home",
-              "item": "https://zohaib-portfolio-7gi.pages.dev/"
+              "item": "https://zohaibsumbal.com/"
             },
             {
               "@type": "ListItem",
               "position": 2,
               "name": "Contact",
-              "item": "https://zohaib-portfolio-7gi.pages.dev/contact"
+              "item": "https://zohaibsumbal.com/contact"
             }
           ]
         }),

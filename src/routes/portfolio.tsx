@@ -64,25 +64,25 @@ export const Route = createFileRoute("/portfolio")({
       },
       { name: "author", content: "Zohaib Ahmed Khan Sumbal" },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
+      { property: "og:url", content: "https://zohaibsumbal.com/portfolio" },
       { property: "og:site_name", content: "Zohaib Portfolio" },
-      { property: "og:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+      { property: "og:image", content: "https://zohaibsumbal.com/og-image.jpg" },
       { property: "og:title", content: "30+ AI/ML Projects Portfolio | Zohaib Sumbal" },
       { property: "og:description", content: "Production-ready AI projects: Agentic AI, RAG, Computer Vision, IoT, and ML systems with real business impact." },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+      { name: "twitter:image", content: "https://zohaibsumbal.com/og-image.jpg" },
       { name: "twitter:title", content: "30+ AI/ML Projects Portfolio | Zohaib Sumbal" },
       { name: "twitter:description", content: "Production-ready AI projects with real-world case studies and measurable results." },
     ],
     links: [
-      { rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
-      { rel: "alternate", hrefLang: "en", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
-      { rel: "alternate", hrefLang: "en-US", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
-      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
-      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
-      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
-      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
-      { rel: "alternate", hrefLang: "x-default", href: "https://zohaib-portfolio-7gi.pages.dev/portfolio" },
+      { rel: "canonical", href: "https://zohaibsumbal.com/portfolio" },
+      { rel: "alternate", hrefLang: "en", href: "https://zohaibsumbal.com/portfolio" },
+      { rel: "alternate", hrefLang: "en-US", href: "https://zohaibsumbal.com/portfolio" },
+      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaibsumbal.com/portfolio" },
+      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaibsumbal.com/portfolio" },
+      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaibsumbal.com/portfolio" },
+      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaibsumbal.com/portfolio" },
+      { rel: "alternate", hrefLang: "x-default", href: "https://zohaibsumbal.com/portfolio" },
     ],
     scripts: [
       {
@@ -95,13 +95,13 @@ export const Route = createFileRoute("/portfolio")({
               "@type": "ListItem",
               "position": 1,
               "name": "Home",
-              "item": "https://zohaib-portfolio-7gi.pages.dev/"
+              "item": "https://zohaibsumbal.com/"
             },
             {
               "@type": "ListItem",
               "position": 2,
               "name": "Portfolio",
-              "item": "https://zohaib-portfolio-7gi.pages.dev/portfolio"
+              "item": "https://zohaibsumbal.com/portfolio"
             }
           ]
         }),

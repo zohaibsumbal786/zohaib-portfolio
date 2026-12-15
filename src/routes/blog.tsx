@@ -44,24 +44,24 @@ export const Route = createFileRoute("/blog")({
       },
       { name: "author", content: "Zohaib Ahmed Khan Sumbal" },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://zohaib-portfolio-7gi.pages.dev/blog" },
+      { property: "og:url", content: "https://zohaibsumbal.com/blog" },
       { property: "og:title", content: "AI & Tech Insights Blog | Zohaib Sumbal" },
       { property: "og:description", content: "Practical insights on AI agents, RAG, ML, computer vision, and production engineering from 30+ real projects." },
-      { property: "og:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+      { property: "og:image", content: "https://zohaibsumbal.com/og-image.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "AI & Tech Insights | Zohaib Sumbal" },
       { name: "twitter:description", content: "Expert AI engineering insights and tutorials from real-world projects." },
-      { name: "twitter:image", content: "https://zohaib-portfolio-7gi.pages.dev/og-image.jpg" },
+      { name: "twitter:image", content: "https://zohaibsumbal.com/og-image.jpg" },
     ],
     links: [
-      { rel: "canonical", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
-      { rel: "alternate", hrefLang: "en", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
-      { rel: "alternate", hrefLang: "en-US", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
-      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
-      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
-      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
-      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
-      { rel: "alternate", hrefLang: "x-default", href: "https://zohaib-portfolio-7gi.pages.dev/blog" },
+      { rel: "canonical", href: "https://zohaibsumbal.com/blog" },
+      { rel: "alternate", hrefLang: "en", href: "https://zohaibsumbal.com/blog" },
+      { rel: "alternate", hrefLang: "en-US", href: "https://zohaibsumbal.com/blog" },
+      { rel: "alternate", hrefLang: "en-GB", href: "https://zohaibsumbal.com/blog" },
+      { rel: "alternate", hrefLang: "en-AE", href: "https://zohaibsumbal.com/blog" },
+      { rel: "alternate", hrefLang: "en-SA", href: "https://zohaibsumbal.com/blog" },
+      { rel: "alternate", hrefLang: "en-PK", href: "https://zohaibsumbal.com/blog" },
+      { rel: "alternate", hrefLang: "x-default", href: "https://zohaibsumbal.com/blog" },
     ],
     scripts: [
       {
@@ -74,13 +74,13 @@ export const Route = createFileRoute("/blog")({
               "@type": "ListItem",
               "position": 1,
               "name": "Home",
-              "item": "https://zohaib-portfolio-7gi.pages.dev/"
+              "item": "https://zohaibsumbal.com/"
             },
             {
               "@type": "ListItem",
               "position": 2,
               "name": "Blog",
-              "item": "https://zohaib-portfolio-7gi.pages.dev/blog"
+              "item": "https://zohaibsumbal.com/blog"
             }
           ]
         }),
