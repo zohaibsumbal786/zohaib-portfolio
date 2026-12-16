@@ -15,6 +15,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/services", changefreq: "monthly", priority: "0.8", lastmod: currentDate },
           { path: "/about", changefreq: "monthly", priority: "0.8", lastmod: currentDate },
           { path: "/blog", changefreq: "weekly", priority: "0.7", lastmod: currentDate },
+          { path: "/blog/how-to-hire-an-ai-engineer-in-pakistan-complete-guide-for-2026", changefreq: "monthly", priority: "0.9", lastmod: "2026-01-15" },
           { path: "/contact", changefreq: "monthly", priority: "0.7", lastmod: currentDate },
         ];
         
