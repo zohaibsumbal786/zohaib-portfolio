@@ -88,11 +88,11 @@ function Social({
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Zohaib Sumbal | AI Engineer & Data Scientist Pakistan | Hire AI Expert" },
+      { title: "Hire AI Engineer Pakistan | Data Scientist Muzaffargarh | Zohaib Sumbal" },
       {
         name: "description",
         content:
-          "Hire professional AI Engineer & Data Scientist from Pakistan. 30+ AI/ML projects delivered | Agentic AI Systems | RAG Implementation | Computer Vision | IoT Solutions | Available for USA, UAE, Saudi Arabia clients.",
+          "Professional AI Engineer & Data Scientist for hire in Pakistan. Specializing in AI agents, machine learning, computer vision, RAG systems & IoT. 30+ projects delivered. Based in Muzaffargarh, serving UAE, USA & worldwide. Contact: +92 306 1032323",
       },
       {
         name: "keywords",
@@ -279,10 +279,10 @@ function Hero() {
             <span className="bg-gradient-to-r from-[#3B82F6] to-[#06B6D4] bg-clip-text text-transparent">Khan Sumbal</span>
           </h1>
           <p className="reveal mt-4 sm:mt-5 text-lg sm:text-xl md:text-2xl font-semibold text-[color:var(--cyan-glow)]">
-            {PORTFOLIO_CONFIG.title}
+            Professional Data Scientist & AI Engineer for Hire
           </p>
           <p className="reveal mt-5 sm:mt-7 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg lg:text-xl">
-            {PORTFOLIO_CONFIG.bio}
+            Building production-ready AI systems for businesses worldwide — from intelligent agents and RAG applications to computer vision solutions and IoT systems. Based in Muzaffargarh, Pakistan, serving clients globally. 30+ projects delivered with expertise in machine learning, agentic AI, and custom AI development.
           </p>
           <div className="reveal mt-8 sm:mt-10 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 sm:gap-4">
             <a
