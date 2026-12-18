@@ -105,6 +105,16 @@ type Article = {
 
 const ARTICLE_SEEDS = [
   {
+    title: "How to Hire an AI Engineer in Pakistan: Complete Guide for 2026",
+    excerpt:
+      "Looking to hire an AI engineer in Pakistan? Discover world-class AI talent, competitive rates, and practical tips for finding, evaluating, and working with Pakistani AI engineers for your business.",
+    category: "AI Engineering",
+    date: "Jan 15, 2026",
+    readTime: "15 min",
+    icon: Brain,
+    isPublished: true, // Mark as published/real article
+  },
+  {
     title: "Designing AI Agents That Actually Complete Business Workflows",
     excerpt:
       "A practical framework for moving from chat interfaces to reliable agents with tools, state, guardrails, and human handoffs.",
